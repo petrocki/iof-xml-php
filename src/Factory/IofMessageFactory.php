@@ -1,8 +1,8 @@
 <?php
 
-namespace IofXmlPhp\Factory;
+namespace Petrocki\IofXmlPhp\Factory;
 
-use IofXmlPhp\Model\BaseMessageElementType;
+use Petrocki\IofXmlPhp\Model\BaseMessageElementType;
 
 final readonly class IofMessageFactory
 {
