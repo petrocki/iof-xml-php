@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing RaceClassType
@@ -12,560 +12,289 @@ class RaceClassType
 {
     /**
      * The ordinal number of the race that the information belongs to for a multi-race event, starting at 1.
-     *
-     * @var int $raceNumber
      */
-    private $raceNumber = null;
+    private ?int $raceNumber = null;
 
     /**
      * The maximum number of competitors that are allowed to take part in the race class. A competitor corresponds to a person (if an individual event) or a team (if a team or relay event). This attribute overrides the maxNumberOfCompetitors attribute in the Class element.
-     *
-     * @var int $maxNumberOfCompetitors
      */
-    private $maxNumberOfCompetitors = null;
+    private ?int $maxNumberOfCompetitors = null;
 
-    /**
-     * @var \DateTime $modifyTime
-     */
-    private $modifyTime = null;
+    private ?\DateTime $modifyTime = null;
 
     /**
      * The punching system used for the class at the race. Multiple punching systems can be specified, e.g. one for punch checking and another for timing.
      *
-     * @var string[] $punchingSystem
+     * @var string[]
      */
-    private $punchingSystem = [
-        
-    ];
+    private array $punchingSystem = [];
 
     /**
      * The entry fees for a team as a whole taking part in this class. Use the Fee element to specify a fee for an individual competitor in the team. Use the TeamFee subelement of the Class element to specify a fee on event level.
      *
-     * @var \IofXmlPhp\Model\FeeType[] $teamFee
+     * @var \Petrocki\IofXmlPhp\Model\FeeType[]
      */
-    private $teamFee = [
-        
-    ];
+    private array $teamFee = [];
 
     /**
      * The entry fees for an individual competitor taking part in the race class. Use the TeamFee element to specify a fee for the team as a whole. Use the Fee subelement of the Class element to specify a fee on event level.
      *
-     * @var \IofXmlPhp\Model\FeeType[] $fee
+     * @var \Petrocki\IofXmlPhp\Model\FeeType[]
      */
-    private $fee = [
-        
-    ];
+    private array $fee = [];
 
-    /**
-     * @var \DateTime $firstStart
-     */
-    private $firstStart = null;
+    private ?\DateTime $firstStart = null;
 
     /**
      * The status of the race, e.g. if results should be considered invalid due to misplaced constrols.
-     *
-     * @var string $status
      */
-    private $status = null;
+    private ?string $status = null;
 
     /**
      * The courses assigned to this class. For a mass-start event or a relay event, there are usually multiple courses per class due to the usage of spreading methods.
      *
-     * @var \IofXmlPhp\Model\SimpleCourseType[] $course
+     * @var \Petrocki\IofXmlPhp\Model\SimpleCourseType[]
      */
-    private $course = [
-        
-    ];
+    private array $course = [];
 
     /**
      * The controls that are online controls for this class.
      *
-     * @var \IofXmlPhp\Model\ControlType[] $onlineControl
+     * @var \Petrocki\IofXmlPhp\Model\ControlType[]
      */
-    private $onlineControl = [
-        
-    ];
+    private array $onlineControl = [];
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Gets as raceNumber
-     *
-     * The ordinal number of the race that the information belongs to for a multi-race event, starting at 1.
-     *
-     * @return int
-     */
-    public function getRaceNumber()
+    public function getRaceNumber(): ?int
     {
         return $this->raceNumber;
     }
 
-    /**
-     * Sets a new raceNumber
-     *
-     * The ordinal number of the race that the information belongs to for a multi-race event, starting at 1.
-     *
-     * @param int $raceNumber
-     * @return self
-     */
-    public function setRaceNumber($raceNumber)
+    public function setRaceNumber(?int $raceNumber): self
     {
         $this->raceNumber = $raceNumber;
         return $this;
     }
 
-    /**
-     * Gets as maxNumberOfCompetitors
-     *
-     * The maximum number of competitors that are allowed to take part in the race class. A competitor corresponds to a person (if an individual event) or a team (if a team or relay event). This attribute overrides the maxNumberOfCompetitors attribute in the Class element.
-     *
-     * @return int
-     */
-    public function getMaxNumberOfCompetitors()
+    public function getMaxNumberOfCompetitors(): ?int
     {
         return $this->maxNumberOfCompetitors;
     }
 
-    /**
-     * Sets a new maxNumberOfCompetitors
-     *
-     * The maximum number of competitors that are allowed to take part in the race class. A competitor corresponds to a person (if an individual event) or a team (if a team or relay event). This attribute overrides the maxNumberOfCompetitors attribute in the Class element.
-     *
-     * @param int $maxNumberOfCompetitors
-     * @return self
-     */
-    public function setMaxNumberOfCompetitors($maxNumberOfCompetitors)
+    public function setMaxNumberOfCompetitors(?int $maxNumberOfCompetitors): self
     {
         $this->maxNumberOfCompetitors = $maxNumberOfCompetitors;
         return $this;
     }
 
-    /**
-     * Gets as modifyTime
-     *
-     * @return \DateTime
-     */
-    public function getModifyTime()
+    public function getModifyTime(): ?\DateTime
     {
         return $this->modifyTime;
     }
 
-    /**
-     * Sets a new modifyTime
-     *
-     * @param \DateTime $modifyTime
-     * @return self
-     */
-    public function setModifyTime(\DateTime $modifyTime)
+    public function setModifyTime(\DateTime $modifyTime): self
     {
         $this->modifyTime = $modifyTime;
         return $this;
     }
 
-    /**
-     * Adds as punchingSystem
-     *
-     * The punching system used for the class at the race. Multiple punching systems can be specified, e.g. one for punch checking and another for timing.
-     *
-     * @return self
-     * @param string $punchingSystem
-     */
-    public function addToPunchingSystem($punchingSystem)
+    public function addToPunchingSystem(string $punchingSystem): self
     {
         $this->punchingSystem[] = $punchingSystem;
         return $this;
     }
 
-    /**
-     * isset punchingSystem
-     *
-     * The punching system used for the class at the race. Multiple punching systems can be specified, e.g. one for punch checking and another for timing.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetPunchingSystem($index)
+    public function issetPunchingSystem(int|string $index): bool
     {
         return isset($this->punchingSystem[$index]);
     }
 
-    /**
-     * unset punchingSystem
-     *
-     * The punching system used for the class at the race. Multiple punching systems can be specified, e.g. one for punch checking and another for timing.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetPunchingSystem($index)
+    public function unsetPunchingSystem(int|string $index): void
     {
         unset($this->punchingSystem[$index]);
     }
 
     /**
-     * Gets as punchingSystem
-     *
-     * The punching system used for the class at the race. Multiple punching systems can be specified, e.g. one for punch checking and another for timing.
-     *
      * @return string[]
      */
-    public function getPunchingSystem()
+    public function getPunchingSystem(): array
     {
         return $this->punchingSystem;
     }
 
     /**
-     * Sets a new punchingSystem
-     *
-     * The punching system used for the class at the race. Multiple punching systems can be specified, e.g. one for punch checking and another for timing.
-     *
-     * @param string[] $punchingSystem
-     * @return self
+     * @param string[]|null $punchingSystem
      */
-    public function setPunchingSystem(?array $punchingSystem = null)
+    public function setPunchingSystem(?array $punchingSystem = null): self
     {
-        $this->punchingSystem = $punchingSystem;
+        $this->punchingSystem = $punchingSystem ?? [];
         return $this;
     }
 
-    /**
-     * Adds as teamFee
-     *
-     * The entry fees for a team as a whole taking part in this class. Use the Fee element to specify a fee for an individual competitor in the team. Use the TeamFee subelement of the Class element to specify a fee on event level.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\FeeType $teamFee
-     */
-    public function addToTeamFee(\IofXmlPhp\Model\FeeType $teamFee)
+    public function addToTeamFee(\Petrocki\IofXmlPhp\Model\FeeType $teamFee): self
     {
         $this->teamFee[] = $teamFee;
         return $this;
     }
 
-    /**
-     * isset teamFee
-     *
-     * The entry fees for a team as a whole taking part in this class. Use the Fee element to specify a fee for an individual competitor in the team. Use the TeamFee subelement of the Class element to specify a fee on event level.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetTeamFee($index)
+    public function issetTeamFee(int|string $index): bool
     {
         return isset($this->teamFee[$index]);
     }
 
-    /**
-     * unset teamFee
-     *
-     * The entry fees for a team as a whole taking part in this class. Use the Fee element to specify a fee for an individual competitor in the team. Use the TeamFee subelement of the Class element to specify a fee on event level.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetTeamFee($index)
+    public function unsetTeamFee(int|string $index): void
     {
         unset($this->teamFee[$index]);
     }
 
     /**
-     * Gets as teamFee
-     *
-     * The entry fees for a team as a whole taking part in this class. Use the Fee element to specify a fee for an individual competitor in the team. Use the TeamFee subelement of the Class element to specify a fee on event level.
-     *
-     * @return \IofXmlPhp\Model\FeeType[]
+     * @return \Petrocki\IofXmlPhp\Model\FeeType[]
      */
-    public function getTeamFee()
+    public function getTeamFee(): array
     {
         return $this->teamFee;
     }
 
     /**
-     * Sets a new teamFee
-     *
-     * The entry fees for a team as a whole taking part in this class. Use the Fee element to specify a fee for an individual competitor in the team. Use the TeamFee subelement of the Class element to specify a fee on event level.
-     *
-     * @param \IofXmlPhp\Model\FeeType[] $teamFee
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\FeeType[]|null $teamFee
      */
-    public function setTeamFee(?array $teamFee = null)
+    public function setTeamFee(?array $teamFee = null): self
     {
-        $this->teamFee = $teamFee;
+        $this->teamFee = $teamFee ?? [];
         return $this;
     }
 
-    /**
-     * Adds as fee
-     *
-     * The entry fees for an individual competitor taking part in the race class. Use the TeamFee element to specify a fee for the team as a whole. Use the Fee subelement of the Class element to specify a fee on event level.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\FeeType $fee
-     */
-    public function addToFee(\IofXmlPhp\Model\FeeType $fee)
+    public function addToFee(\Petrocki\IofXmlPhp\Model\FeeType $fee): self
     {
         $this->fee[] = $fee;
         return $this;
     }
 
-    /**
-     * isset fee
-     *
-     * The entry fees for an individual competitor taking part in the race class. Use the TeamFee element to specify a fee for the team as a whole. Use the Fee subelement of the Class element to specify a fee on event level.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetFee($index)
+    public function issetFee(int|string $index): bool
     {
         return isset($this->fee[$index]);
     }
 
-    /**
-     * unset fee
-     *
-     * The entry fees for an individual competitor taking part in the race class. Use the TeamFee element to specify a fee for the team as a whole. Use the Fee subelement of the Class element to specify a fee on event level.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetFee($index)
+    public function unsetFee(int|string $index): void
     {
         unset($this->fee[$index]);
     }
 
     /**
-     * Gets as fee
-     *
-     * The entry fees for an individual competitor taking part in the race class. Use the TeamFee element to specify a fee for the team as a whole. Use the Fee subelement of the Class element to specify a fee on event level.
-     *
-     * @return \IofXmlPhp\Model\FeeType[]
+     * @return \Petrocki\IofXmlPhp\Model\FeeType[]
      */
-    public function getFee()
+    public function getFee(): array
     {
         return $this->fee;
     }
 
     /**
-     * Sets a new fee
-     *
-     * The entry fees for an individual competitor taking part in the race class. Use the TeamFee element to specify a fee for the team as a whole. Use the Fee subelement of the Class element to specify a fee on event level.
-     *
-     * @param \IofXmlPhp\Model\FeeType[] $fee
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\FeeType[]|null $fee
      */
-    public function setFee(?array $fee = null)
+    public function setFee(?array $fee = null): self
     {
-        $this->fee = $fee;
+        $this->fee = $fee ?? [];
         return $this;
     }
 
-    /**
-     * Gets as firstStart
-     *
-     * @return \DateTime
-     */
-    public function getFirstStart()
+    public function getFirstStart(): ?\DateTime
     {
         return $this->firstStart;
     }
 
-    /**
-     * Sets a new firstStart
-     *
-     * @param \DateTime $firstStart
-     * @return self
-     */
-    public function setFirstStart(?\DateTime $firstStart = null)
+    public function setFirstStart(?\DateTime $firstStart = null): self
     {
         $this->firstStart = $firstStart;
         return $this;
     }
 
-    /**
-     * Gets as status
-     *
-     * The status of the race, e.g. if results should be considered invalid due to misplaced constrols.
-     *
-     * @return string
-     */
-    public function getStatus()
+    public function getStatus(): ?string
     {
         return $this->status;
     }
 
-    /**
-     * Sets a new status
-     *
-     * The status of the race, e.g. if results should be considered invalid due to misplaced constrols.
-     *
-     * @param string $status
-     * @return self
-     */
-    public function setStatus($status)
+    public function setStatus(?string $status): self
     {
         $this->status = $status;
         return $this;
     }
 
-    /**
-     * Adds as course
-     *
-     * The courses assigned to this class. For a mass-start event or a relay event, there are usually multiple courses per class due to the usage of spreading methods.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\SimpleCourseType $course
-     */
-    public function addToCourse(\IofXmlPhp\Model\SimpleCourseType $course)
+    public function addToCourse(\Petrocki\IofXmlPhp\Model\SimpleCourseType $course): self
     {
         $this->course[] = $course;
         return $this;
     }
 
-    /**
-     * isset course
-     *
-     * The courses assigned to this class. For a mass-start event or a relay event, there are usually multiple courses per class due to the usage of spreading methods.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetCourse($index)
+    public function issetCourse(int|string $index): bool
     {
         return isset($this->course[$index]);
     }
 
-    /**
-     * unset course
-     *
-     * The courses assigned to this class. For a mass-start event or a relay event, there are usually multiple courses per class due to the usage of spreading methods.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetCourse($index)
+    public function unsetCourse(int|string $index): void
     {
         unset($this->course[$index]);
     }
 
     /**
-     * Gets as course
-     *
-     * The courses assigned to this class. For a mass-start event or a relay event, there are usually multiple courses per class due to the usage of spreading methods.
-     *
-     * @return \IofXmlPhp\Model\SimpleCourseType[]
+     * @return \Petrocki\IofXmlPhp\Model\SimpleCourseType[]
      */
-    public function getCourse()
+    public function getCourse(): array
     {
         return $this->course;
     }
 
     /**
-     * Sets a new course
-     *
-     * The courses assigned to this class. For a mass-start event or a relay event, there are usually multiple courses per class due to the usage of spreading methods.
-     *
-     * @param \IofXmlPhp\Model\SimpleCourseType[] $course
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\SimpleCourseType[]|null $course
      */
-    public function setCourse(?array $course = null)
+    public function setCourse(?array $course = null): self
     {
-        $this->course = $course;
+        $this->course = $course ?? [];
         return $this;
     }
 
-    /**
-     * Adds as onlineControl
-     *
-     * The controls that are online controls for this class.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\ControlType $onlineControl
-     */
-    public function addToOnlineControl(\IofXmlPhp\Model\ControlType $onlineControl)
+    public function addToOnlineControl(\Petrocki\IofXmlPhp\Model\ControlType $onlineControl): self
     {
         $this->onlineControl[] = $onlineControl;
         return $this;
     }
 
-    /**
-     * isset onlineControl
-     *
-     * The controls that are online controls for this class.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetOnlineControl($index)
+    public function issetOnlineControl(int|string $index): bool
     {
         return isset($this->onlineControl[$index]);
     }
 
-    /**
-     * unset onlineControl
-     *
-     * The controls that are online controls for this class.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetOnlineControl($index)
+    public function unsetOnlineControl(int|string $index): void
     {
         unset($this->onlineControl[$index]);
     }
 
     /**
-     * Gets as onlineControl
-     *
-     * The controls that are online controls for this class.
-     *
-     * @return \IofXmlPhp\Model\ControlType[]
+     * @return \Petrocki\IofXmlPhp\Model\ControlType[]
      */
-    public function getOnlineControl()
+    public function getOnlineControl(): array
     {
         return $this->onlineControl;
     }
 
     /**
-     * Sets a new onlineControl
-     *
-     * The controls that are online controls for this class.
-     *
-     * @param \IofXmlPhp\Model\ControlType[] $onlineControl
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\ControlType[]|null $onlineControl
      */
-    public function setOnlineControl(?array $onlineControl = null)
+    public function setOnlineControl(?array $onlineControl = null): self
     {
-        $this->onlineControl = $onlineControl;
+        $this->onlineControl = $onlineControl ?? [];
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

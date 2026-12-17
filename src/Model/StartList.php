@@ -1,8 +1,8 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
-use IofXmlPhp\Model\StartList\StartListAType;
+use Petrocki\IofXmlPhp\Model\StartList\StartListAType;
 
 /**
  * Class representing StartList

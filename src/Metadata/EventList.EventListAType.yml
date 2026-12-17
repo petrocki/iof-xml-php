@@ -1,4 +1,4 @@
-IofXmlPhp\Model\EventList\EventListAType:
+Petrocki\IofXmlPhp\Model\EventList\EventListAType:
     properties:
         event:
             expose: true
@@ -14,7 +14,7 @@ IofXmlPhp\Model\EventList\EventListAType:
                 inline: true
                 entry_name: Event
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\EventType>
+            type: array<Petrocki\IofXmlPhp\Model\EventType>
         extensions:
             expose: true
             access_type: public_method
@@ -25,4 +25,4 @@ IofXmlPhp\Model\EventList\EventListAType:
             accessor:
                 getter: getExtensions
                 setter: setExtensions
-            type: IofXmlPhp\Model\ExtensionsType
+            type: Petrocki\IofXmlPhp\Model\ExtensionsType

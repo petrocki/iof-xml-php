@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing ControlCardType
@@ -10,100 +10,50 @@ namespace IofXmlPhp\Model;
  */
 class ControlCardType
 {
-    /**
-     * @var string $__value
-     */
-    private $__value = null;
+    private ?string $__value = null;
 
     /**
      * The manufacturer of the punching system, e.g. 'SI' or 'Emit'.
-     *
-     * @var string $punchingSystem
      */
-    private $punchingSystem = null;
+    private ?string $punchingSystem = null;
 
-    /**
-     * @var \DateTime $modifyTime
-     */
-    private $modifyTime = null;
+    private ?\DateTime $modifyTime = null;
 
-    /**
-     * Construct
-     *
-     * @param string $value
-     */
-    public function __construct($value)
+    public function __construct(string $value)
     {
         $this->value($value);
     }
 
-    /**
-     * Gets or sets the inner value
-     *
-     * @param string $value
-     * @return string
-     */
-    public function value()
+    public function value(): ?string
     {
-        if ($args = func_get_args()) {
+        if ([] !== $args = func_get_args()) {
             $this->__value = $args[0];
         }
         return $this->__value;
     }
 
-    /**
-     * Gets a string value
-     *
-     * @return string
-     */
-    public function __toString()
+    public function __toString(): string
     {
         return strval($this->__value);
     }
 
-    /**
-     * Gets as punchingSystem
-     *
-     * The manufacturer of the punching system, e.g. 'SI' or 'Emit'.
-     *
-     * @return string
-     */
-    public function getPunchingSystem()
+    public function getPunchingSystem(): ?string
     {
         return $this->punchingSystem;
     }
 
-    /**
-     * Sets a new punchingSystem
-     *
-     * The manufacturer of the punching system, e.g. 'SI' or 'Emit'.
-     *
-     * @param string $punchingSystem
-     * @return self
-     */
-    public function setPunchingSystem($punchingSystem)
+    public function setPunchingSystem(?string $punchingSystem): self
     {
         $this->punchingSystem = $punchingSystem;
         return $this;
     }
 
-    /**
-     * Gets as modifyTime
-     *
-     * @return \DateTime
-     */
-    public function getModifyTime()
+    public function getModifyTime(): ?\DateTime
     {
         return $this->modifyTime;
     }
 
-    /**
-     * Sets a new modifyTime
-     *
-     * @param \DateTime $modifyTime
-     * @return self
-     */
-    public function setModifyTime(\DateTime $modifyTime)
+    public function setModifyTime(\DateTime $modifyTime): self
     {
         $this->modifyTime = $modifyTime;
         return $this;

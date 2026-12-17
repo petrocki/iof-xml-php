@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing ClassResultType
@@ -12,350 +12,180 @@ class ClassResultType
 {
     /**
      * The time resolution of the results, normally 1. For tenths of a second, use 0.1.
-     *
-     * @var float $timeResolution
      */
-    private $timeResolution = null;
+    private ?float $timeResolution = null;
 
-    /**
-     * @var \DateTime $modifyTime
-     */
-    private $modifyTime = null;
+    private ?\DateTime $modifyTime = null;
 
     /**
      * The class that the result list belongs to.
-     *
-     * @var \IofXmlPhp\Model\ClassType $class
      */
-    private $class = null;
+    private ?\Petrocki\IofXmlPhp\Model\ClassType $class = null;
 
     /**
      * Defines the course assigned to the class. If courses are unique per competitor, use PersonResult/Course or TeamResult/TeamMemberResult/Course instead. One element per race.
      *
-     * @var \IofXmlPhp\Model\SimpleRaceCourseType[] $course
+     * @var \Petrocki\IofXmlPhp\Model\SimpleRaceCourseType[]
      */
-    private $course = [
-        
-    ];
+    private array $course = [];
 
     /**
      * Results for individual competitors in the class.
      *
-     * @var \IofXmlPhp\Model\PersonResultType[] $personResult
+     * @var \Petrocki\IofXmlPhp\Model\PersonResultType[]
      */
-    private $personResult = [
-        
-    ];
+    private array $personResult = [];
 
     /**
      * Results for teams in the class.
      *
-     * @var \IofXmlPhp\Model\TeamResultType[] $teamResult
+     * @var \Petrocki\IofXmlPhp\Model\TeamResultType[]
      */
-    private $teamResult = [
-        
-    ];
+    private array $teamResult = [];
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Gets as timeResolution
-     *
-     * The time resolution of the results, normally 1. For tenths of a second, use 0.1.
-     *
-     * @return float
-     */
-    public function getTimeResolution()
+    public function getTimeResolution(): ?float
     {
         return $this->timeResolution;
     }
 
-    /**
-     * Sets a new timeResolution
-     *
-     * The time resolution of the results, normally 1. For tenths of a second, use 0.1.
-     *
-     * @param float $timeResolution
-     * @return self
-     */
-    public function setTimeResolution($timeResolution)
+    public function setTimeResolution(?float $timeResolution): self
     {
         $this->timeResolution = $timeResolution;
         return $this;
     }
 
-    /**
-     * Gets as modifyTime
-     *
-     * @return \DateTime
-     */
-    public function getModifyTime()
+    public function getModifyTime(): ?\DateTime
     {
         return $this->modifyTime;
     }
 
-    /**
-     * Sets a new modifyTime
-     *
-     * @param \DateTime $modifyTime
-     * @return self
-     */
-    public function setModifyTime(\DateTime $modifyTime)
+    public function setModifyTime(\DateTime $modifyTime): self
     {
         $this->modifyTime = $modifyTime;
         return $this;
     }
 
-    /**
-     * Gets as class
-     *
-     * The class that the result list belongs to.
-     *
-     * @return \IofXmlPhp\Model\ClassType
-     */
-    public function getClass()
+    public function getClass(): ?\Petrocki\IofXmlPhp\Model\ClassType
     {
         return $this->class;
     }
 
-    /**
-     * Sets a new class
-     *
-     * The class that the result list belongs to.
-     *
-     * @param \IofXmlPhp\Model\ClassType $class
-     * @return self
-     */
-    public function setClass(\IofXmlPhp\Model\ClassType $class)
+    public function setClass(\Petrocki\IofXmlPhp\Model\ClassType $class): self
     {
         $this->class = $class;
         return $this;
     }
 
-    /**
-     * Adds as course
-     *
-     * Defines the course assigned to the class. If courses are unique per competitor, use PersonResult/Course or TeamResult/TeamMemberResult/Course instead. One element per race.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\SimpleRaceCourseType $course
-     */
-    public function addToCourse(\IofXmlPhp\Model\SimpleRaceCourseType $course)
+    public function addToCourse(\Petrocki\IofXmlPhp\Model\SimpleRaceCourseType $course): self
     {
         $this->course[] = $course;
         return $this;
     }
 
-    /**
-     * isset course
-     *
-     * Defines the course assigned to the class. If courses are unique per competitor, use PersonResult/Course or TeamResult/TeamMemberResult/Course instead. One element per race.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetCourse($index)
+    public function issetCourse(int|string $index): bool
     {
         return isset($this->course[$index]);
     }
 
-    /**
-     * unset course
-     *
-     * Defines the course assigned to the class. If courses are unique per competitor, use PersonResult/Course or TeamResult/TeamMemberResult/Course instead. One element per race.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetCourse($index)
+    public function unsetCourse(int|string $index): void
     {
         unset($this->course[$index]);
     }
 
     /**
-     * Gets as course
-     *
-     * Defines the course assigned to the class. If courses are unique per competitor, use PersonResult/Course or TeamResult/TeamMemberResult/Course instead. One element per race.
-     *
-     * @return \IofXmlPhp\Model\SimpleRaceCourseType[]
+     * @return \Petrocki\IofXmlPhp\Model\SimpleRaceCourseType[]
      */
-    public function getCourse()
+    public function getCourse(): array
     {
         return $this->course;
     }
 
     /**
-     * Sets a new course
-     *
-     * Defines the course assigned to the class. If courses are unique per competitor, use PersonResult/Course or TeamResult/TeamMemberResult/Course instead. One element per race.
-     *
-     * @param \IofXmlPhp\Model\SimpleRaceCourseType[] $course
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\SimpleRaceCourseType[]|null $course
      */
-    public function setCourse(?array $course = null)
+    public function setCourse(?array $course = null): self
     {
-        $this->course = $course;
+        $this->course = $course ?? [];
         return $this;
     }
 
-    /**
-     * Adds as personResult
-     *
-     * Results for individual competitors in the class.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\PersonResultType $personResult
-     */
-    public function addToPersonResult(\IofXmlPhp\Model\PersonResultType $personResult)
+    public function addToPersonResult(\Petrocki\IofXmlPhp\Model\PersonResultType $personResult): self
     {
         $this->personResult[] = $personResult;
         return $this;
     }
 
-    /**
-     * isset personResult
-     *
-     * Results for individual competitors in the class.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetPersonResult($index)
+    public function issetPersonResult(int|string $index): bool
     {
         return isset($this->personResult[$index]);
     }
 
-    /**
-     * unset personResult
-     *
-     * Results for individual competitors in the class.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetPersonResult($index)
+    public function unsetPersonResult(int|string $index): void
     {
         unset($this->personResult[$index]);
     }
 
     /**
-     * Gets as personResult
-     *
-     * Results for individual competitors in the class.
-     *
-     * @return \IofXmlPhp\Model\PersonResultType[]
+     * @return \Petrocki\IofXmlPhp\Model\PersonResultType[]
      */
-    public function getPersonResult()
+    public function getPersonResult(): array
     {
         return $this->personResult;
     }
 
     /**
-     * Sets a new personResult
-     *
-     * Results for individual competitors in the class.
-     *
-     * @param \IofXmlPhp\Model\PersonResultType[] $personResult
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\PersonResultType[]|null $personResult
      */
-    public function setPersonResult(?array $personResult = null)
+    public function setPersonResult(?array $personResult = null): self
     {
-        $this->personResult = $personResult;
+        $this->personResult = $personResult ?? [];
         return $this;
     }
 
-    /**
-     * Adds as teamResult
-     *
-     * Results for teams in the class.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\TeamResultType $teamResult
-     */
-    public function addToTeamResult(\IofXmlPhp\Model\TeamResultType $teamResult)
+    public function addToTeamResult(\Petrocki\IofXmlPhp\Model\TeamResultType $teamResult): self
     {
         $this->teamResult[] = $teamResult;
         return $this;
     }
 
-    /**
-     * isset teamResult
-     *
-     * Results for teams in the class.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetTeamResult($index)
+    public function issetTeamResult(int|string $index): bool
     {
         return isset($this->teamResult[$index]);
     }
 
-    /**
-     * unset teamResult
-     *
-     * Results for teams in the class.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetTeamResult($index)
+    public function unsetTeamResult(int|string $index): void
     {
         unset($this->teamResult[$index]);
     }
 
     /**
-     * Gets as teamResult
-     *
-     * Results for teams in the class.
-     *
-     * @return \IofXmlPhp\Model\TeamResultType[]
+     * @return \Petrocki\IofXmlPhp\Model\TeamResultType[]
      */
-    public function getTeamResult()
+    public function getTeamResult(): array
     {
         return $this->teamResult;
     }
 
     /**
-     * Sets a new teamResult
-     *
-     * Results for teams in the class.
-     *
-     * @param \IofXmlPhp\Model\TeamResultType[] $teamResult
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\TeamResultType[]|null $teamResult
      */
-    public function setTeamResult(?array $teamResult = null)
+    public function setTeamResult(?array $teamResult = null): self
     {
-        $this->teamResult = $teamResult;
+        $this->teamResult = $teamResult ?? [];
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

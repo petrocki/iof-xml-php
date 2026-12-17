@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing ControlType
@@ -12,341 +12,172 @@ class ControlType
 {
     /**
      * The type of the control: (ordinary) control, start, finish, crossing point or end of marked route. This attribute can be overridden on the CourseControl level.
-     *
-     * @var string $type
      */
-    private $type = null;
+    private ?string $type = null;
 
-    /**
-     * @var \DateTime $modifyTime
-     */
-    private $modifyTime = null;
+    private ?\DateTime $modifyTime = null;
 
     /**
      * The code of the control.
-     *
-     * @var \IofXmlPhp\Model\IdType $id
      */
-    private $id = null;
+    private ?\Petrocki\IofXmlPhp\Model\IdType $id = null;
 
     /**
      * If the control has multiple punching units with separate codes, specify all these codes using elements of this kind. Omit this element if there is a single punching unit whose code is the same as the control code.
      *
-     * @var \IofXmlPhp\Model\IdType[] $punchingUnitId
+     * @var \Petrocki\IofXmlPhp\Model\IdType[]
      */
-    private $punchingUnitId = [
-        
-    ];
+    private array $punchingUnitId = [];
 
     /**
      * The name of the control, used for e.g. online controls ('spectator control', 'prewarning').
      *
-     * @var \IofXmlPhp\Model\LanguageStringType[] $name
+     * @var \Petrocki\IofXmlPhp\Model\LanguageStringType[]
      */
-    private $name = [
-        
-    ];
+    private array $name = [];
 
     /**
      * The geographical position of the control.
-     *
-     * @var \IofXmlPhp\Model\GeoPositionType $position
      */
-    private $position = null;
+    private ?\Petrocki\IofXmlPhp\Model\GeoPositionType $position = null;
 
     /**
      * The position of the control according to tha map's coordinate system.
-     *
-     * @var \IofXmlPhp\Model\MapPositionType $mapPosition
      */
-    private $mapPosition = null;
+    private ?\Petrocki\IofXmlPhp\Model\MapPositionType $mapPosition = null;
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Gets as type
-     *
-     * The type of the control: (ordinary) control, start, finish, crossing point or end of marked route. This attribute can be overridden on the CourseControl level.
-     *
-     * @return string
-     */
-    public function getType()
+    public function getType(): ?string
     {
         return $this->type;
     }
 
-    /**
-     * Sets a new type
-     *
-     * The type of the control: (ordinary) control, start, finish, crossing point or end of marked route. This attribute can be overridden on the CourseControl level.
-     *
-     * @param string $type
-     * @return self
-     */
-    public function setType($type)
+    public function setType(?string $type): self
     {
         $this->type = $type;
         return $this;
     }
 
-    /**
-     * Gets as modifyTime
-     *
-     * @return \DateTime
-     */
-    public function getModifyTime()
+    public function getModifyTime(): ?\DateTime
     {
         return $this->modifyTime;
     }
 
-    /**
-     * Sets a new modifyTime
-     *
-     * @param \DateTime $modifyTime
-     * @return self
-     */
-    public function setModifyTime(\DateTime $modifyTime)
+    public function setModifyTime(\DateTime $modifyTime): self
     {
         $this->modifyTime = $modifyTime;
         return $this;
     }
 
-    /**
-     * Gets as id
-     *
-     * The code of the control.
-     *
-     * @return \IofXmlPhp\Model\IdType
-     */
-    public function getId()
+    public function getId(): ?\Petrocki\IofXmlPhp\Model\IdType
     {
         return $this->id;
     }
 
-    /**
-     * Sets a new id
-     *
-     * The code of the control.
-     *
-     * @param \IofXmlPhp\Model\IdType $id
-     * @return self
-     */
-    public function setId(?\IofXmlPhp\Model\IdType $id = null)
+    public function setId(?\Petrocki\IofXmlPhp\Model\IdType $id = null): self
     {
         $this->id = $id;
         return $this;
     }
 
-    /**
-     * Adds as punchingUnitId
-     *
-     * If the control has multiple punching units with separate codes, specify all these codes using elements of this kind. Omit this element if there is a single punching unit whose code is the same as the control code.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\IdType $punchingUnitId
-     */
-    public function addToPunchingUnitId(\IofXmlPhp\Model\IdType $punchingUnitId)
+    public function addToPunchingUnitId(\Petrocki\IofXmlPhp\Model\IdType $punchingUnitId): self
     {
         $this->punchingUnitId[] = $punchingUnitId;
         return $this;
     }
 
-    /**
-     * isset punchingUnitId
-     *
-     * If the control has multiple punching units with separate codes, specify all these codes using elements of this kind. Omit this element if there is a single punching unit whose code is the same as the control code.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetPunchingUnitId($index)
+    public function issetPunchingUnitId(int|string $index): bool
     {
         return isset($this->punchingUnitId[$index]);
     }
 
-    /**
-     * unset punchingUnitId
-     *
-     * If the control has multiple punching units with separate codes, specify all these codes using elements of this kind. Omit this element if there is a single punching unit whose code is the same as the control code.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetPunchingUnitId($index)
+    public function unsetPunchingUnitId(int|string $index): void
     {
         unset($this->punchingUnitId[$index]);
     }
 
     /**
-     * Gets as punchingUnitId
-     *
-     * If the control has multiple punching units with separate codes, specify all these codes using elements of this kind. Omit this element if there is a single punching unit whose code is the same as the control code.
-     *
-     * @return \IofXmlPhp\Model\IdType[]
+     * @return \Petrocki\IofXmlPhp\Model\IdType[]
      */
-    public function getPunchingUnitId()
+    public function getPunchingUnitId(): array
     {
         return $this->punchingUnitId;
     }
 
     /**
-     * Sets a new punchingUnitId
-     *
-     * If the control has multiple punching units with separate codes, specify all these codes using elements of this kind. Omit this element if there is a single punching unit whose code is the same as the control code.
-     *
-     * @param \IofXmlPhp\Model\IdType[] $punchingUnitId
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\IdType[]|null $punchingUnitId
      */
-    public function setPunchingUnitId(?array $punchingUnitId = null)
+    public function setPunchingUnitId(?array $punchingUnitId = null): self
     {
-        $this->punchingUnitId = $punchingUnitId;
+        $this->punchingUnitId = $punchingUnitId ?? [];
         return $this;
     }
 
-    /**
-     * Adds as name
-     *
-     * The name of the control, used for e.g. online controls ('spectator control', 'prewarning').
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\LanguageStringType $name
-     */
-    public function addToName(\IofXmlPhp\Model\LanguageStringType $name)
+    public function addToName(\Petrocki\IofXmlPhp\Model\LanguageStringType $name): self
     {
         $this->name[] = $name;
         return $this;
     }
 
-    /**
-     * isset name
-     *
-     * The name of the control, used for e.g. online controls ('spectator control', 'prewarning').
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetName($index)
+    public function issetName(int|string $index): bool
     {
         return isset($this->name[$index]);
     }
 
-    /**
-     * unset name
-     *
-     * The name of the control, used for e.g. online controls ('spectator control', 'prewarning').
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetName($index)
+    public function unsetName(int|string $index): void
     {
         unset($this->name[$index]);
     }
 
     /**
-     * Gets as name
-     *
-     * The name of the control, used for e.g. online controls ('spectator control', 'prewarning').
-     *
-     * @return \IofXmlPhp\Model\LanguageStringType[]
+     * @return \Petrocki\IofXmlPhp\Model\LanguageStringType[]
      */
-    public function getName()
+    public function getName(): array
     {
         return $this->name;
     }
 
     /**
-     * Sets a new name
-     *
-     * The name of the control, used for e.g. online controls ('spectator control', 'prewarning').
-     *
-     * @param \IofXmlPhp\Model\LanguageStringType[] $name
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\LanguageStringType[]|null $name
      */
-    public function setName(?array $name = null)
+    public function setName(?array $name = null): self
     {
-        $this->name = $name;
+        $this->name = $name ?? [];
         return $this;
     }
 
-    /**
-     * Gets as position
-     *
-     * The geographical position of the control.
-     *
-     * @return \IofXmlPhp\Model\GeoPositionType
-     */
-    public function getPosition()
+    public function getPosition(): ?\Petrocki\IofXmlPhp\Model\GeoPositionType
     {
         return $this->position;
     }
 
-    /**
-     * Sets a new position
-     *
-     * The geographical position of the control.
-     *
-     * @param \IofXmlPhp\Model\GeoPositionType $position
-     * @return self
-     */
-    public function setPosition(?\IofXmlPhp\Model\GeoPositionType $position = null)
+    public function setPosition(?\Petrocki\IofXmlPhp\Model\GeoPositionType $position = null): self
     {
         $this->position = $position;
         return $this;
     }
 
-    /**
-     * Gets as mapPosition
-     *
-     * The position of the control according to tha map's coordinate system.
-     *
-     * @return \IofXmlPhp\Model\MapPositionType
-     */
-    public function getMapPosition()
+    public function getMapPosition(): ?\Petrocki\IofXmlPhp\Model\MapPositionType
     {
         return $this->mapPosition;
     }
 
-    /**
-     * Sets a new mapPosition
-     *
-     * The position of the control according to tha map's coordinate system.
-     *
-     * @param \IofXmlPhp\Model\MapPositionType $mapPosition
-     * @return self
-     */
-    public function setMapPosition(?\IofXmlPhp\Model\MapPositionType $mapPosition = null)
+    public function setMapPosition(?\Petrocki\IofXmlPhp\Model\MapPositionType $mapPosition = null): self
     {
         $this->mapPosition = $mapPosition;
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

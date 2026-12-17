@@ -1,4 +1,4 @@
-IofXmlPhp\Model\ClassStartType:
+Petrocki\IofXmlPhp\Model\ClassStartType:
     properties:
         timeResolution:
             expose: true
@@ -28,7 +28,7 @@ IofXmlPhp\Model\ClassStartType:
             accessor:
                 getter: getClass
                 setter: setClass
-            type: IofXmlPhp\Model\ClassType
+            type: Petrocki\IofXmlPhp\Model\ClassType
         course:
             expose: true
             access_type: public_method
@@ -43,7 +43,7 @@ IofXmlPhp\Model\ClassStartType:
                 inline: true
                 entry_name: Course
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\SimpleRaceCourseType>
+            type: array<Petrocki\IofXmlPhp\Model\SimpleRaceCourseType>
         startName:
             expose: true
             access_type: public_method
@@ -58,7 +58,7 @@ IofXmlPhp\Model\ClassStartType:
                 inline: true
                 entry_name: StartName
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\StartNameType>
+            type: array<Petrocki\IofXmlPhp\Model\StartNameType>
         personStart:
             expose: true
             access_type: public_method
@@ -73,7 +73,7 @@ IofXmlPhp\Model\ClassStartType:
                 inline: true
                 entry_name: PersonStart
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\PersonStartType>
+            type: array<Petrocki\IofXmlPhp\Model\PersonStartType>
         teamStart:
             expose: true
             access_type: public_method
@@ -88,7 +88,7 @@ IofXmlPhp\Model\ClassStartType:
                 inline: true
                 entry_name: TeamStart
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\TeamStartType>
+            type: array<Petrocki\IofXmlPhp\Model\TeamStartType>
         extensions:
             expose: true
             access_type: public_method
@@ -99,4 +99,4 @@ IofXmlPhp\Model\ClassStartType:
             accessor:
                 getter: getExtensions
                 setter: setExtensions
-            type: IofXmlPhp\Model\ExtensionsType
+            type: Petrocki\IofXmlPhp\Model\ExtensionsType

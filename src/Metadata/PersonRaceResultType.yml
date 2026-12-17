@@ -1,4 +1,4 @@
-IofXmlPhp\Model\PersonRaceResultType:
+Petrocki\IofXmlPhp\Model\PersonRaceResultType:
     properties:
         raceNumber:
             expose: true
@@ -100,7 +100,7 @@ IofXmlPhp\Model\PersonRaceResultType:
                 inline: true
                 entry_name: Score
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\ScoreType>
+            type: array<Petrocki\IofXmlPhp\Model\ScoreType>
         overallResult:
             expose: true
             access_type: public_method
@@ -111,7 +111,7 @@ IofXmlPhp\Model\PersonRaceResultType:
             accessor:
                 getter: getOverallResult
                 setter: setOverallResult
-            type: IofXmlPhp\Model\OverallResultType
+            type: Petrocki\IofXmlPhp\Model\OverallResultType
         course:
             expose: true
             access_type: public_method
@@ -122,7 +122,7 @@ IofXmlPhp\Model\PersonRaceResultType:
             accessor:
                 getter: getCourse
                 setter: setCourse
-            type: IofXmlPhp\Model\SimpleCourseType
+            type: Petrocki\IofXmlPhp\Model\SimpleCourseType
         splitTime:
             expose: true
             access_type: public_method
@@ -137,7 +137,7 @@ IofXmlPhp\Model\PersonRaceResultType:
                 inline: true
                 entry_name: SplitTime
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\SplitTimeType>
+            type: array<Petrocki\IofXmlPhp\Model\SplitTimeType>
         controlAnswer:
             expose: true
             access_type: public_method
@@ -152,7 +152,7 @@ IofXmlPhp\Model\PersonRaceResultType:
                 inline: true
                 entry_name: ControlAnswer
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\ControlAnswerType>
+            type: array<Petrocki\IofXmlPhp\Model\ControlAnswerType>
         route:
             expose: true
             access_type: public_method
@@ -178,7 +178,7 @@ IofXmlPhp\Model\PersonRaceResultType:
                 inline: true
                 entry_name: ControlCard
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\ControlCardType>
+            type: array<Petrocki\IofXmlPhp\Model\ControlCardType>
         assignedFee:
             expose: true
             access_type: public_method
@@ -193,7 +193,7 @@ IofXmlPhp\Model\PersonRaceResultType:
                 inline: true
                 entry_name: AssignedFee
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\AssignedFeeType>
+            type: array<Petrocki\IofXmlPhp\Model\AssignedFeeType>
         serviceRequest:
             expose: true
             access_type: public_method
@@ -208,7 +208,7 @@ IofXmlPhp\Model\PersonRaceResultType:
                 inline: true
                 entry_name: ServiceRequest
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\ServiceRequestType>
+            type: array<Petrocki\IofXmlPhp\Model\ServiceRequestType>
         extensions:
             expose: true
             access_type: public_method
@@ -219,4 +219,4 @@ IofXmlPhp\Model\PersonRaceResultType:
             accessor:
                 getter: getExtensions
                 setter: setExtensions
-            type: IofXmlPhp\Model\ExtensionsType
+            type: Petrocki\IofXmlPhp\Model\ExtensionsType

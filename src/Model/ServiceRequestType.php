@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing ServiceRequestType
@@ -10,295 +10,147 @@ namespace IofXmlPhp\Model;
  */
 class ServiceRequestType
 {
-    /**
-     * @var \DateTime $modifyTime
-     */
-    private $modifyTime = null;
+    private ?\DateTime $modifyTime = null;
 
-    /**
-     * @var \IofXmlPhp\Model\IdType $id
-     */
-    private $id = null;
+    private ?\Petrocki\IofXmlPhp\Model\IdType $id = null;
 
     /**
      * The service that is requested.
-     *
-     * @var \IofXmlPhp\Model\ServiceType $service
      */
-    private $service = null;
+    private ?\Petrocki\IofXmlPhp\Model\ServiceType $service = null;
 
     /**
      * The quantity (number of instances) of the service that is requested.
-     *
-     * @var float $requestedQuantity
      */
-    private $requestedQuantity = null;
+    private ?float $requestedQuantity = null;
 
     /**
      * The quantity (number of instances) of the service that has been delivered. Can differ from RequestedQuantity when the available number of instances of a service is limited.
-     *
-     * @var float $deliveredQuantity
      */
-    private $deliveredQuantity = null;
+    private ?float $deliveredQuantity = null;
 
     /**
      * Any extra information or comment attached to the service request.
-     *
-     * @var string $comment
      */
-    private $comment = null;
+    private ?string $comment = null;
 
     /**
      * The fees related to this service request.
      *
-     * @var \IofXmlPhp\Model\AssignedFeeType[] $assignedFee
+     * @var \Petrocki\IofXmlPhp\Model\AssignedFeeType[]
      */
-    private $assignedFee = [
-        
-    ];
+    private array $assignedFee = [];
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Gets as modifyTime
-     *
-     * @return \DateTime
-     */
-    public function getModifyTime()
+    public function getModifyTime(): ?\DateTime
     {
         return $this->modifyTime;
     }
 
-    /**
-     * Sets a new modifyTime
-     *
-     * @param \DateTime $modifyTime
-     * @return self
-     */
-    public function setModifyTime(\DateTime $modifyTime)
+    public function setModifyTime(\DateTime $modifyTime): self
     {
         $this->modifyTime = $modifyTime;
         return $this;
     }
 
-    /**
-     * Gets as id
-     *
-     * @return \IofXmlPhp\Model\IdType
-     */
-    public function getId()
+    public function getId(): ?\Petrocki\IofXmlPhp\Model\IdType
     {
         return $this->id;
     }
 
-    /**
-     * Sets a new id
-     *
-     * @param \IofXmlPhp\Model\IdType $id
-     * @return self
-     */
-    public function setId(?\IofXmlPhp\Model\IdType $id = null)
+    public function setId(?\Petrocki\IofXmlPhp\Model\IdType $id = null): self
     {
         $this->id = $id;
         return $this;
     }
 
-    /**
-     * Gets as service
-     *
-     * The service that is requested.
-     *
-     * @return \IofXmlPhp\Model\ServiceType
-     */
-    public function getService()
+    public function getService(): ?\Petrocki\IofXmlPhp\Model\ServiceType
     {
         return $this->service;
     }
 
-    /**
-     * Sets a new service
-     *
-     * The service that is requested.
-     *
-     * @param \IofXmlPhp\Model\ServiceType $service
-     * @return self
-     */
-    public function setService(\IofXmlPhp\Model\ServiceType $service)
+    public function setService(\Petrocki\IofXmlPhp\Model\ServiceType $service): self
     {
         $this->service = $service;
         return $this;
     }
 
-    /**
-     * Gets as requestedQuantity
-     *
-     * The quantity (number of instances) of the service that is requested.
-     *
-     * @return float
-     */
-    public function getRequestedQuantity()
+    public function getRequestedQuantity(): ?float
     {
         return $this->requestedQuantity;
     }
 
-    /**
-     * Sets a new requestedQuantity
-     *
-     * The quantity (number of instances) of the service that is requested.
-     *
-     * @param float $requestedQuantity
-     * @return self
-     */
-    public function setRequestedQuantity($requestedQuantity)
+    public function setRequestedQuantity(?float $requestedQuantity): self
     {
         $this->requestedQuantity = $requestedQuantity;
         return $this;
     }
 
-    /**
-     * Gets as deliveredQuantity
-     *
-     * The quantity (number of instances) of the service that has been delivered. Can differ from RequestedQuantity when the available number of instances of a service is limited.
-     *
-     * @return float
-     */
-    public function getDeliveredQuantity()
+    public function getDeliveredQuantity(): ?float
     {
         return $this->deliveredQuantity;
     }
 
-    /**
-     * Sets a new deliveredQuantity
-     *
-     * The quantity (number of instances) of the service that has been delivered. Can differ from RequestedQuantity when the available number of instances of a service is limited.
-     *
-     * @param float $deliveredQuantity
-     * @return self
-     */
-    public function setDeliveredQuantity($deliveredQuantity)
+    public function setDeliveredQuantity(?float $deliveredQuantity): self
     {
         $this->deliveredQuantity = $deliveredQuantity;
         return $this;
     }
 
-    /**
-     * Gets as comment
-     *
-     * Any extra information or comment attached to the service request.
-     *
-     * @return string
-     */
-    public function getComment()
+    public function getComment(): ?string
     {
         return $this->comment;
     }
 
-    /**
-     * Sets a new comment
-     *
-     * Any extra information or comment attached to the service request.
-     *
-     * @param string $comment
-     * @return self
-     */
-    public function setComment($comment)
+    public function setComment(?string $comment): self
     {
         $this->comment = $comment;
         return $this;
     }
 
-    /**
-     * Adds as assignedFee
-     *
-     * The fees related to this service request.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\AssignedFeeType $assignedFee
-     */
-    public function addToAssignedFee(\IofXmlPhp\Model\AssignedFeeType $assignedFee)
+    public function addToAssignedFee(\Petrocki\IofXmlPhp\Model\AssignedFeeType $assignedFee): self
     {
         $this->assignedFee[] = $assignedFee;
         return $this;
     }
 
-    /**
-     * isset assignedFee
-     *
-     * The fees related to this service request.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetAssignedFee($index)
+    public function issetAssignedFee(int|string $index): bool
     {
         return isset($this->assignedFee[$index]);
     }
 
-    /**
-     * unset assignedFee
-     *
-     * The fees related to this service request.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetAssignedFee($index)
+    public function unsetAssignedFee(int|string $index): void
     {
         unset($this->assignedFee[$index]);
     }
 
     /**
-     * Gets as assignedFee
-     *
-     * The fees related to this service request.
-     *
-     * @return \IofXmlPhp\Model\AssignedFeeType[]
+     * @return \Petrocki\IofXmlPhp\Model\AssignedFeeType[]
      */
-    public function getAssignedFee()
+    public function getAssignedFee(): array
     {
         return $this->assignedFee;
     }
 
     /**
-     * Sets a new assignedFee
-     *
-     * The fees related to this service request.
-     *
-     * @param \IofXmlPhp\Model\AssignedFeeType[] $assignedFee
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\AssignedFeeType[]|null $assignedFee
      */
-    public function setAssignedFee(?array $assignedFee = null)
+    public function setAssignedFee(?array $assignedFee = null): self
     {
-        $this->assignedFee = $assignedFee;
+        $this->assignedFee = $assignedFee ?? [];
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

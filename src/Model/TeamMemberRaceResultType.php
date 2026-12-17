@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing TeamMemberRaceResultType
@@ -12,995 +12,511 @@ class TeamMemberRaceResultType
 {
     /**
      * The ordinal number of the race that the information belongs to for a multi-race event, starting at 1.
-     *
-     * @var int $raceNumber
      */
-    private $raceNumber = null;
+    private ?int $raceNumber = null;
 
     /**
      * In case of a relay, this is the number of the leg that the team member takes part in.
-     *
-     * @var int $leg
      */
-    private $leg = null;
+    private ?int $leg = null;
 
     /**
      * In case of a relay with parallel legs, this defines the team member's starting order of the leg within the team.
-     *
-     * @var int $legOrder
      */
-    private $legOrder = null;
+    private ?int $legOrder = null;
 
     /**
      * The bib number that the team member that the result belongs to is wearing.
-     *
-     * @var string $bibNumber
      */
-    private $bibNumber = null;
+    private ?string $bibNumber = null;
 
     /**
      * The time when the team member that the result belongs to started, expressed in ISO 8601 format.
-     *
-     * @var \DateTime $startTime
      */
-    private $startTime = null;
+    private ?\DateTime $startTime = null;
 
     /**
      * The time when the team member that the result belongs to finished, expressed in ISO 8601 format.
-     *
-     * @var \DateTime $finishTime
      */
-    private $finishTime = null;
+    private ?\DateTime $finishTime = null;
 
     /**
      * The time, in seconds, that is shown in the result list. Fractions of seconds (e.g. 258.7) may be used if the time resolution is higher than one second.
-     *
-     * @var float $time
      */
-    private $time = null;
+    private ?float $time = null;
 
     /**
      * The time, in seconds, that the the team member is behind the winner. Fractions of seconds (e.g. 258.7) may be used if the time resolution is higher than one second.
      *
-     * @var \IofXmlPhp\Model\TeamMemberRaceResultType\TimeBehindAType[] $timeBehind
+     * @var \Petrocki\IofXmlPhp\Model\TeamMemberRaceResultType\TimeBehindAType[]
      */
-    private $timeBehind = [
-        
-    ];
+    private array $timeBehind = [];
 
     /**
      * The position in the result list for the person that the result belongs to. This element should only be present when the Status element is set to OK.
      *
-     * @var \IofXmlPhp\Model\TeamMemberRaceResultType\PositionAType[] $position
+     * @var \Petrocki\IofXmlPhp\Model\TeamMemberRaceResultType\PositionAType[]
      */
-    private $position = [
-        
-    ];
+    private array $position = [];
 
     /**
      * The status of the result.
-     *
-     * @var string $status
      */
-    private $status = null;
+    private ?string $status = null;
 
     /**
      * Any scores that are attached to the result, e.g. World Ranking points.
      *
-     * @var \IofXmlPhp\Model\ScoreType[] $score
+     * @var \Petrocki\IofXmlPhp\Model\ScoreType[]
      */
-    private $score = [
-        
-    ];
+    private array $score = [];
 
     /**
      * Holds the result after the current leg for the team.
-     *
-     * @var \IofXmlPhp\Model\OverallResultType $overallResult
      */
-    private $overallResult = null;
+    private ?\Petrocki\IofXmlPhp\Model\OverallResultType $overallResult = null;
 
     /**
      * Defines the course assigned to the person.
-     *
-     * @var \IofXmlPhp\Model\SimpleCourseType $course
      */
-    private $course = null;
+    private ?\Petrocki\IofXmlPhp\Model\SimpleCourseType $course = null;
 
     /**
      * Contains the times at each control of the course. Each control of the team member's course has to be defined in a SplitTime element, even if the control has not been punched. Start and finish times must not be present as SplitTime elements.
      *
-     * @var \IofXmlPhp\Model\SplitTimeType[] $splitTime
+     * @var \Petrocki\IofXmlPhp\Model\SplitTimeType[]
      */
-    private $splitTime = [
-        
-    ];
+    private array $splitTime = [];
 
     /**
      * Defines the answer for a trail-O control.
      *
-     * @var \IofXmlPhp\Model\ControlAnswerType[] $controlAnswer
+     * @var \Petrocki\IofXmlPhp\Model\ControlAnswerType[]
      */
-    private $controlAnswer = [
-        
-    ];
+    private array $controlAnswer = [];
 
     /**
      * Defines the person's route recorded by a tracking device.
-     *
-     * @var string $route
      */
-    private $route = null;
+    private ?string $route = null;
 
     /**
      * Defines the control card assigned to the person. Multiple control cards can be specified, e.g. one for punch checking and another for timing.
      *
-     * @var \IofXmlPhp\Model\ControlCardType[] $controlCard
+     * @var \Petrocki\IofXmlPhp\Model\ControlCardType[]
      */
-    private $controlCard = [
-        
-    ];
+    private array $controlCard = [];
 
     /**
      * Defines the fees that the team member has been assigned.
      *
-     * @var \IofXmlPhp\Model\AssignedFeeType[] $assignedFee
+     * @var \Petrocki\IofXmlPhp\Model\AssignedFeeType[]
      */
-    private $assignedFee = [
-        
-    ];
+    private array $assignedFee = [];
 
     /**
      * Defines the services requested by the team member.
      *
-     * @var \IofXmlPhp\Model\ServiceRequestType[] $serviceRequest
+     * @var \Petrocki\IofXmlPhp\Model\ServiceRequestType[]
      */
-    private $serviceRequest = [
-        
-    ];
+    private array $serviceRequest = [];
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Gets as raceNumber
-     *
-     * The ordinal number of the race that the information belongs to for a multi-race event, starting at 1.
-     *
-     * @return int
-     */
-    public function getRaceNumber()
+    public function getRaceNumber(): ?int
     {
         return $this->raceNumber;
     }
 
-    /**
-     * Sets a new raceNumber
-     *
-     * The ordinal number of the race that the information belongs to for a multi-race event, starting at 1.
-     *
-     * @param int $raceNumber
-     * @return self
-     */
-    public function setRaceNumber($raceNumber)
+    public function setRaceNumber(?int $raceNumber): self
     {
         $this->raceNumber = $raceNumber;
         return $this;
     }
 
-    /**
-     * Gets as leg
-     *
-     * In case of a relay, this is the number of the leg that the team member takes part in.
-     *
-     * @return int
-     */
-    public function getLeg()
+    public function getLeg(): ?int
     {
         return $this->leg;
     }
 
-    /**
-     * Sets a new leg
-     *
-     * In case of a relay, this is the number of the leg that the team member takes part in.
-     *
-     * @param int $leg
-     * @return self
-     */
-    public function setLeg($leg)
+    public function setLeg(?int $leg): self
     {
         $this->leg = $leg;
         return $this;
     }
 
-    /**
-     * Gets as legOrder
-     *
-     * In case of a relay with parallel legs, this defines the team member's starting order of the leg within the team.
-     *
-     * @return int
-     */
-    public function getLegOrder()
+    public function getLegOrder(): ?int
     {
         return $this->legOrder;
     }
 
-    /**
-     * Sets a new legOrder
-     *
-     * In case of a relay with parallel legs, this defines the team member's starting order of the leg within the team.
-     *
-     * @param int $legOrder
-     * @return self
-     */
-    public function setLegOrder($legOrder)
+    public function setLegOrder(?int $legOrder): self
     {
         $this->legOrder = $legOrder;
         return $this;
     }
 
-    /**
-     * Gets as bibNumber
-     *
-     * The bib number that the team member that the result belongs to is wearing.
-     *
-     * @return string
-     */
-    public function getBibNumber()
+    public function getBibNumber(): ?string
     {
         return $this->bibNumber;
     }
 
-    /**
-     * Sets a new bibNumber
-     *
-     * The bib number that the team member that the result belongs to is wearing.
-     *
-     * @param string $bibNumber
-     * @return self
-     */
-    public function setBibNumber($bibNumber)
+    public function setBibNumber(?string $bibNumber): self
     {
         $this->bibNumber = $bibNumber;
         return $this;
     }
 
-    /**
-     * Gets as startTime
-     *
-     * The time when the team member that the result belongs to started, expressed in ISO 8601 format.
-     *
-     * @return \DateTime
-     */
-    public function getStartTime()
+    public function getStartTime(): ?\DateTime
     {
         return $this->startTime;
     }
 
-    /**
-     * Sets a new startTime
-     *
-     * The time when the team member that the result belongs to started, expressed in ISO 8601 format.
-     *
-     * @param \DateTime $startTime
-     * @return self
-     */
-    public function setStartTime(?\DateTime $startTime = null)
+    public function setStartTime(?\DateTime $startTime = null): self
     {
         $this->startTime = $startTime;
         return $this;
     }
 
-    /**
-     * Gets as finishTime
-     *
-     * The time when the team member that the result belongs to finished, expressed in ISO 8601 format.
-     *
-     * @return \DateTime
-     */
-    public function getFinishTime()
+    public function getFinishTime(): ?\DateTime
     {
         return $this->finishTime;
     }
 
-    /**
-     * Sets a new finishTime
-     *
-     * The time when the team member that the result belongs to finished, expressed in ISO 8601 format.
-     *
-     * @param \DateTime $finishTime
-     * @return self
-     */
-    public function setFinishTime(?\DateTime $finishTime = null)
+    public function setFinishTime(?\DateTime $finishTime = null): self
     {
         $this->finishTime = $finishTime;
         return $this;
     }
 
-    /**
-     * Gets as time
-     *
-     * The time, in seconds, that is shown in the result list. Fractions of seconds (e.g. 258.7) may be used if the time resolution is higher than one second.
-     *
-     * @return float
-     */
-    public function getTime()
+    public function getTime(): ?float
     {
         return $this->time;
     }
 
-    /**
-     * Sets a new time
-     *
-     * The time, in seconds, that is shown in the result list. Fractions of seconds (e.g. 258.7) may be used if the time resolution is higher than one second.
-     *
-     * @param float $time
-     * @return self
-     */
-    public function setTime($time)
+    public function setTime(?float $time): self
     {
         $this->time = $time;
         return $this;
     }
 
-    /**
-     * Adds as timeBehind
-     *
-     * The time, in seconds, that the the team member is behind the winner. Fractions of seconds (e.g. 258.7) may be used if the time resolution is higher than one second.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\TeamMemberRaceResultType\TimeBehindAType $timeBehind
-     */
-    public function addToTimeBehind(\IofXmlPhp\Model\TeamMemberRaceResultType\TimeBehindAType $timeBehind)
+    public function addToTimeBehind(\Petrocki\IofXmlPhp\Model\TeamMemberRaceResultType\TimeBehindAType $timeBehind): self
     {
         $this->timeBehind[] = $timeBehind;
         return $this;
     }
 
-    /**
-     * isset timeBehind
-     *
-     * The time, in seconds, that the the team member is behind the winner. Fractions of seconds (e.g. 258.7) may be used if the time resolution is higher than one second.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetTimeBehind($index)
+    public function issetTimeBehind(int|string $index): bool
     {
         return isset($this->timeBehind[$index]);
     }
 
-    /**
-     * unset timeBehind
-     *
-     * The time, in seconds, that the the team member is behind the winner. Fractions of seconds (e.g. 258.7) may be used if the time resolution is higher than one second.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetTimeBehind($index)
+    public function unsetTimeBehind(int|string $index): void
     {
         unset($this->timeBehind[$index]);
     }
 
     /**
-     * Gets as timeBehind
-     *
-     * The time, in seconds, that the the team member is behind the winner. Fractions of seconds (e.g. 258.7) may be used if the time resolution is higher than one second.
-     *
-     * @return \IofXmlPhp\Model\TeamMemberRaceResultType\TimeBehindAType[]
+     * @return \Petrocki\IofXmlPhp\Model\TeamMemberRaceResultType\TimeBehindAType[]
      */
-    public function getTimeBehind()
+    public function getTimeBehind(): array
     {
         return $this->timeBehind;
     }
 
     /**
-     * Sets a new timeBehind
-     *
-     * The time, in seconds, that the the team member is behind the winner. Fractions of seconds (e.g. 258.7) may be used if the time resolution is higher than one second.
-     *
-     * @param \IofXmlPhp\Model\TeamMemberRaceResultType\TimeBehindAType[] $timeBehind
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\TeamMemberRaceResultType\TimeBehindAType[]|null $timeBehind
      */
-    public function setTimeBehind(?array $timeBehind = null)
+    public function setTimeBehind(?array $timeBehind = null): self
     {
-        $this->timeBehind = $timeBehind;
+        $this->timeBehind = $timeBehind ?? [];
         return $this;
     }
 
-    /**
-     * Adds as position
-     *
-     * The position in the result list for the person that the result belongs to. This element should only be present when the Status element is set to OK.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\TeamMemberRaceResultType\PositionAType $position
-     */
-    public function addToPosition(\IofXmlPhp\Model\TeamMemberRaceResultType\PositionAType $position)
+    public function addToPosition(\Petrocki\IofXmlPhp\Model\TeamMemberRaceResultType\PositionAType $position): self
     {
         $this->position[] = $position;
         return $this;
     }
 
-    /**
-     * isset position
-     *
-     * The position in the result list for the person that the result belongs to. This element should only be present when the Status element is set to OK.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetPosition($index)
+    public function issetPosition(int|string $index): bool
     {
         return isset($this->position[$index]);
     }
 
-    /**
-     * unset position
-     *
-     * The position in the result list for the person that the result belongs to. This element should only be present when the Status element is set to OK.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetPosition($index)
+    public function unsetPosition(int|string $index): void
     {
         unset($this->position[$index]);
     }
 
     /**
-     * Gets as position
-     *
-     * The position in the result list for the person that the result belongs to. This element should only be present when the Status element is set to OK.
-     *
-     * @return \IofXmlPhp\Model\TeamMemberRaceResultType\PositionAType[]
+     * @return \Petrocki\IofXmlPhp\Model\TeamMemberRaceResultType\PositionAType[]
      */
-    public function getPosition()
+    public function getPosition(): array
     {
         return $this->position;
     }
 
     /**
-     * Sets a new position
-     *
-     * The position in the result list for the person that the result belongs to. This element should only be present when the Status element is set to OK.
-     *
-     * @param \IofXmlPhp\Model\TeamMemberRaceResultType\PositionAType[] $position
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\TeamMemberRaceResultType\PositionAType[]|null $position
      */
-    public function setPosition(?array $position = null)
+    public function setPosition(?array $position = null): self
     {
-        $this->position = $position;
+        $this->position = $position ?? [];
         return $this;
     }
 
-    /**
-     * Gets as status
-     *
-     * The status of the result.
-     *
-     * @return string
-     */
-    public function getStatus()
+    public function getStatus(): ?string
     {
         return $this->status;
     }
 
-    /**
-     * Sets a new status
-     *
-     * The status of the result.
-     *
-     * @param string $status
-     * @return self
-     */
-    public function setStatus($status)
+    public function setStatus(?string $status): self
     {
         $this->status = $status;
         return $this;
     }
 
-    /**
-     * Adds as score
-     *
-     * Any scores that are attached to the result, e.g. World Ranking points.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\ScoreType $score
-     */
-    public function addToScore(\IofXmlPhp\Model\ScoreType $score)
+    public function addToScore(\Petrocki\IofXmlPhp\Model\ScoreType $score): self
     {
         $this->score[] = $score;
         return $this;
     }
 
-    /**
-     * isset score
-     *
-     * Any scores that are attached to the result, e.g. World Ranking points.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetScore($index)
+    public function issetScore(int|string $index): bool
     {
         return isset($this->score[$index]);
     }
 
-    /**
-     * unset score
-     *
-     * Any scores that are attached to the result, e.g. World Ranking points.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetScore($index)
+    public function unsetScore(int|string $index): void
     {
         unset($this->score[$index]);
     }
 
     /**
-     * Gets as score
-     *
-     * Any scores that are attached to the result, e.g. World Ranking points.
-     *
-     * @return \IofXmlPhp\Model\ScoreType[]
+     * @return \Petrocki\IofXmlPhp\Model\ScoreType[]
      */
-    public function getScore()
+    public function getScore(): array
     {
         return $this->score;
     }
 
     /**
-     * Sets a new score
-     *
-     * Any scores that are attached to the result, e.g. World Ranking points.
-     *
-     * @param \IofXmlPhp\Model\ScoreType[] $score
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\ScoreType[]|null $score
      */
-    public function setScore(?array $score = null)
+    public function setScore(?array $score = null): self
     {
-        $this->score = $score;
+        $this->score = $score ?? [];
         return $this;
     }
 
-    /**
-     * Gets as overallResult
-     *
-     * Holds the result after the current leg for the team.
-     *
-     * @return \IofXmlPhp\Model\OverallResultType
-     */
-    public function getOverallResult()
+    public function getOverallResult(): ?\Petrocki\IofXmlPhp\Model\OverallResultType
     {
         return $this->overallResult;
     }
 
-    /**
-     * Sets a new overallResult
-     *
-     * Holds the result after the current leg for the team.
-     *
-     * @param \IofXmlPhp\Model\OverallResultType $overallResult
-     * @return self
-     */
-    public function setOverallResult(?\IofXmlPhp\Model\OverallResultType $overallResult = null)
+    public function setOverallResult(?\Petrocki\IofXmlPhp\Model\OverallResultType $overallResult = null): self
     {
         $this->overallResult = $overallResult;
         return $this;
     }
 
-    /**
-     * Gets as course
-     *
-     * Defines the course assigned to the person.
-     *
-     * @return \IofXmlPhp\Model\SimpleCourseType
-     */
-    public function getCourse()
+    public function getCourse(): ?\Petrocki\IofXmlPhp\Model\SimpleCourseType
     {
         return $this->course;
     }
 
-    /**
-     * Sets a new course
-     *
-     * Defines the course assigned to the person.
-     *
-     * @param \IofXmlPhp\Model\SimpleCourseType $course
-     * @return self
-     */
-    public function setCourse(?\IofXmlPhp\Model\SimpleCourseType $course = null)
+    public function setCourse(?\Petrocki\IofXmlPhp\Model\SimpleCourseType $course = null): self
     {
         $this->course = $course;
         return $this;
     }
 
-    /**
-     * Adds as splitTime
-     *
-     * Contains the times at each control of the course. Each control of the team member's course has to be defined in a SplitTime element, even if the control has not been punched. Start and finish times must not be present as SplitTime elements.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\SplitTimeType $splitTime
-     */
-    public function addToSplitTime(\IofXmlPhp\Model\SplitTimeType $splitTime)
+    public function addToSplitTime(\Petrocki\IofXmlPhp\Model\SplitTimeType $splitTime): self
     {
         $this->splitTime[] = $splitTime;
         return $this;
     }
 
-    /**
-     * isset splitTime
-     *
-     * Contains the times at each control of the course. Each control of the team member's course has to be defined in a SplitTime element, even if the control has not been punched. Start and finish times must not be present as SplitTime elements.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetSplitTime($index)
+    public function issetSplitTime(int|string $index): bool
     {
         return isset($this->splitTime[$index]);
     }
 
-    /**
-     * unset splitTime
-     *
-     * Contains the times at each control of the course. Each control of the team member's course has to be defined in a SplitTime element, even if the control has not been punched. Start and finish times must not be present as SplitTime elements.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetSplitTime($index)
+    public function unsetSplitTime(int|string $index): void
     {
         unset($this->splitTime[$index]);
     }
 
     /**
-     * Gets as splitTime
-     *
-     * Contains the times at each control of the course. Each control of the team member's course has to be defined in a SplitTime element, even if the control has not been punched. Start and finish times must not be present as SplitTime elements.
-     *
-     * @return \IofXmlPhp\Model\SplitTimeType[]
+     * @return \Petrocki\IofXmlPhp\Model\SplitTimeType[]
      */
-    public function getSplitTime()
+    public function getSplitTime(): array
     {
         return $this->splitTime;
     }
 
     /**
-     * Sets a new splitTime
-     *
-     * Contains the times at each control of the course. Each control of the team member's course has to be defined in a SplitTime element, even if the control has not been punched. Start and finish times must not be present as SplitTime elements.
-     *
-     * @param \IofXmlPhp\Model\SplitTimeType[] $splitTime
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\SplitTimeType[]|null $splitTime
      */
-    public function setSplitTime(?array $splitTime = null)
+    public function setSplitTime(?array $splitTime = null): self
     {
-        $this->splitTime = $splitTime;
+        $this->splitTime = $splitTime ?? [];
         return $this;
     }
 
-    /**
-     * Adds as controlAnswer
-     *
-     * Defines the answer for a trail-O control.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\ControlAnswerType $controlAnswer
-     */
-    public function addToControlAnswer(\IofXmlPhp\Model\ControlAnswerType $controlAnswer)
+    public function addToControlAnswer(\Petrocki\IofXmlPhp\Model\ControlAnswerType $controlAnswer): self
     {
         $this->controlAnswer[] = $controlAnswer;
         return $this;
     }
 
-    /**
-     * isset controlAnswer
-     *
-     * Defines the answer for a trail-O control.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetControlAnswer($index)
+    public function issetControlAnswer(int|string $index): bool
     {
         return isset($this->controlAnswer[$index]);
     }
 
-    /**
-     * unset controlAnswer
-     *
-     * Defines the answer for a trail-O control.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetControlAnswer($index)
+    public function unsetControlAnswer(int|string $index): void
     {
         unset($this->controlAnswer[$index]);
     }
 
     /**
-     * Gets as controlAnswer
-     *
-     * Defines the answer for a trail-O control.
-     *
-     * @return \IofXmlPhp\Model\ControlAnswerType[]
+     * @return \Petrocki\IofXmlPhp\Model\ControlAnswerType[]
      */
-    public function getControlAnswer()
+    public function getControlAnswer(): array
     {
         return $this->controlAnswer;
     }
 
     /**
-     * Sets a new controlAnswer
-     *
-     * Defines the answer for a trail-O control.
-     *
-     * @param \IofXmlPhp\Model\ControlAnswerType[] $controlAnswer
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\ControlAnswerType[]|null $controlAnswer
      */
-    public function setControlAnswer(?array $controlAnswer = null)
+    public function setControlAnswer(?array $controlAnswer = null): self
     {
-        $this->controlAnswer = $controlAnswer;
+        $this->controlAnswer = $controlAnswer ?? [];
         return $this;
     }
 
-    /**
-     * Gets as route
-     *
-     * Defines the person's route recorded by a tracking device.
-     *
-     * @return string
-     */
-    public function getRoute()
+    public function getRoute(): ?string
     {
         return $this->route;
     }
 
-    /**
-     * Sets a new route
-     *
-     * Defines the person's route recorded by a tracking device.
-     *
-     * @param string $route
-     * @return self
-     */
-    public function setRoute($route)
+    public function setRoute(?string $route): self
     {
         $this->route = $route;
         return $this;
     }
 
-    /**
-     * Adds as controlCard
-     *
-     * Defines the control card assigned to the person. Multiple control cards can be specified, e.g. one for punch checking and another for timing.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\ControlCardType $controlCard
-     */
-    public function addToControlCard(\IofXmlPhp\Model\ControlCardType $controlCard)
+    public function addToControlCard(\Petrocki\IofXmlPhp\Model\ControlCardType $controlCard): self
     {
         $this->controlCard[] = $controlCard;
         return $this;
     }
 
-    /**
-     * isset controlCard
-     *
-     * Defines the control card assigned to the person. Multiple control cards can be specified, e.g. one for punch checking and another for timing.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetControlCard($index)
+    public function issetControlCard(int|string $index): bool
     {
         return isset($this->controlCard[$index]);
     }
 
-    /**
-     * unset controlCard
-     *
-     * Defines the control card assigned to the person. Multiple control cards can be specified, e.g. one for punch checking and another for timing.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetControlCard($index)
+    public function unsetControlCard(int|string $index): void
     {
         unset($this->controlCard[$index]);
     }
 
     /**
-     * Gets as controlCard
-     *
-     * Defines the control card assigned to the person. Multiple control cards can be specified, e.g. one for punch checking and another for timing.
-     *
-     * @return \IofXmlPhp\Model\ControlCardType[]
+     * @return \Petrocki\IofXmlPhp\Model\ControlCardType[]
      */
-    public function getControlCard()
+    public function getControlCard(): array
     {
         return $this->controlCard;
     }
 
     /**
-     * Sets a new controlCard
-     *
-     * Defines the control card assigned to the person. Multiple control cards can be specified, e.g. one for punch checking and another for timing.
-     *
-     * @param \IofXmlPhp\Model\ControlCardType[] $controlCard
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\ControlCardType[]|null $controlCard
      */
-    public function setControlCard(?array $controlCard = null)
+    public function setControlCard(?array $controlCard = null): self
     {
-        $this->controlCard = $controlCard;
+        $this->controlCard = $controlCard ?? [];
         return $this;
     }
 
-    /**
-     * Adds as assignedFee
-     *
-     * Defines the fees that the team member has been assigned.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\AssignedFeeType $assignedFee
-     */
-    public function addToAssignedFee(\IofXmlPhp\Model\AssignedFeeType $assignedFee)
+    public function addToAssignedFee(\Petrocki\IofXmlPhp\Model\AssignedFeeType $assignedFee): self
     {
         $this->assignedFee[] = $assignedFee;
         return $this;
     }
 
-    /**
-     * isset assignedFee
-     *
-     * Defines the fees that the team member has been assigned.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetAssignedFee($index)
+    public function issetAssignedFee(int|string $index): bool
     {
         return isset($this->assignedFee[$index]);
     }
 
-    /**
-     * unset assignedFee
-     *
-     * Defines the fees that the team member has been assigned.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetAssignedFee($index)
+    public function unsetAssignedFee(int|string $index): void
     {
         unset($this->assignedFee[$index]);
     }
 
     /**
-     * Gets as assignedFee
-     *
-     * Defines the fees that the team member has been assigned.
-     *
-     * @return \IofXmlPhp\Model\AssignedFeeType[]
+     * @return \Petrocki\IofXmlPhp\Model\AssignedFeeType[]
      */
-    public function getAssignedFee()
+    public function getAssignedFee(): array
     {
         return $this->assignedFee;
     }
 
     /**
-     * Sets a new assignedFee
-     *
-     * Defines the fees that the team member has been assigned.
-     *
-     * @param \IofXmlPhp\Model\AssignedFeeType[] $assignedFee
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\AssignedFeeType[]|null $assignedFee
      */
-    public function setAssignedFee(?array $assignedFee = null)
+    public function setAssignedFee(?array $assignedFee = null): self
     {
-        $this->assignedFee = $assignedFee;
+        $this->assignedFee = $assignedFee ?? [];
         return $this;
     }
 
-    /**
-     * Adds as serviceRequest
-     *
-     * Defines the services requested by the team member.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\ServiceRequestType $serviceRequest
-     */
-    public function addToServiceRequest(\IofXmlPhp\Model\ServiceRequestType $serviceRequest)
+    public function addToServiceRequest(\Petrocki\IofXmlPhp\Model\ServiceRequestType $serviceRequest): self
     {
         $this->serviceRequest[] = $serviceRequest;
         return $this;
     }
 
-    /**
-     * isset serviceRequest
-     *
-     * Defines the services requested by the team member.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetServiceRequest($index)
+    public function issetServiceRequest(int|string $index): bool
     {
         return isset($this->serviceRequest[$index]);
     }
 
-    /**
-     * unset serviceRequest
-     *
-     * Defines the services requested by the team member.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetServiceRequest($index)
+    public function unsetServiceRequest(int|string $index): void
     {
         unset($this->serviceRequest[$index]);
     }
 
     /**
-     * Gets as serviceRequest
-     *
-     * Defines the services requested by the team member.
-     *
-     * @return \IofXmlPhp\Model\ServiceRequestType[]
+     * @return \Petrocki\IofXmlPhp\Model\ServiceRequestType[]
      */
-    public function getServiceRequest()
+    public function getServiceRequest(): array
     {
         return $this->serviceRequest;
     }
 
     /**
-     * Sets a new serviceRequest
-     *
-     * Defines the services requested by the team member.
-     *
-     * @param \IofXmlPhp\Model\ServiceRequestType[] $serviceRequest
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\ServiceRequestType[]|null $serviceRequest
      */
-    public function setServiceRequest(?array $serviceRequest = null)
+    public function setServiceRequest(?array $serviceRequest = null): self
     {
-        $this->serviceRequest = $serviceRequest;
+        $this->serviceRequest = $serviceRequest ?? [];
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing AmountType
@@ -10,67 +10,34 @@ namespace IofXmlPhp\Model;
  */
 class AmountType
 {
-    /**
-     * @var float $__value
-     */
-    private $__value = null;
+    private ?float $__value = null;
 
-    /**
-     * @var string $currency
-     */
-    private $currency = null;
+    private ?string $currency = null;
 
-    /**
-     * Construct
-     *
-     * @param float $value
-     */
-    public function __construct($value)
+    public function __construct(float $value)
     {
         $this->value($value);
     }
 
-    /**
-     * Gets or sets the inner value
-     *
-     * @param float $value
-     * @return float
-     */
-    public function value()
+    public function value(): ?float
     {
-        if ($args = func_get_args()) {
+        if ([] !== $args = func_get_args()) {
             $this->__value = $args[0];
         }
         return $this->__value;
     }
 
-    /**
-     * Gets a string value
-     *
-     * @return string
-     */
-    public function __toString()
+    public function __toString(): string
     {
         return strval($this->__value);
     }
 
-    /**
-     * Gets as currency
-     *
-     * @return string
-     */
-    public function getCurrency()
+    public function getCurrency(): ?string
     {
         return $this->currency;
     }
 
-    /**
-     * Sets a new currency
-     *
-     * @param string $currency
-     * @return self
-     */
-    public function setCurrency($currency)
+    public function setCurrency(?string $currency): self
     {
         $this->currency = $currency;
         return $this;

@@ -1,4 +1,4 @@
-IofXmlPhp\Model\ClassCourseAssignmentType:
+Petrocki\IofXmlPhp\Model\ClassCourseAssignmentType:
     properties:
         numberOfCompetitors:
             expose: true
@@ -19,7 +19,7 @@ IofXmlPhp\Model\ClassCourseAssignmentType:
             accessor:
                 getter: getClassId
                 setter: setClassId
-            type: IofXmlPhp\Model\IdType
+            type: Petrocki\IofXmlPhp\Model\IdType
         className:
             expose: true
             access_type: public_method
@@ -78,4 +78,4 @@ IofXmlPhp\Model\ClassCourseAssignmentType:
             accessor:
                 getter: getExtensions
                 setter: setExtensions
-            type: IofXmlPhp\Model\ExtensionsType
+            type: Petrocki\IofXmlPhp\Model\ExtensionsType

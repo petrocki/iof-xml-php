@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Internal;
+namespace Petrocki\IofXmlPhp\Internal;
 
 use GoetasWebservices\Xsd\XsdToPhpRuntime\Jms\Handler\BaseTypesHandler;
 use GoetasWebservices\Xsd\XsdToPhpRuntime\Jms\Handler\XmlSchemaDateHandler;
@@ -15,7 +15,7 @@ final class SerializerFactory
         return SerializerBuilder::create()
             ->addMetadataDir(
                 __DIR__.'/../Metadata',
-                'IofXmlPhp\Model'
+                'Petrocki\IofXmlPhp\Model'
             )
             ->configureHandlers(function (HandlerRegistryInterface $registry) {
                 $registry->registerSubscribingHandler(new BaseTypesHandler());

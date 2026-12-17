@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing AddressType
@@ -12,221 +12,106 @@ class AddressType
 {
     /**
      * The address type, e.g. visitor address or invoice address.
-     *
-     * @var string $type
      */
-    private $type = null;
+    private ?string $type = null;
 
-    /**
-     * @var \DateTime $modifyTime
-     */
-    private $modifyTime = null;
+    private ?\DateTime $modifyTime = null;
 
-    /**
-     * @var string $careOf
-     */
-    private $careOf = null;
+    private ?string $careOf = null;
 
-    /**
-     * @var string $street
-     */
-    private $street = null;
+    private ?string $street = null;
 
-    /**
-     * @var string $zipCode
-     */
-    private $zipCode = null;
+    private ?string $zipCode = null;
 
-    /**
-     * @var string $city
-     */
-    private $city = null;
+    private ?string $city = null;
 
-    /**
-     * @var string $state
-     */
-    private $state = null;
+    private ?string $state = null;
 
-    /**
-     * @var \IofXmlPhp\Model\CountryType $country
-     */
-    private $country = null;
+    private ?\Petrocki\IofXmlPhp\Model\CountryType $country = null;
 
-    /**
-     * Gets as type
-     *
-     * The address type, e.g. visitor address or invoice address.
-     *
-     * @return string
-     */
-    public function getType()
+    public function getType(): ?string
     {
         return $this->type;
     }
 
-    /**
-     * Sets a new type
-     *
-     * The address type, e.g. visitor address or invoice address.
-     *
-     * @param string $type
-     * @return self
-     */
-    public function setType($type)
+    public function setType(?string $type): self
     {
         $this->type = $type;
         return $this;
     }
 
-    /**
-     * Gets as modifyTime
-     *
-     * @return \DateTime
-     */
-    public function getModifyTime()
+    public function getModifyTime(): ?\DateTime
     {
         return $this->modifyTime;
     }
 
-    /**
-     * Sets a new modifyTime
-     *
-     * @param \DateTime $modifyTime
-     * @return self
-     */
-    public function setModifyTime(\DateTime $modifyTime)
+    public function setModifyTime(\DateTime $modifyTime): self
     {
         $this->modifyTime = $modifyTime;
         return $this;
     }
 
-    /**
-     * Gets as careOf
-     *
-     * @return string
-     */
-    public function getCareOf()
+    public function getCareOf(): ?string
     {
         return $this->careOf;
     }
 
-    /**
-     * Sets a new careOf
-     *
-     * @param string $careOf
-     * @return self
-     */
-    public function setCareOf($careOf)
+    public function setCareOf(?string $careOf): self
     {
         $this->careOf = $careOf;
         return $this;
     }
 
-    /**
-     * Gets as street
-     *
-     * @return string
-     */
-    public function getStreet()
+    public function getStreet(): ?string
     {
         return $this->street;
     }
 
-    /**
-     * Sets a new street
-     *
-     * @param string $street
-     * @return self
-     */
-    public function setStreet($street)
+    public function setStreet(?string $street): self
     {
         $this->street = $street;
         return $this;
     }
 
-    /**
-     * Gets as zipCode
-     *
-     * @return string
-     */
-    public function getZipCode()
+    public function getZipCode(): ?string
     {
         return $this->zipCode;
     }
 
-    /**
-     * Sets a new zipCode
-     *
-     * @param string $zipCode
-     * @return self
-     */
-    public function setZipCode($zipCode)
+    public function setZipCode(?string $zipCode): self
     {
         $this->zipCode = $zipCode;
         return $this;
     }
 
-    /**
-     * Gets as city
-     *
-     * @return string
-     */
-    public function getCity()
+    public function getCity(): ?string
     {
         return $this->city;
     }
 
-    /**
-     * Sets a new city
-     *
-     * @param string $city
-     * @return self
-     */
-    public function setCity($city)
+    public function setCity(?string $city): self
     {
         $this->city = $city;
         return $this;
     }
 
-    /**
-     * Gets as state
-     *
-     * @return string
-     */
-    public function getState()
+    public function getState(): ?string
     {
         return $this->state;
     }
 
-    /**
-     * Sets a new state
-     *
-     * @param string $state
-     * @return self
-     */
-    public function setState($state)
+    public function setState(?string $state): self
     {
         $this->state = $state;
         return $this;
     }
 
-    /**
-     * Gets as country
-     *
-     * @return \IofXmlPhp\Model\CountryType
-     */
-    public function getCountry()
+    public function getCountry(): ?\Petrocki\IofXmlPhp\Model\CountryType
     {
         return $this->country;
     }
 
-    /**
-     * Sets a new country
-     *
-     * @param \IofXmlPhp\Model\CountryType $country
-     * @return self
-     */
-    public function setCountry(?\IofXmlPhp\Model\CountryType $country = null)
+    public function setCountry(?\Petrocki\IofXmlPhp\Model\CountryType $country = null): self
     {
         $this->country = $country;
         return $this;

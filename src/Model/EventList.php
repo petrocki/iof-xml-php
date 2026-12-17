@@ -1,8 +1,8 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
-use IofXmlPhp\Model\EventList\EventListAType;
+use Petrocki\IofXmlPhp\Model\EventList\EventListAType;
 
 /**
  * Class representing EventList

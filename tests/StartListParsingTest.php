@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Tests;
+namespace Petrocki\IofXmlPhp\Tests;
 
 /**
  * @internal
@@ -15,10 +15,10 @@ class StartListParsingTest extends AbstractIofXmlTestCase
 
         $startList = $this->deserializer->deserializeStartList($xml);
 
-        $this->assertSame('Example event', $startList->getEvent()->getName());
-        $this->assertCount(2, $startList->getClassStart());
-        $this->assertSame('Men Elite', $startList->getClassStart()[0]->getClass()->getName());
-        $this->assertSame('Wood', $startList->getClassStart()[0]->getPersonStart()[0]->getPerson()->getName()->getFamily());
+        self::assertSame('Example event', $startList->getEvent()->getName());
+        self::assertCount(2, $startList->getClassStart());
+        self::assertSame('Men Elite', $startList->getClassStart()[0]->getClass()->getName());
+        self::assertSame('Wood', $startList->getClassStart()[0]->getPersonStart()[0]->getPerson()->getName()->getFamily());
     }
 
     public function testParsesStartList2Relay(): void
@@ -27,10 +27,10 @@ class StartListParsingTest extends AbstractIofXmlTestCase
 
         $startList = $this->deserializer->deserializeStartList($xml);
 
-        $this->assertSame('Example event', $startList->getEvent()->getName());
-        $this->assertCount(1, $startList->getClassStart());
-        $this->assertSame('Open', $startList->getClassStart()[0]->getClass()->getName());
-        $this->assertSame('Forest Vagabonds 1', $startList->getClassStart()[0]->getTeamStart()[0]->getName());
+        self::assertSame('Example event', $startList->getEvent()->getName());
+        self::assertCount(1, $startList->getClassStart());
+        self::assertSame('Open', $startList->getClassStart()[0]->getClass()->getName());
+        self::assertSame('Forest Vagabonds 1', $startList->getClassStart()[0]->getTeamStart()[0]->getName());
     }
 
     public function testParsesStartListIndividualStep3(): void
@@ -39,10 +39,10 @@ class StartListParsingTest extends AbstractIofXmlTestCase
 
         $startList = $this->deserializer->deserializeStartList($xml);
 
-        $this->assertSame('Example event', $startList->getEvent()->getName());
-        $this->assertCount(1, $startList->getClassStart());
-        $this->assertSame('Men Open', $startList->getClassStart()[0]->getClass()->getName());
-        $this->assertSame('Wood', $startList->getClassStart()[0]->getPersonStart()[0]->getPerson()->getName()->getFamily());
+        self::assertSame('Example event', $startList->getEvent()->getName());
+        self::assertCount(1, $startList->getClassStart());
+        self::assertSame('Men Open', $startList->getClassStart()[0]->getClass()->getName());
+        self::assertSame('Wood', $startList->getClassStart()[0]->getPersonStart()[0]->getPerson()->getName()->getFamily());
     }
 
     public function testParsesStartListRelayStep3(): void
@@ -51,9 +51,9 @@ class StartListParsingTest extends AbstractIofXmlTestCase
 
         $startList = $this->deserializer->deserializeStartList($xml);
 
-        $this->assertSame('Example event', $startList->getEvent()->getName());
-        $this->assertCount(1, $startList->getClassStart());
-        $this->assertSame('Men Open', $startList->getClassStart()[0]->getClass()->getName());
-        $this->assertSame('Forest Vagabonds 1', $startList->getClassStart()[0]->getTeamStart()[0]->getName());
+        self::assertSame('Example event', $startList->getEvent()->getName());
+        self::assertCount(1, $startList->getClassStart());
+        self::assertSame('Men Open', $startList->getClassStart()[0]->getClass()->getName());
+        self::assertSame('Forest Vagabonds 1', $startList->getClassStart()[0]->getTeamStart()[0]->getName());
     }
 }

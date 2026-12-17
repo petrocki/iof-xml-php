@@ -1,8 +1,8 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
-use IofXmlPhp\Model\OrganisationList\OrganisationListAType;
+use Petrocki\IofXmlPhp\Model\OrganisationList\OrganisationListAType;
 
 /**
  * Class representing OrganisationList

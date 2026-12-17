@@ -1,4 +1,4 @@
-IofXmlPhp\Model\EntryReceiverType:
+Petrocki\IofXmlPhp\Model\EntryReceiverType:
     properties:
         address:
             expose: true
@@ -14,7 +14,7 @@ IofXmlPhp\Model\EntryReceiverType:
                 inline: true
                 entry_name: Address
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\AddressType>
+            type: array<Petrocki\IofXmlPhp\Model\AddressType>
         contact:
             expose: true
             access_type: public_method
@@ -29,4 +29,4 @@ IofXmlPhp\Model\EntryReceiverType:
                 inline: true
                 entry_name: Contact
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\ContactType>
+            type: array<Petrocki\IofXmlPhp\Model\ContactType>

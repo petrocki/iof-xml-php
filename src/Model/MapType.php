@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing MapType
@@ -10,193 +10,94 @@ namespace IofXmlPhp\Model;
  */
 class MapType
 {
-    /**
-     * @var \IofXmlPhp\Model\IdType $id
-     */
-    private $id = null;
+    private ?\Petrocki\IofXmlPhp\Model\IdType $id = null;
 
     /**
      * The map image.
-     *
-     * @var \IofXmlPhp\Model\ImageType $image
      */
-    private $image = null;
+    private ?\Petrocki\IofXmlPhp\Model\ImageType $image = null;
 
     /**
      * The denominator of the scale of the map. 1:15000 should be represented as 15000.
-     *
-     * @var float $scale
      */
-    private $scale = null;
+    private ?float $scale = null;
 
     /**
      * The position of the map's top left corner given in the map's coordinate system, usually (0, 0).
-     *
-     * @var \IofXmlPhp\Model\MapPositionType $mapPositionTopLeft
      */
-    private $mapPositionTopLeft = null;
+    private ?\Petrocki\IofXmlPhp\Model\MapPositionType $mapPositionTopLeft = null;
 
     /**
      * The position of the map's bottom right corner given in the map's coordinate system.
-     *
-     * @var \IofXmlPhp\Model\MapPositionType $mapPositionBottomRight
      */
-    private $mapPositionBottomRight = null;
+    private ?\Petrocki\IofXmlPhp\Model\MapPositionType $mapPositionBottomRight = null;
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Gets as id
-     *
-     * @return \IofXmlPhp\Model\IdType
-     */
-    public function getId()
+    public function getId(): ?\Petrocki\IofXmlPhp\Model\IdType
     {
         return $this->id;
     }
 
-    /**
-     * Sets a new id
-     *
-     * @param \IofXmlPhp\Model\IdType $id
-     * @return self
-     */
-    public function setId(?\IofXmlPhp\Model\IdType $id = null)
+    public function setId(?\Petrocki\IofXmlPhp\Model\IdType $id = null): self
     {
         $this->id = $id;
         return $this;
     }
 
-    /**
-     * Gets as image
-     *
-     * The map image.
-     *
-     * @return \IofXmlPhp\Model\ImageType
-     */
-    public function getImage()
+    public function getImage(): ?\Petrocki\IofXmlPhp\Model\ImageType
     {
         return $this->image;
     }
 
-    /**
-     * Sets a new image
-     *
-     * The map image.
-     *
-     * @param \IofXmlPhp\Model\ImageType $image
-     * @return self
-     */
-    public function setImage(?\IofXmlPhp\Model\ImageType $image = null)
+    public function setImage(?\Petrocki\IofXmlPhp\Model\ImageType $image = null): self
     {
         $this->image = $image;
         return $this;
     }
 
-    /**
-     * Gets as scale
-     *
-     * The denominator of the scale of the map. 1:15000 should be represented as 15000.
-     *
-     * @return float
-     */
-    public function getScale()
+    public function getScale(): ?float
     {
         return $this->scale;
     }
 
-    /**
-     * Sets a new scale
-     *
-     * The denominator of the scale of the map. 1:15000 should be represented as 15000.
-     *
-     * @param float $scale
-     * @return self
-     */
-    public function setScale($scale)
+    public function setScale(?float $scale): self
     {
         $this->scale = $scale;
         return $this;
     }
 
-    /**
-     * Gets as mapPositionTopLeft
-     *
-     * The position of the map's top left corner given in the map's coordinate system, usually (0, 0).
-     *
-     * @return \IofXmlPhp\Model\MapPositionType
-     */
-    public function getMapPositionTopLeft()
+    public function getMapPositionTopLeft(): ?\Petrocki\IofXmlPhp\Model\MapPositionType
     {
         return $this->mapPositionTopLeft;
     }
 
-    /**
-     * Sets a new mapPositionTopLeft
-     *
-     * The position of the map's top left corner given in the map's coordinate system, usually (0, 0).
-     *
-     * @param \IofXmlPhp\Model\MapPositionType $mapPositionTopLeft
-     * @return self
-     */
-    public function setMapPositionTopLeft(\IofXmlPhp\Model\MapPositionType $mapPositionTopLeft)
+    public function setMapPositionTopLeft(\Petrocki\IofXmlPhp\Model\MapPositionType $mapPositionTopLeft): self
     {
         $this->mapPositionTopLeft = $mapPositionTopLeft;
         return $this;
     }
 
-    /**
-     * Gets as mapPositionBottomRight
-     *
-     * The position of the map's bottom right corner given in the map's coordinate system.
-     *
-     * @return \IofXmlPhp\Model\MapPositionType
-     */
-    public function getMapPositionBottomRight()
+    public function getMapPositionBottomRight(): ?\Petrocki\IofXmlPhp\Model\MapPositionType
     {
         return $this->mapPositionBottomRight;
     }
 
-    /**
-     * Sets a new mapPositionBottomRight
-     *
-     * The position of the map's bottom right corner given in the map's coordinate system.
-     *
-     * @param \IofXmlPhp\Model\MapPositionType $mapPositionBottomRight
-     * @return self
-     */
-    public function setMapPositionBottomRight(\IofXmlPhp\Model\MapPositionType $mapPositionBottomRight)
+    public function setMapPositionBottomRight(\Petrocki\IofXmlPhp\Model\MapPositionType $mapPositionBottomRight): self
     {
         $this->mapPositionBottomRight = $mapPositionBottomRight;
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

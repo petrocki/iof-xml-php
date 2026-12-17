@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Tests;
+namespace Petrocki\IofXmlPhp\Tests;
 
 /**
  * @internal
@@ -14,13 +14,13 @@ class StartListSerializationTest extends AbstractIofXmlTestCase
         $original = $this->deserializer->deserializeStartList(file_get_contents(__DIR__.'/fixtures/StartList1.xml'));
         $xml = $this->serializer->serializeStartList($original);
 
-        $this->assertValidIofXml($xml);
+        self::assertValidIofXml($xml);
 
         $reparsed = $this->deserializer->deserializeStartList($xml);
-        $this->assertSame('Example event', $reparsed->getEvent()->getName());
-        $this->assertCount(2, $reparsed->getClassStart());
-        $this->assertSame('Men Elite', $reparsed->getClassStart()[0]->getClass()->getName());
-        $this->assertSame('Wood', $reparsed->getClassStart()[0]->getPersonStart()[0]->getPerson()->getName()->getFamily());
+        self::assertSame('Example event', $reparsed->getEvent()->getName());
+        self::assertCount(2, $reparsed->getClassStart());
+        self::assertSame('Men Elite', $reparsed->getClassStart()[0]->getClass()->getName());
+        self::assertSame('Wood', $reparsed->getClassStart()[0]->getPersonStart()[0]->getPerson()->getName()->getFamily());
     }
 
     public function testSerializesStartList2Relay(): void
@@ -28,13 +28,13 @@ class StartListSerializationTest extends AbstractIofXmlTestCase
         $original = $this->deserializer->deserializeStartList(file_get_contents(__DIR__.'/fixtures/StartList2.xml'));
         $xml = $this->serializer->serializeStartList($original);
 
-        $this->assertValidIofXml($xml);
+        self::assertValidIofXml($xml);
 
         $reparsed = $this->deserializer->deserializeStartList($xml);
-        $this->assertSame('Example event', $reparsed->getEvent()->getName());
-        $this->assertCount(1, $reparsed->getClassStart());
-        $this->assertSame('Open', $reparsed->getClassStart()[0]->getClass()->getName());
-        $this->assertSame('Forest Vagabonds 1', $reparsed->getClassStart()[0]->getTeamStart()[0]->getName());
+        self::assertSame('Example event', $reparsed->getEvent()->getName());
+        self::assertCount(1, $reparsed->getClassStart());
+        self::assertSame('Open', $reparsed->getClassStart()[0]->getClass()->getName());
+        self::assertSame('Forest Vagabonds 1', $reparsed->getClassStart()[0]->getTeamStart()[0]->getName());
     }
 
     public function testSerializesStartListIndividualStep3(): void
@@ -42,11 +42,11 @@ class StartListSerializationTest extends AbstractIofXmlTestCase
         $original = $this->deserializer->deserializeStartList(file_get_contents(__DIR__.'/fixtures/StartList_Individual_Step3.xml'));
         $xml = $this->serializer->serializeStartList($original);
 
-        $this->assertValidIofXml($xml);
+        self::assertValidIofXml($xml);
 
         $reparsed = $this->deserializer->deserializeStartList($xml);
-        $this->assertSame('Example event', $reparsed->getEvent()->getName());
-        $this->assertSame('Men Open', $reparsed->getClassStart()[0]->getClass()->getName());
+        self::assertSame('Example event', $reparsed->getEvent()->getName());
+        self::assertSame('Men Open', $reparsed->getClassStart()[0]->getClass()->getName());
     }
 
     public function testSerializesStartListRelayStep3(): void
@@ -54,10 +54,10 @@ class StartListSerializationTest extends AbstractIofXmlTestCase
         $original = $this->deserializer->deserializeStartList(file_get_contents(__DIR__.'/fixtures/StartList_Relay_Step3.xml'));
         $xml = $this->serializer->serializeStartList($original);
 
-        $this->assertValidIofXml($xml);
+        self::assertValidIofXml($xml);
 
         $reparsed = $this->deserializer->deserializeStartList($xml);
-        $this->assertSame('Example event', $reparsed->getEvent()->getName());
-        $this->assertSame('Forest Vagabonds 1', $reparsed->getClassStart()[0]->getTeamStart()[0]->getName());
+        self::assertSame('Example event', $reparsed->getEvent()->getName());
+        self::assertSame('Forest Vagabonds 1', $reparsed->getClassStart()[0]->getTeamStart()[0]->getName());
     }
 }

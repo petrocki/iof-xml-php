@@ -1,4 +1,4 @@
-IofXmlPhp\Model\TeamMemberStartType:
+Petrocki\IofXmlPhp\Model\TeamMemberStartType:
     properties:
         modifyTime:
             expose: true
@@ -19,7 +19,7 @@ IofXmlPhp\Model\TeamMemberStartType:
             accessor:
                 getter: getEntryId
                 setter: setEntryId
-            type: IofXmlPhp\Model\IdType
+            type: Petrocki\IofXmlPhp\Model\IdType
         person:
             expose: true
             access_type: public_method
@@ -30,7 +30,7 @@ IofXmlPhp\Model\TeamMemberStartType:
             accessor:
                 getter: getPerson
                 setter: setPerson
-            type: IofXmlPhp\Model\PersonType
+            type: Petrocki\IofXmlPhp\Model\PersonType
         organisation:
             expose: true
             access_type: public_method
@@ -41,7 +41,7 @@ IofXmlPhp\Model\TeamMemberStartType:
             accessor:
                 getter: getOrganisation
                 setter: setOrganisation
-            type: IofXmlPhp\Model\OrganisationType
+            type: Petrocki\IofXmlPhp\Model\OrganisationType
         start:
             expose: true
             access_type: public_method
@@ -56,7 +56,7 @@ IofXmlPhp\Model\TeamMemberStartType:
                 inline: true
                 entry_name: Start
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\TeamMemberRaceStartType>
+            type: array<Petrocki\IofXmlPhp\Model\TeamMemberRaceStartType>
         extensions:
             expose: true
             access_type: public_method
@@ -67,4 +67,4 @@ IofXmlPhp\Model\TeamMemberStartType:
             accessor:
                 getter: getExtensions
                 setter: setExtensions
-            type: IofXmlPhp\Model\ExtensionsType
+            type: Petrocki\IofXmlPhp\Model\ExtensionsType

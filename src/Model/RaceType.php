@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing RaceType
@@ -10,649 +10,337 @@ namespace IofXmlPhp\Model;
  */
 class RaceType
 {
-    /**
-     * @var \DateTime $modifyTime
-     */
-    private $modifyTime = null;
+    private ?\DateTime $modifyTime = null;
 
     /**
      * The ordinal number of the race in the multi-race event, starting at 1.
-     *
-     * @var int $raceNumber
      */
-    private $raceNumber = null;
+    private ?int $raceNumber = null;
 
-    /**
-     * @var string $name
-     */
-    private $name = null;
+    private ?string $name = null;
 
     /**
      * The start time for the first starting competitor of the race.
-     *
-     * @var \IofXmlPhp\Model\DateAndOptionalTimeType $startTime
      */
-    private $startTime = null;
+    private ?\Petrocki\IofXmlPhp\Model\DateAndOptionalTimeType $startTime = null;
 
     /**
      * The time when the finish closes.
-     *
-     * @var \IofXmlPhp\Model\DateAndOptionalTimeType $endTime
      */
-    private $endTime = null;
+    private ?\Petrocki\IofXmlPhp\Model\DateAndOptionalTimeType $endTime = null;
 
     /**
      * The status of the race. This element overrides the Status element of the parent Event element.
-     *
-     * @var string $status
      */
-    private $status = null;
+    private ?string $status = null;
 
     /**
      * The classification or level of the race. This element overrides the Classification element of the parent Event element.
-     *
-     * @var string $classification
      */
-    private $classification = null;
+    private ?string $classification = null;
 
     /**
      * The geographical location of the arena.
-     *
-     * @var \IofXmlPhp\Model\GeoPositionType $position
      */
-    private $position = null;
+    private ?\Petrocki\IofXmlPhp\Model\GeoPositionType $position = null;
 
     /**
-     * @var string[] $discipline
+     * @var string[]
      */
-    private $discipline = [
-        
-    ];
+    private array $discipline = [];
 
     /**
      * The organisations that organise the event.
      *
-     * @var \IofXmlPhp\Model\OrganisationType[] $organiser
+     * @var \Petrocki\IofXmlPhp\Model\OrganisationType[]
      */
-    private $organiser = [
-        
-    ];
+    private array $organiser = [];
 
     /**
      * The main officials of the event, e.g. course setter and event president.
      *
-     * @var \IofXmlPhp\Model\RoleType[] $official
+     * @var \Petrocki\IofXmlPhp\Model\RoleType[]
      */
-    private $official = [
-        
-    ];
+    private array $official = [];
 
     /**
      * The services available for the race, e.g. accomodation and transport.
      *
-     * @var \IofXmlPhp\Model\ServiceType[] $service
+     * @var \Petrocki\IofXmlPhp\Model\ServiceType[]
      */
-    private $service = [
-        
-    ];
+    private array $service = [];
 
     /**
      * URLs to various types of additional information regarding the event, e.g. event website or result list.
      *
-     * @var \IofXmlPhp\Model\EventURLType[] $uRL
+     * @var \Petrocki\IofXmlPhp\Model\EventURLType[]
      */
-    private $uRL = [
-        
-    ];
+    private array $uRL = [];
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Gets as modifyTime
-     *
-     * @return \DateTime
-     */
-    public function getModifyTime()
+    public function getModifyTime(): ?\DateTime
     {
         return $this->modifyTime;
     }
 
-    /**
-     * Sets a new modifyTime
-     *
-     * @param \DateTime $modifyTime
-     * @return self
-     */
-    public function setModifyTime(\DateTime $modifyTime)
+    public function setModifyTime(\DateTime $modifyTime): self
     {
         $this->modifyTime = $modifyTime;
         return $this;
     }
 
-    /**
-     * Gets as raceNumber
-     *
-     * The ordinal number of the race in the multi-race event, starting at 1.
-     *
-     * @return int
-     */
-    public function getRaceNumber()
+    public function getRaceNumber(): ?int
     {
         return $this->raceNumber;
     }
 
-    /**
-     * Sets a new raceNumber
-     *
-     * The ordinal number of the race in the multi-race event, starting at 1.
-     *
-     * @param int $raceNumber
-     * @return self
-     */
-    public function setRaceNumber($raceNumber)
+    public function setRaceNumber(?int $raceNumber): self
     {
         $this->raceNumber = $raceNumber;
         return $this;
     }
 
-    /**
-     * Gets as name
-     *
-     * @return string
-     */
-    public function getName()
+    public function getName(): ?string
     {
         return $this->name;
     }
 
-    /**
-     * Sets a new name
-     *
-     * @param string $name
-     * @return self
-     */
-    public function setName($name)
+    public function setName(?string $name): self
     {
         $this->name = $name;
         return $this;
     }
 
-    /**
-     * Gets as startTime
-     *
-     * The start time for the first starting competitor of the race.
-     *
-     * @return \IofXmlPhp\Model\DateAndOptionalTimeType
-     */
-    public function getStartTime()
+    public function getStartTime(): ?\Petrocki\IofXmlPhp\Model\DateAndOptionalTimeType
     {
         return $this->startTime;
     }
 
-    /**
-     * Sets a new startTime
-     *
-     * The start time for the first starting competitor of the race.
-     *
-     * @param \IofXmlPhp\Model\DateAndOptionalTimeType $startTime
-     * @return self
-     */
-    public function setStartTime(?\IofXmlPhp\Model\DateAndOptionalTimeType $startTime = null)
+    public function setStartTime(?\Petrocki\IofXmlPhp\Model\DateAndOptionalTimeType $startTime = null): self
     {
         $this->startTime = $startTime;
         return $this;
     }
 
-    /**
-     * Gets as endTime
-     *
-     * The time when the finish closes.
-     *
-     * @return \IofXmlPhp\Model\DateAndOptionalTimeType
-     */
-    public function getEndTime()
+    public function getEndTime(): ?\Petrocki\IofXmlPhp\Model\DateAndOptionalTimeType
     {
         return $this->endTime;
     }
 
-    /**
-     * Sets a new endTime
-     *
-     * The time when the finish closes.
-     *
-     * @param \IofXmlPhp\Model\DateAndOptionalTimeType $endTime
-     * @return self
-     */
-    public function setEndTime(?\IofXmlPhp\Model\DateAndOptionalTimeType $endTime = null)
+    public function setEndTime(?\Petrocki\IofXmlPhp\Model\DateAndOptionalTimeType $endTime = null): self
     {
         $this->endTime = $endTime;
         return $this;
     }
 
-    /**
-     * Gets as status
-     *
-     * The status of the race. This element overrides the Status element of the parent Event element.
-     *
-     * @return string
-     */
-    public function getStatus()
+    public function getStatus(): ?string
     {
         return $this->status;
     }
 
-    /**
-     * Sets a new status
-     *
-     * The status of the race. This element overrides the Status element of the parent Event element.
-     *
-     * @param string $status
-     * @return self
-     */
-    public function setStatus($status)
+    public function setStatus(?string $status): self
     {
         $this->status = $status;
         return $this;
     }
 
-    /**
-     * Gets as classification
-     *
-     * The classification or level of the race. This element overrides the Classification element of the parent Event element.
-     *
-     * @return string
-     */
-    public function getClassification()
+    public function getClassification(): ?string
     {
         return $this->classification;
     }
 
-    /**
-     * Sets a new classification
-     *
-     * The classification or level of the race. This element overrides the Classification element of the parent Event element.
-     *
-     * @param string $classification
-     * @return self
-     */
-    public function setClassification($classification)
+    public function setClassification(?string $classification): self
     {
         $this->classification = $classification;
         return $this;
     }
 
-    /**
-     * Gets as position
-     *
-     * The geographical location of the arena.
-     *
-     * @return \IofXmlPhp\Model\GeoPositionType
-     */
-    public function getPosition()
+    public function getPosition(): ?\Petrocki\IofXmlPhp\Model\GeoPositionType
     {
         return $this->position;
     }
 
-    /**
-     * Sets a new position
-     *
-     * The geographical location of the arena.
-     *
-     * @param \IofXmlPhp\Model\GeoPositionType $position
-     * @return self
-     */
-    public function setPosition(?\IofXmlPhp\Model\GeoPositionType $position = null)
+    public function setPosition(?\Petrocki\IofXmlPhp\Model\GeoPositionType $position = null): self
     {
         $this->position = $position;
         return $this;
     }
 
-    /**
-     * Adds as discipline
-     *
-     * @return self
-     * @param string $discipline
-     */
-    public function addToDiscipline($discipline)
+    public function addToDiscipline(string $discipline): self
     {
         $this->discipline[] = $discipline;
         return $this;
     }
 
-    /**
-     * isset discipline
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetDiscipline($index)
+    public function issetDiscipline(int|string $index): bool
     {
         return isset($this->discipline[$index]);
     }
 
-    /**
-     * unset discipline
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetDiscipline($index)
+    public function unsetDiscipline(int|string $index): void
     {
         unset($this->discipline[$index]);
     }
 
     /**
-     * Gets as discipline
-     *
      * @return string[]
      */
-    public function getDiscipline()
+    public function getDiscipline(): array
     {
         return $this->discipline;
     }
 
     /**
-     * Sets a new discipline
-     *
-     * @param string $discipline
-     * @return self
+     * @param string[]|null $discipline
      */
-    public function setDiscipline(?array $discipline = null)
+    public function setDiscipline(?array $discipline = null): self
     {
-        $this->discipline = $discipline;
+        $this->discipline = $discipline ?? [];
         return $this;
     }
 
-    /**
-     * Adds as organiser
-     *
-     * The organisations that organise the event.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\OrganisationType $organiser
-     */
-    public function addToOrganiser(\IofXmlPhp\Model\OrganisationType $organiser)
+    public function addToOrganiser(\Petrocki\IofXmlPhp\Model\OrganisationType $organiser): self
     {
         $this->organiser[] = $organiser;
         return $this;
     }
 
-    /**
-     * isset organiser
-     *
-     * The organisations that organise the event.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetOrganiser($index)
+    public function issetOrganiser(int|string $index): bool
     {
         return isset($this->organiser[$index]);
     }
 
-    /**
-     * unset organiser
-     *
-     * The organisations that organise the event.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetOrganiser($index)
+    public function unsetOrganiser(int|string $index): void
     {
         unset($this->organiser[$index]);
     }
 
     /**
-     * Gets as organiser
-     *
-     * The organisations that organise the event.
-     *
-     * @return \IofXmlPhp\Model\OrganisationType[]
+     * @return \Petrocki\IofXmlPhp\Model\OrganisationType[]
      */
-    public function getOrganiser()
+    public function getOrganiser(): array
     {
         return $this->organiser;
     }
 
     /**
-     * Sets a new organiser
-     *
-     * The organisations that organise the event.
-     *
-     * @param \IofXmlPhp\Model\OrganisationType[] $organiser
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\OrganisationType[]|null $organiser
      */
-    public function setOrganiser(?array $organiser = null)
+    public function setOrganiser(?array $organiser = null): self
     {
-        $this->organiser = $organiser;
+        $this->organiser = $organiser ?? [];
         return $this;
     }
 
-    /**
-     * Adds as official
-     *
-     * The main officials of the event, e.g. course setter and event president.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\RoleType $official
-     */
-    public function addToOfficial(\IofXmlPhp\Model\RoleType $official)
+    public function addToOfficial(\Petrocki\IofXmlPhp\Model\RoleType $official): self
     {
         $this->official[] = $official;
         return $this;
     }
 
-    /**
-     * isset official
-     *
-     * The main officials of the event, e.g. course setter and event president.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetOfficial($index)
+    public function issetOfficial(int|string $index): bool
     {
         return isset($this->official[$index]);
     }
 
-    /**
-     * unset official
-     *
-     * The main officials of the event, e.g. course setter and event president.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetOfficial($index)
+    public function unsetOfficial(int|string $index): void
     {
         unset($this->official[$index]);
     }
 
     /**
-     * Gets as official
-     *
-     * The main officials of the event, e.g. course setter and event president.
-     *
-     * @return \IofXmlPhp\Model\RoleType[]
+     * @return \Petrocki\IofXmlPhp\Model\RoleType[]
      */
-    public function getOfficial()
+    public function getOfficial(): array
     {
         return $this->official;
     }
 
     /**
-     * Sets a new official
-     *
-     * The main officials of the event, e.g. course setter and event president.
-     *
-     * @param \IofXmlPhp\Model\RoleType[] $official
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\RoleType[]|null $official
      */
-    public function setOfficial(?array $official = null)
+    public function setOfficial(?array $official = null): self
     {
-        $this->official = $official;
+        $this->official = $official ?? [];
         return $this;
     }
 
-    /**
-     * Adds as service
-     *
-     * The services available for the race, e.g. accomodation and transport.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\ServiceType $service
-     */
-    public function addToService(\IofXmlPhp\Model\ServiceType $service)
+    public function addToService(\Petrocki\IofXmlPhp\Model\ServiceType $service): self
     {
         $this->service[] = $service;
         return $this;
     }
 
-    /**
-     * isset service
-     *
-     * The services available for the race, e.g. accomodation and transport.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetService($index)
+    public function issetService(int|string $index): bool
     {
         return isset($this->service[$index]);
     }
 
-    /**
-     * unset service
-     *
-     * The services available for the race, e.g. accomodation and transport.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetService($index)
+    public function unsetService(int|string $index): void
     {
         unset($this->service[$index]);
     }
 
     /**
-     * Gets as service
-     *
-     * The services available for the race, e.g. accomodation and transport.
-     *
-     * @return \IofXmlPhp\Model\ServiceType[]
+     * @return \Petrocki\IofXmlPhp\Model\ServiceType[]
      */
-    public function getService()
+    public function getService(): array
     {
         return $this->service;
     }
 
     /**
-     * Sets a new service
-     *
-     * The services available for the race, e.g. accomodation and transport.
-     *
-     * @param \IofXmlPhp\Model\ServiceType[] $service
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\ServiceType[]|null $service
      */
-    public function setService(?array $service = null)
+    public function setService(?array $service = null): self
     {
-        $this->service = $service;
+        $this->service = $service ?? [];
         return $this;
     }
 
-    /**
-     * Adds as uRL
-     *
-     * URLs to various types of additional information regarding the event, e.g. event website or result list.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\EventURLType $uRL
-     */
-    public function addToURL(\IofXmlPhp\Model\EventURLType $uRL)
+    public function addToURL(\Petrocki\IofXmlPhp\Model\EventURLType $uRL): self
     {
         $this->uRL[] = $uRL;
         return $this;
     }
 
-    /**
-     * isset uRL
-     *
-     * URLs to various types of additional information regarding the event, e.g. event website or result list.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetURL($index)
+    public function issetURL(int|string $index): bool
     {
         return isset($this->uRL[$index]);
     }
 
-    /**
-     * unset uRL
-     *
-     * URLs to various types of additional information regarding the event, e.g. event website or result list.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetURL($index)
+    public function unsetURL(int|string $index): void
     {
         unset($this->uRL[$index]);
     }
 
     /**
-     * Gets as uRL
-     *
-     * URLs to various types of additional information regarding the event, e.g. event website or result list.
-     *
-     * @return \IofXmlPhp\Model\EventURLType[]
+     * @return \Petrocki\IofXmlPhp\Model\EventURLType[]
      */
-    public function getURL()
+    public function getURL(): array
     {
         return $this->uRL;
     }
 
     /**
-     * Sets a new uRL
-     *
-     * URLs to various types of additional information regarding the event, e.g. event website or result list.
-     *
-     * @param \IofXmlPhp\Model\EventURLType[] $uRL
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\EventURLType[]|null $uRL
      */
-    public function setURL(?array $uRL = null)
+    public function setURL(?array $uRL = null): self
     {
-        $this->uRL = $uRL;
+        $this->uRL = $uRL ?? [];
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

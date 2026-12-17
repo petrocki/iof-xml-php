@@ -1,8 +1,8 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
-use IofXmlPhp\Model\ServiceRequestList\ServiceRequestListAType;
+use Petrocki\IofXmlPhp\Model\ServiceRequestList\ServiceRequestListAType;
 
 /**
  * Class representing ServiceRequestList

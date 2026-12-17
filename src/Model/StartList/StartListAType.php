@@ -1,8 +1,8 @@
 <?php
 
-namespace IofXmlPhp\Model\StartList;
+namespace Petrocki\IofXmlPhp\Model\StartList;
 
-use IofXmlPhp\Model\BaseMessageElementType;
+use Petrocki\IofXmlPhp\Model\BaseMessageElementType;
 
 /**
  * Class representing StartListAType
@@ -11,140 +11,71 @@ class StartListAType extends BaseMessageElementType
 {
     /**
      * The event that the start lists belong to.
-     *
-     * @var \IofXmlPhp\Model\EventType $event
      */
-    private $event = null;
+    private ?\Petrocki\IofXmlPhp\Model\EventType $event = null;
 
     /**
      * Start lists for the classes in the event.
      *
-     * @var \IofXmlPhp\Model\ClassStartType[] $classStart
+     * @var \Petrocki\IofXmlPhp\Model\ClassStartType[]
      */
-    private $classStart = [
-        
-    ];
+    private array $classStart = [];
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Gets as event
-     *
-     * The event that the start lists belong to.
-     *
-     * @return \IofXmlPhp\Model\EventType
-     */
-    public function getEvent()
+    public function getEvent(): ?\Petrocki\IofXmlPhp\Model\EventType
     {
         return $this->event;
     }
 
-    /**
-     * Sets a new event
-     *
-     * The event that the start lists belong to.
-     *
-     * @param \IofXmlPhp\Model\EventType $event
-     * @return self
-     */
-    public function setEvent(\IofXmlPhp\Model\EventType $event)
+    public function setEvent(\Petrocki\IofXmlPhp\Model\EventType $event): self
     {
         $this->event = $event;
         return $this;
     }
 
-    /**
-     * Adds as classStart
-     *
-     * Start lists for the classes in the event.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\ClassStartType $classStart
-     */
-    public function addToClassStart(\IofXmlPhp\Model\ClassStartType $classStart)
+    public function addToClassStart(\Petrocki\IofXmlPhp\Model\ClassStartType $classStart): self
     {
         $this->classStart[] = $classStart;
         return $this;
     }
 
-    /**
-     * isset classStart
-     *
-     * Start lists for the classes in the event.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetClassStart($index)
+    public function issetClassStart(int|string $index): bool
     {
         return isset($this->classStart[$index]);
     }
 
-    /**
-     * unset classStart
-     *
-     * Start lists for the classes in the event.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetClassStart($index)
+    public function unsetClassStart(int|string $index): void
     {
         unset($this->classStart[$index]);
     }
 
     /**
-     * Gets as classStart
-     *
-     * Start lists for the classes in the event.
-     *
-     * @return \IofXmlPhp\Model\ClassStartType[]
+     * @return \Petrocki\IofXmlPhp\Model\ClassStartType[]
      */
-    public function getClassStart()
+    public function getClassStart(): array
     {
         return $this->classStart;
     }
 
     /**
-     * Sets a new classStart
-     *
-     * Start lists for the classes in the event.
-     *
-     * @param \IofXmlPhp\Model\ClassStartType[] $classStart
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\ClassStartType[]|null $classStart
      */
-    public function setClassStart(?array $classStart = null)
+    public function setClassStart(?array $classStart = null): self
     {
-        $this->classStart = $classStart;
+        $this->classStart = $classStart ?? [];
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

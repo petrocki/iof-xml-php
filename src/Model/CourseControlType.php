@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing CourseControlType
@@ -12,398 +12,196 @@ class CourseControlType
 {
     /**
      * The type of the control: (ordinary) control, start, finish, crossing point or end of marked route. If this attribute is specified, it overrides the corresponding Control's type.
-     *
-     * @var string $type
      */
-    private $type = null;
+    private ?string $type = null;
 
     /**
      * Non-broken sequences of course controls having randomOrder set to true can be visited in an arbitrary order.
-     *
-     * @var bool $randomOrder
      */
-    private $randomOrder = null;
+    private ?bool $randomOrder = null;
 
     /**
      * Any special instruction applied at the control, see the column G as defined in International Specification for Control Descriptions.
-     *
-     * @var string $specialInstruction
      */
-    private $specialInstruction = null;
+    private ?string $specialInstruction = null;
 
     /**
      * The length of the taped route in meters. Only to be specified if specialInstruction is TapedRoute or FunnelTapedRoute and if different from the value specified in LegLength element, i.e. when Special Instruction 13.1 is used.
-     *
-     * @var float $tapedRouteLength
      */
-    private $tapedRouteLength = null;
+    private ?float $tapedRouteLength = null;
 
-    /**
-     * @var \DateTime $modifyTime
-     */
-    private $modifyTime = null;
+    private ?\DateTime $modifyTime = null;
 
     /**
      * The code(s) of the control(s), without course-specific information. Specifying multiple control codes means that the competitor is required to punch one of the controls, but not all of them.
      *
-     * @var string[] $control
+     * @var string[]
      */
-    private $control = [
-        
-    ];
+    private array $control = [];
 
     /**
      * Indicates the text shown next to the control circle, i.e. the control number.
-     *
-     * @var string $mapText
      */
-    private $mapText = null;
+    private ?string $mapText = null;
 
     /**
      * Indicates the position of the center of the text relative to the center of the control circle.
-     *
-     * @var \IofXmlPhp\Model\MapPositionType $mapTextPosition
      */
-    private $mapTextPosition = null;
+    private ?\Petrocki\IofXmlPhp\Model\MapPositionType $mapTextPosition = null;
 
     /**
      * The length in meters from the previous control on the course. For starts, this length may refer to the distance from the time start to the start flag.
-     *
-     * @var float $legLength
      */
-    private $legLength = null;
+    private ?float $legLength = null;
 
     /**
      * The score of the control in score-O events.
-     *
-     * @var float $score
      */
-    private $score = null;
+    private ?float $score = null;
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Gets as type
-     *
-     * The type of the control: (ordinary) control, start, finish, crossing point or end of marked route. If this attribute is specified, it overrides the corresponding Control's type.
-     *
-     * @return string
-     */
-    public function getType()
+    public function getType(): ?string
     {
         return $this->type;
     }
 
-    /**
-     * Sets a new type
-     *
-     * The type of the control: (ordinary) control, start, finish, crossing point or end of marked route. If this attribute is specified, it overrides the corresponding Control's type.
-     *
-     * @param string $type
-     * @return self
-     */
-    public function setType($type)
+    public function setType(?string $type): self
     {
         $this->type = $type;
         return $this;
     }
 
-    /**
-     * Gets as randomOrder
-     *
-     * Non-broken sequences of course controls having randomOrder set to true can be visited in an arbitrary order.
-     *
-     * @return bool
-     */
-    public function getRandomOrder()
+    public function getRandomOrder(): ?bool
     {
         return $this->randomOrder;
     }
 
-    /**
-     * Sets a new randomOrder
-     *
-     * Non-broken sequences of course controls having randomOrder set to true can be visited in an arbitrary order.
-     *
-     * @param bool $randomOrder
-     * @return self
-     */
-    public function setRandomOrder($randomOrder)
+    public function setRandomOrder(?bool $randomOrder): self
     {
         $this->randomOrder = $randomOrder;
         return $this;
     }
 
-    /**
-     * Gets as specialInstruction
-     *
-     * Any special instruction applied at the control, see the column G as defined in International Specification for Control Descriptions.
-     *
-     * @return string
-     */
-    public function getSpecialInstruction()
+    public function getSpecialInstruction(): ?string
     {
         return $this->specialInstruction;
     }
 
-    /**
-     * Sets a new specialInstruction
-     *
-     * Any special instruction applied at the control, see the column G as defined in International Specification for Control Descriptions.
-     *
-     * @param string $specialInstruction
-     * @return self
-     */
-    public function setSpecialInstruction($specialInstruction)
+    public function setSpecialInstruction(?string $specialInstruction): self
     {
         $this->specialInstruction = $specialInstruction;
         return $this;
     }
 
-    /**
-     * Gets as tapedRouteLength
-     *
-     * The length of the taped route in meters. Only to be specified if specialInstruction is TapedRoute or FunnelTapedRoute and if different from the value specified in LegLength element, i.e. when Special Instruction 13.1 is used.
-     *
-     * @return float
-     */
-    public function getTapedRouteLength()
+    public function getTapedRouteLength(): ?float
     {
         return $this->tapedRouteLength;
     }
 
-    /**
-     * Sets a new tapedRouteLength
-     *
-     * The length of the taped route in meters. Only to be specified if specialInstruction is TapedRoute or FunnelTapedRoute and if different from the value specified in LegLength element, i.e. when Special Instruction 13.1 is used.
-     *
-     * @param float $tapedRouteLength
-     * @return self
-     */
-    public function setTapedRouteLength($tapedRouteLength)
+    public function setTapedRouteLength(?float $tapedRouteLength): self
     {
         $this->tapedRouteLength = $tapedRouteLength;
         return $this;
     }
 
-    /**
-     * Gets as modifyTime
-     *
-     * @return \DateTime
-     */
-    public function getModifyTime()
+    public function getModifyTime(): ?\DateTime
     {
         return $this->modifyTime;
     }
 
-    /**
-     * Sets a new modifyTime
-     *
-     * @param \DateTime $modifyTime
-     * @return self
-     */
-    public function setModifyTime(\DateTime $modifyTime)
+    public function setModifyTime(\DateTime $modifyTime): self
     {
         $this->modifyTime = $modifyTime;
         return $this;
     }
 
-    /**
-     * Adds as control
-     *
-     * The code(s) of the control(s), without course-specific information. Specifying multiple control codes means that the competitor is required to punch one of the controls, but not all of them.
-     *
-     * @return self
-     * @param string $control
-     */
-    public function addToControl($control)
+    public function addToControl(string $control): self
     {
         $this->control[] = $control;
         return $this;
     }
 
-    /**
-     * isset control
-     *
-     * The code(s) of the control(s), without course-specific information. Specifying multiple control codes means that the competitor is required to punch one of the controls, but not all of them.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetControl($index)
+    public function issetControl(int|string $index): bool
     {
         return isset($this->control[$index]);
     }
 
-    /**
-     * unset control
-     *
-     * The code(s) of the control(s), without course-specific information. Specifying multiple control codes means that the competitor is required to punch one of the controls, but not all of them.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetControl($index)
+    public function unsetControl(int|string $index): void
     {
         unset($this->control[$index]);
     }
 
     /**
-     * Gets as control
-     *
-     * The code(s) of the control(s), without course-specific information. Specifying multiple control codes means that the competitor is required to punch one of the controls, but not all of them.
-     *
      * @return string[]
      */
-    public function getControl()
+    public function getControl(): array
     {
         return $this->control;
     }
 
     /**
-     * Sets a new control
-     *
-     * The code(s) of the control(s), without course-specific information. Specifying multiple control codes means that the competitor is required to punch one of the controls, but not all of them.
-     *
      * @param string[] $control
-     * @return self
      */
-    public function setControl(array $control)
+    public function setControl(array $control): self
     {
         $this->control = $control;
         return $this;
     }
 
-    /**
-     * Gets as mapText
-     *
-     * Indicates the text shown next to the control circle, i.e. the control number.
-     *
-     * @return string
-     */
-    public function getMapText()
+    public function getMapText(): ?string
     {
         return $this->mapText;
     }
 
-    /**
-     * Sets a new mapText
-     *
-     * Indicates the text shown next to the control circle, i.e. the control number.
-     *
-     * @param string $mapText
-     * @return self
-     */
-    public function setMapText($mapText)
+    public function setMapText(?string $mapText): self
     {
         $this->mapText = $mapText;
         return $this;
     }
 
-    /**
-     * Gets as mapTextPosition
-     *
-     * Indicates the position of the center of the text relative to the center of the control circle.
-     *
-     * @return \IofXmlPhp\Model\MapPositionType
-     */
-    public function getMapTextPosition()
+    public function getMapTextPosition(): ?\Petrocki\IofXmlPhp\Model\MapPositionType
     {
         return $this->mapTextPosition;
     }
 
-    /**
-     * Sets a new mapTextPosition
-     *
-     * Indicates the position of the center of the text relative to the center of the control circle.
-     *
-     * @param \IofXmlPhp\Model\MapPositionType $mapTextPosition
-     * @return self
-     */
-    public function setMapTextPosition(?\IofXmlPhp\Model\MapPositionType $mapTextPosition = null)
+    public function setMapTextPosition(?\Petrocki\IofXmlPhp\Model\MapPositionType $mapTextPosition = null): self
     {
         $this->mapTextPosition = $mapTextPosition;
         return $this;
     }
 
-    /**
-     * Gets as legLength
-     *
-     * The length in meters from the previous control on the course. For starts, this length may refer to the distance from the time start to the start flag.
-     *
-     * @return float
-     */
-    public function getLegLength()
+    public function getLegLength(): ?float
     {
         return $this->legLength;
     }
 
-    /**
-     * Sets a new legLength
-     *
-     * The length in meters from the previous control on the course. For starts, this length may refer to the distance from the time start to the start flag.
-     *
-     * @param float $legLength
-     * @return self
-     */
-    public function setLegLength($legLength)
+    public function setLegLength(?float $legLength): self
     {
         $this->legLength = $legLength;
         return $this;
     }
 
-    /**
-     * Gets as score
-     *
-     * The score of the control in score-O events.
-     *
-     * @return float
-     */
-    public function getScore()
+    public function getScore(): ?float
     {
         return $this->score;
     }
 
-    /**
-     * Sets a new score
-     *
-     * The score of the control in score-O events.
-     *
-     * @param float $score
-     * @return self
-     */
-    public function setScore($score)
+    public function setScore(?float $score): self
     {
         $this->score = $score;
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

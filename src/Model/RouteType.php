@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing RouteType
@@ -85,41 +85,22 @@ namespace IofXmlPhp\Model;
  */
 class RouteType
 {
-    /**
-     * @var string $__value
-     */
-    private $__value = null;
+    private ?string $__value = null;
 
-    /**
-     * Construct
-     *
-     * @param string $value
-     */
-    public function __construct($value)
+    public function __construct(string $value)
     {
         $this->value($value);
     }
 
-    /**
-     * Gets or sets the inner value
-     *
-     * @param string $value
-     * @return string
-     */
-    public function value()
+    public function value(): ?string
     {
-        if ($args = func_get_args()) {
+        if ([] !== $args = func_get_args()) {
             $this->__value = $args[0];
         }
         return $this->__value;
     }
 
-    /**
-     * Gets a string value
-     *
-     * @return string
-     */
-    public function __toString()
+    public function __toString(): string
     {
         return strval($this->__value);
     }

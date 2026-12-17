@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing PersonCourseAssignmentType
@@ -12,230 +12,111 @@ class PersonCourseAssignmentType
 {
     /**
      * The id corresponding to this person's entry in an EntryList.
-     *
-     * @var \IofXmlPhp\Model\IdType $entryId
      */
-    private $entryId = null;
+    private ?\Petrocki\IofXmlPhp\Model\IdType $entryId = null;
 
     /**
      * The bib number of the person.
-     *
-     * @var string $bibNumber
      */
-    private $bibNumber = null;
+    private ?string $bibNumber = null;
 
     /**
      * The name of the person.
-     *
-     * @var string $personName
      */
-    private $personName = null;
+    private ?string $personName = null;
 
     /**
      * The name of the class that the person belongs to.
-     *
-     * @var string $className
      */
-    private $className = null;
+    private ?string $className = null;
 
     /**
      * The name of the course.
-     *
-     * @var string $courseName
      */
-    private $courseName = null;
+    private ?string $courseName = null;
 
     /**
      * The family or group of forked courses that the course is part of.
-     *
-     * @var string $courseFamily
      */
-    private $courseFamily = null;
+    private ?string $courseFamily = null;
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Gets as entryId
-     *
-     * The id corresponding to this person's entry in an EntryList.
-     *
-     * @return \IofXmlPhp\Model\IdType
-     */
-    public function getEntryId()
+    public function getEntryId(): ?\Petrocki\IofXmlPhp\Model\IdType
     {
         return $this->entryId;
     }
 
-    /**
-     * Sets a new entryId
-     *
-     * The id corresponding to this person's entry in an EntryList.
-     *
-     * @param \IofXmlPhp\Model\IdType $entryId
-     * @return self
-     */
-    public function setEntryId(?\IofXmlPhp\Model\IdType $entryId = null)
+    public function setEntryId(?\Petrocki\IofXmlPhp\Model\IdType $entryId = null): self
     {
         $this->entryId = $entryId;
         return $this;
     }
 
-    /**
-     * Gets as bibNumber
-     *
-     * The bib number of the person.
-     *
-     * @return string
-     */
-    public function getBibNumber()
+    public function getBibNumber(): ?string
     {
         return $this->bibNumber;
     }
 
-    /**
-     * Sets a new bibNumber
-     *
-     * The bib number of the person.
-     *
-     * @param string $bibNumber
-     * @return self
-     */
-    public function setBibNumber($bibNumber)
+    public function setBibNumber(?string $bibNumber): self
     {
         $this->bibNumber = $bibNumber;
         return $this;
     }
 
-    /**
-     * Gets as personName
-     *
-     * The name of the person.
-     *
-     * @return string
-     */
-    public function getPersonName()
+    public function getPersonName(): ?string
     {
         return $this->personName;
     }
 
-    /**
-     * Sets a new personName
-     *
-     * The name of the person.
-     *
-     * @param string $personName
-     * @return self
-     */
-    public function setPersonName($personName)
+    public function setPersonName(?string $personName): self
     {
         $this->personName = $personName;
         return $this;
     }
 
-    /**
-     * Gets as className
-     *
-     * The name of the class that the person belongs to.
-     *
-     * @return string
-     */
-    public function getClassName()
+    public function getClassName(): ?string
     {
         return $this->className;
     }
 
-    /**
-     * Sets a new className
-     *
-     * The name of the class that the person belongs to.
-     *
-     * @param string $className
-     * @return self
-     */
-    public function setClassName($className)
+    public function setClassName(?string $className): self
     {
         $this->className = $className;
         return $this;
     }
 
-    /**
-     * Gets as courseName
-     *
-     * The name of the course.
-     *
-     * @return string
-     */
-    public function getCourseName()
+    public function getCourseName(): ?string
     {
         return $this->courseName;
     }
 
-    /**
-     * Sets a new courseName
-     *
-     * The name of the course.
-     *
-     * @param string $courseName
-     * @return self
-     */
-    public function setCourseName($courseName)
+    public function setCourseName(?string $courseName): self
     {
         $this->courseName = $courseName;
         return $this;
     }
 
-    /**
-     * Gets as courseFamily
-     *
-     * The family or group of forked courses that the course is part of.
-     *
-     * @return string
-     */
-    public function getCourseFamily()
+    public function getCourseFamily(): ?string
     {
         return $this->courseFamily;
     }
 
-    /**
-     * Sets a new courseFamily
-     *
-     * The family or group of forked courses that the course is part of.
-     *
-     * @param string $courseFamily
-     * @return self
-     */
-    public function setCourseFamily($courseFamily)
+    public function setCourseFamily(?string $courseFamily): self
     {
         $this->courseFamily = $courseFamily;
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

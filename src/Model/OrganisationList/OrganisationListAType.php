@@ -1,8 +1,8 @@
 <?php
 
-namespace IofXmlPhp\Model\OrganisationList;
+namespace Petrocki\IofXmlPhp\Model\OrganisationList;
 
-use IofXmlPhp\Model\BaseMessageElementType;
+use Petrocki\IofXmlPhp\Model\BaseMessageElementType;
 
 /**
  * Class representing OrganisationListAType
@@ -10,96 +10,54 @@ use IofXmlPhp\Model\BaseMessageElementType;
 class OrganisationListAType extends BaseMessageElementType
 {
     /**
-     * @var \IofXmlPhp\Model\OrganisationType[] $organisation
+     * @var \Petrocki\IofXmlPhp\Model\OrganisationType[]
      */
-    private $organisation = [
-        
-    ];
+    private array $organisation = [];
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Adds as organisation
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\OrganisationType $organisation
-     */
-    public function addToOrganisation(\IofXmlPhp\Model\OrganisationType $organisation)
+    public function addToOrganisation(\Petrocki\IofXmlPhp\Model\OrganisationType $organisation): self
     {
         $this->organisation[] = $organisation;
         return $this;
     }
 
-    /**
-     * isset organisation
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetOrganisation($index)
+    public function issetOrganisation(int|string $index): bool
     {
         return isset($this->organisation[$index]);
     }
 
-    /**
-     * unset organisation
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetOrganisation($index)
+    public function unsetOrganisation(int|string $index): void
     {
         unset($this->organisation[$index]);
     }
 
     /**
-     * Gets as organisation
-     *
-     * @return \IofXmlPhp\Model\OrganisationType[]
+     * @return \Petrocki\IofXmlPhp\Model\OrganisationType[]
      */
-    public function getOrganisation()
+    public function getOrganisation(): array
     {
         return $this->organisation;
     }
 
     /**
-     * Sets a new organisation
-     *
-     * @param \IofXmlPhp\Model\OrganisationType[] $organisation
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\OrganisationType[]|null $organisation
      */
-    public function setOrganisation(?array $organisation = null)
+    public function setOrganisation(?array $organisation = null): self
     {
-        $this->organisation = $organisation;
+        $this->organisation = $organisation ?? [];
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

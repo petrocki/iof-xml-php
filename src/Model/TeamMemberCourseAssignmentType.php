@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing TeamMemberCourseAssignmentType
@@ -12,263 +12,127 @@ class TeamMemberCourseAssignmentType
 {
     /**
      * The id corresponding to this person's entry in an EntryList.
-     *
-     * @var \IofXmlPhp\Model\IdType $entryId
      */
-    private $entryId = null;
+    private ?\Petrocki\IofXmlPhp\Model\IdType $entryId = null;
 
     /**
      * The bib number of the person or the team that the person belongs to. Omit if the bib number is specified in the TeamCourseAssignment element.
-     *
-     * @var string $bibNumber
      */
-    private $bibNumber = null;
+    private ?string $bibNumber = null;
 
     /**
      * For relay entries, the number of the leg that the person is taking part in.
-     *
-     * @var int $leg
      */
-    private $leg = null;
+    private ?int $leg = null;
 
     /**
      * Defines the person's starting order within a team at a parallel relay leg.
-     *
-     * @var int $legOrder
      */
-    private $legOrder = null;
+    private ?int $legOrder = null;
 
     /**
      * The name of the person.
-     *
-     * @var string $teamMemberName
      */
-    private $teamMemberName = null;
+    private ?string $teamMemberName = null;
 
     /**
      * The name of the course.
-     *
-     * @var string $courseName
      */
-    private $courseName = null;
+    private ?string $courseName = null;
 
     /**
      * The family or group of forked courses that the course is part of.
-     *
-     * @var string $courseFamily
      */
-    private $courseFamily = null;
+    private ?string $courseFamily = null;
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Gets as entryId
-     *
-     * The id corresponding to this person's entry in an EntryList.
-     *
-     * @return \IofXmlPhp\Model\IdType
-     */
-    public function getEntryId()
+    public function getEntryId(): ?\Petrocki\IofXmlPhp\Model\IdType
     {
         return $this->entryId;
     }
 
-    /**
-     * Sets a new entryId
-     *
-     * The id corresponding to this person's entry in an EntryList.
-     *
-     * @param \IofXmlPhp\Model\IdType $entryId
-     * @return self
-     */
-    public function setEntryId(?\IofXmlPhp\Model\IdType $entryId = null)
+    public function setEntryId(?\Petrocki\IofXmlPhp\Model\IdType $entryId = null): self
     {
         $this->entryId = $entryId;
         return $this;
     }
 
-    /**
-     * Gets as bibNumber
-     *
-     * The bib number of the person or the team that the person belongs to. Omit if the bib number is specified in the TeamCourseAssignment element.
-     *
-     * @return string
-     */
-    public function getBibNumber()
+    public function getBibNumber(): ?string
     {
         return $this->bibNumber;
     }
 
-    /**
-     * Sets a new bibNumber
-     *
-     * The bib number of the person or the team that the person belongs to. Omit if the bib number is specified in the TeamCourseAssignment element.
-     *
-     * @param string $bibNumber
-     * @return self
-     */
-    public function setBibNumber($bibNumber)
+    public function setBibNumber(?string $bibNumber): self
     {
         $this->bibNumber = $bibNumber;
         return $this;
     }
 
-    /**
-     * Gets as leg
-     *
-     * For relay entries, the number of the leg that the person is taking part in.
-     *
-     * @return int
-     */
-    public function getLeg()
+    public function getLeg(): ?int
     {
         return $this->leg;
     }
 
-    /**
-     * Sets a new leg
-     *
-     * For relay entries, the number of the leg that the person is taking part in.
-     *
-     * @param int $leg
-     * @return self
-     */
-    public function setLeg($leg)
+    public function setLeg(?int $leg): self
     {
         $this->leg = $leg;
         return $this;
     }
 
-    /**
-     * Gets as legOrder
-     *
-     * Defines the person's starting order within a team at a parallel relay leg.
-     *
-     * @return int
-     */
-    public function getLegOrder()
+    public function getLegOrder(): ?int
     {
         return $this->legOrder;
     }
 
-    /**
-     * Sets a new legOrder
-     *
-     * Defines the person's starting order within a team at a parallel relay leg.
-     *
-     * @param int $legOrder
-     * @return self
-     */
-    public function setLegOrder($legOrder)
+    public function setLegOrder(?int $legOrder): self
     {
         $this->legOrder = $legOrder;
         return $this;
     }
 
-    /**
-     * Gets as teamMemberName
-     *
-     * The name of the person.
-     *
-     * @return string
-     */
-    public function getTeamMemberName()
+    public function getTeamMemberName(): ?string
     {
         return $this->teamMemberName;
     }
 
-    /**
-     * Sets a new teamMemberName
-     *
-     * The name of the person.
-     *
-     * @param string $teamMemberName
-     * @return self
-     */
-    public function setTeamMemberName($teamMemberName)
+    public function setTeamMemberName(?string $teamMemberName): self
     {
         $this->teamMemberName = $teamMemberName;
         return $this;
     }
 
-    /**
-     * Gets as courseName
-     *
-     * The name of the course.
-     *
-     * @return string
-     */
-    public function getCourseName()
+    public function getCourseName(): ?string
     {
         return $this->courseName;
     }
 
-    /**
-     * Sets a new courseName
-     *
-     * The name of the course.
-     *
-     * @param string $courseName
-     * @return self
-     */
-    public function setCourseName($courseName)
+    public function setCourseName(?string $courseName): self
     {
         $this->courseName = $courseName;
         return $this;
     }
 
-    /**
-     * Gets as courseFamily
-     *
-     * The family or group of forked courses that the course is part of.
-     *
-     * @return string
-     */
-    public function getCourseFamily()
+    public function getCourseFamily(): ?string
     {
         return $this->courseFamily;
     }
 
-    /**
-     * Sets a new courseFamily
-     *
-     * The family or group of forked courses that the course is part of.
-     *
-     * @param string $courseFamily
-     * @return self
-     */
-    public function setCourseFamily($courseFamily)
+    public function setCourseFamily(?string $courseFamily): self
     {
         $this->courseFamily = $courseFamily;
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

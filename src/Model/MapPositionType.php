@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing MapPositionType
@@ -12,98 +12,47 @@ class MapPositionType
 {
     /**
      * The number of units right of the center of the coordinate system.
-     *
-     * @var float $x
      */
-    private $x = null;
+    private ?float $x = null;
 
     /**
      * The number of units below the center of the coordinate system.
-     *
-     * @var float $y
      */
-    private $y = null;
+    private ?float $y = null;
 
     /**
      * The type of unit used.
-     *
-     * @var string $unit
      */
-    private $unit = null;
+    private ?string $unit = null;
 
-    /**
-     * Gets as x
-     *
-     * The number of units right of the center of the coordinate system.
-     *
-     * @return float
-     */
-    public function getX()
+    public function getX(): ?float
     {
         return $this->x;
     }
 
-    /**
-     * Sets a new x
-     *
-     * The number of units right of the center of the coordinate system.
-     *
-     * @param float $x
-     * @return self
-     */
-    public function setX($x)
+    public function setX(?float $x): self
     {
         $this->x = $x;
         return $this;
     }
 
-    /**
-     * Gets as y
-     *
-     * The number of units below the center of the coordinate system.
-     *
-     * @return float
-     */
-    public function getY()
+    public function getY(): ?float
     {
         return $this->y;
     }
 
-    /**
-     * Sets a new y
-     *
-     * The number of units below the center of the coordinate system.
-     *
-     * @param float $y
-     * @return self
-     */
-    public function setY($y)
+    public function setY(?float $y): self
     {
         $this->y = $y;
         return $this;
     }
 
-    /**
-     * Gets as unit
-     *
-     * The type of unit used.
-     *
-     * @return string
-     */
-    public function getUnit()
+    public function getUnit(): ?string
     {
         return $this->unit;
     }
 
-    /**
-     * Sets a new unit
-     *
-     * The type of unit used.
-     *
-     * @param string $unit
-     * @return self
-     */
-    public function setUnit($unit)
+    public function setUnit(?string $unit): self
     {
         $this->unit = $unit;
         return $this;

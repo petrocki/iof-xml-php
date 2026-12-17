@@ -1,4 +1,4 @@
-IofXmlPhp\Model\FeeType:
+Petrocki\IofXmlPhp\Model\FeeType:
     properties:
         type:
             expose: true
@@ -28,7 +28,7 @@ IofXmlPhp\Model\FeeType:
             accessor:
                 getter: getId
                 setter: setId
-            type: IofXmlPhp\Model\IdType
+            type: Petrocki\IofXmlPhp\Model\IdType
         name:
             expose: true
             access_type: public_method
@@ -43,7 +43,7 @@ IofXmlPhp\Model\FeeType:
                 inline: true
                 entry_name: Name
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\LanguageStringType>
+            type: array<Petrocki\IofXmlPhp\Model\LanguageStringType>
         amount:
             expose: true
             access_type: public_method
@@ -54,7 +54,7 @@ IofXmlPhp\Model\FeeType:
             accessor:
                 getter: getAmount
                 setter: setAmount
-            type: IofXmlPhp\Model\AmountType
+            type: Petrocki\IofXmlPhp\Model\AmountType
         taxableAmount:
             expose: true
             access_type: public_method
@@ -65,7 +65,7 @@ IofXmlPhp\Model\FeeType:
             accessor:
                 getter: getTaxableAmount
                 setter: setTaxableAmount
-            type: IofXmlPhp\Model\AmountType
+            type: Petrocki\IofXmlPhp\Model\AmountType
         percentage:
             expose: true
             access_type: public_method
@@ -142,4 +142,4 @@ IofXmlPhp\Model\FeeType:
             accessor:
                 getter: getExtensions
                 setter: setExtensions
-            type: IofXmlPhp\Model\ExtensionsType
+            type: Petrocki\IofXmlPhp\Model\ExtensionsType

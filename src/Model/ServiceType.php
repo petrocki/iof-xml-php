@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing ServiceType
@@ -12,410 +12,209 @@ class ServiceType
 {
     /**
      * Used to mark special services, e.g. rental cards whose fees that are to be used in entry scenarios.
-     *
-     * @var string $type
      */
-    private $type = null;
+    private ?string $type = null;
 
-    /**
-     * @var \DateTime $modifyTime
-     */
-    private $modifyTime = null;
+    private ?\DateTime $modifyTime = null;
 
-    /**
-     * @var \IofXmlPhp\Model\IdType $id
-     */
-    private $id = null;
+    private ?\Petrocki\IofXmlPhp\Model\IdType $id = null;
 
     /**
      * The name of the service.
      *
-     * @var \IofXmlPhp\Model\LanguageStringType[] $name
+     * @var \Petrocki\IofXmlPhp\Model\LanguageStringType[]
      */
-    private $name = [
-        
-    ];
+    private array $name = [];
 
     /**
      * The fees attached to this service.
      *
-     * @var \IofXmlPhp\Model\FeeType[] $fee
+     * @var \Petrocki\IofXmlPhp\Model\FeeType[]
      */
-    private $fee = [
-        
-    ];
+    private array $fee = [];
 
     /**
      * A further description of the service than the Name element gives.
      *
-     * @var \IofXmlPhp\Model\LanguageStringType[] $description
+     * @var \Petrocki\IofXmlPhp\Model\LanguageStringType[]
      */
-    private $description = [
-        
-    ];
+    private array $description = [];
 
     /**
      * The maximum number of instances of this service that are available. Omit this element if there is no such limit.
-     *
-     * @var float $maxNumber
      */
-    private $maxNumber = null;
+    private ?float $maxNumber = null;
 
     /**
      * The number of instances of this service that has been requested.
-     *
-     * @var float $requestedNumber
      */
-    private $requestedNumber = null;
+    private ?float $requestedNumber = null;
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Gets as type
-     *
-     * Used to mark special services, e.g. rental cards whose fees that are to be used in entry scenarios.
-     *
-     * @return string
-     */
-    public function getType()
+    public function getType(): ?string
     {
         return $this->type;
     }
 
-    /**
-     * Sets a new type
-     *
-     * Used to mark special services, e.g. rental cards whose fees that are to be used in entry scenarios.
-     *
-     * @param string $type
-     * @return self
-     */
-    public function setType($type)
+    public function setType(?string $type): self
     {
         $this->type = $type;
         return $this;
     }
 
-    /**
-     * Gets as modifyTime
-     *
-     * @return \DateTime
-     */
-    public function getModifyTime()
+    public function getModifyTime(): ?\DateTime
     {
         return $this->modifyTime;
     }
 
-    /**
-     * Sets a new modifyTime
-     *
-     * @param \DateTime $modifyTime
-     * @return self
-     */
-    public function setModifyTime(\DateTime $modifyTime)
+    public function setModifyTime(\DateTime $modifyTime): self
     {
         $this->modifyTime = $modifyTime;
         return $this;
     }
 
-    /**
-     * Gets as id
-     *
-     * @return \IofXmlPhp\Model\IdType
-     */
-    public function getId()
+    public function getId(): ?\Petrocki\IofXmlPhp\Model\IdType
     {
         return $this->id;
     }
 
-    /**
-     * Sets a new id
-     *
-     * @param \IofXmlPhp\Model\IdType $id
-     * @return self
-     */
-    public function setId(?\IofXmlPhp\Model\IdType $id = null)
+    public function setId(?\Petrocki\IofXmlPhp\Model\IdType $id = null): self
     {
         $this->id = $id;
         return $this;
     }
 
-    /**
-     * Adds as name
-     *
-     * The name of the service.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\LanguageStringType $name
-     */
-    public function addToName(\IofXmlPhp\Model\LanguageStringType $name)
+    public function addToName(\Petrocki\IofXmlPhp\Model\LanguageStringType $name): self
     {
         $this->name[] = $name;
         return $this;
     }
 
-    /**
-     * isset name
-     *
-     * The name of the service.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetName($index)
+    public function issetName(int|string $index): bool
     {
         return isset($this->name[$index]);
     }
 
-    /**
-     * unset name
-     *
-     * The name of the service.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetName($index)
+    public function unsetName(int|string $index): void
     {
         unset($this->name[$index]);
     }
 
     /**
-     * Gets as name
-     *
-     * The name of the service.
-     *
-     * @return \IofXmlPhp\Model\LanguageStringType[]
+     * @return \Petrocki\IofXmlPhp\Model\LanguageStringType[]
      */
-    public function getName()
+    public function getName(): array
     {
         return $this->name;
     }
 
     /**
-     * Sets a new name
-     *
-     * The name of the service.
-     *
-     * @param \IofXmlPhp\Model\LanguageStringType[] $name
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\LanguageStringType[] $name
      */
-    public function setName(array $name)
+    public function setName(array $name): self
     {
         $this->name = $name;
         return $this;
     }
 
-    /**
-     * Adds as fee
-     *
-     * The fees attached to this service.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\FeeType $fee
-     */
-    public function addToFee(\IofXmlPhp\Model\FeeType $fee)
+    public function addToFee(\Petrocki\IofXmlPhp\Model\FeeType $fee): self
     {
         $this->fee[] = $fee;
         return $this;
     }
 
-    /**
-     * isset fee
-     *
-     * The fees attached to this service.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetFee($index)
+    public function issetFee(int|string $index): bool
     {
         return isset($this->fee[$index]);
     }
 
-    /**
-     * unset fee
-     *
-     * The fees attached to this service.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetFee($index)
+    public function unsetFee(int|string $index): void
     {
         unset($this->fee[$index]);
     }
 
     /**
-     * Gets as fee
-     *
-     * The fees attached to this service.
-     *
-     * @return \IofXmlPhp\Model\FeeType[]
+     * @return \Petrocki\IofXmlPhp\Model\FeeType[]
      */
-    public function getFee()
+    public function getFee(): array
     {
         return $this->fee;
     }
 
     /**
-     * Sets a new fee
-     *
-     * The fees attached to this service.
-     *
-     * @param \IofXmlPhp\Model\FeeType[] $fee
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\FeeType[]|null $fee
      */
-    public function setFee(?array $fee = null)
+    public function setFee(?array $fee = null): self
     {
-        $this->fee = $fee;
+        $this->fee = $fee ?? [];
         return $this;
     }
 
-    /**
-     * Adds as description
-     *
-     * A further description of the service than the Name element gives.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\LanguageStringType $description
-     */
-    public function addToDescription(\IofXmlPhp\Model\LanguageStringType $description)
+    public function addToDescription(\Petrocki\IofXmlPhp\Model\LanguageStringType $description): self
     {
         $this->description[] = $description;
         return $this;
     }
 
-    /**
-     * isset description
-     *
-     * A further description of the service than the Name element gives.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetDescription($index)
+    public function issetDescription(int|string $index): bool
     {
         return isset($this->description[$index]);
     }
 
-    /**
-     * unset description
-     *
-     * A further description of the service than the Name element gives.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetDescription($index)
+    public function unsetDescription(int|string $index): void
     {
         unset($this->description[$index]);
     }
 
     /**
-     * Gets as description
-     *
-     * A further description of the service than the Name element gives.
-     *
-     * @return \IofXmlPhp\Model\LanguageStringType[]
+     * @return \Petrocki\IofXmlPhp\Model\LanguageStringType[]
      */
-    public function getDescription()
+    public function getDescription(): array
     {
         return $this->description;
     }
 
     /**
-     * Sets a new description
-     *
-     * A further description of the service than the Name element gives.
-     *
-     * @param \IofXmlPhp\Model\LanguageStringType[] $description
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\LanguageStringType[]|null $description
      */
-    public function setDescription(?array $description = null)
+    public function setDescription(?array $description = null): self
     {
-        $this->description = $description;
+        $this->description = $description ?? [];
         return $this;
     }
 
-    /**
-     * Gets as maxNumber
-     *
-     * The maximum number of instances of this service that are available. Omit this element if there is no such limit.
-     *
-     * @return float
-     */
-    public function getMaxNumber()
+    public function getMaxNumber(): ?float
     {
         return $this->maxNumber;
     }
 
-    /**
-     * Sets a new maxNumber
-     *
-     * The maximum number of instances of this service that are available. Omit this element if there is no such limit.
-     *
-     * @param float $maxNumber
-     * @return self
-     */
-    public function setMaxNumber($maxNumber)
+    public function setMaxNumber(?float $maxNumber): self
     {
         $this->maxNumber = $maxNumber;
         return $this;
     }
 
-    /**
-     * Gets as requestedNumber
-     *
-     * The number of instances of this service that has been requested.
-     *
-     * @return float
-     */
-    public function getRequestedNumber()
+    public function getRequestedNumber(): ?float
     {
         return $this->requestedNumber;
     }
 
-    /**
-     * Sets a new requestedNumber
-     *
-     * The number of instances of this service that has been requested.
-     *
-     * @param float $requestedNumber
-     * @return self
-     */
-    public function setRequestedNumber($requestedNumber)
+    public function setRequestedNumber(?float $requestedNumber): self
     {
         $this->requestedNumber = $requestedNumber;
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

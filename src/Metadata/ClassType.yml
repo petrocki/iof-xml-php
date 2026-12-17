@@ -1,5 +1,95 @@
-IofXmlPhp\Model\ClassType:
+Petrocki\IofXmlPhp\Model\ClassType:
     properties:
+        minAge:
+            expose: true
+            access_type: public_method
+            serialized_name: minAge
+            accessor:
+                getter: getMinAge
+                setter: setMinAge
+            xml_attribute: true
+            type: int
+        maxAge:
+            expose: true
+            access_type: public_method
+            serialized_name: maxAge
+            accessor:
+                getter: getMaxAge
+                setter: setMaxAge
+            xml_attribute: true
+            type: int
+        sex:
+            expose: true
+            access_type: public_method
+            serialized_name: sex
+            accessor:
+                getter: getSex
+                setter: setSex
+            xml_attribute: true
+            type: string
+        minNumberOfTeamMembers:
+            expose: true
+            access_type: public_method
+            serialized_name: minNumberOfTeamMembers
+            accessor:
+                getter: getMinNumberOfTeamMembers
+                setter: setMinNumberOfTeamMembers
+            xml_attribute: true
+            type: int
+        maxNumberOfTeamMembers:
+            expose: true
+            access_type: public_method
+            serialized_name: maxNumberOfTeamMembers
+            accessor:
+                getter: getMaxNumberOfTeamMembers
+                setter: setMaxNumberOfTeamMembers
+            xml_attribute: true
+            type: int
+        minTeamAge:
+            expose: true
+            access_type: public_method
+            serialized_name: minTeamAge
+            accessor:
+                getter: getMinTeamAge
+                setter: setMinTeamAge
+            xml_attribute: true
+            type: int
+        maxTeamAge:
+            expose: true
+            access_type: public_method
+            serialized_name: maxTeamAge
+            accessor:
+                getter: getMaxTeamAge
+                setter: setMaxTeamAge
+            xml_attribute: true
+            type: int
+        numberOfCompetitors:
+            expose: true
+            access_type: public_method
+            serialized_name: numberOfCompetitors
+            accessor:
+                getter: getNumberOfCompetitors
+                setter: setNumberOfCompetitors
+            xml_attribute: true
+            type: int
+        maxNumberOfCompetitors:
+            expose: true
+            access_type: public_method
+            serialized_name: maxNumberOfCompetitors
+            accessor:
+                getter: getMaxNumberOfCompetitors
+                setter: setMaxNumberOfCompetitors
+            xml_attribute: true
+            type: int
+        resultListMode:
+            expose: true
+            access_type: public_method
+            serialized_name: resultListMode
+            accessor:
+                getter: getResultListMode
+                setter: setResultListMode
+            xml_attribute: true
+            type: string
         modifyTime:
             expose: true
             access_type: public_method
@@ -19,7 +109,7 @@ IofXmlPhp\Model\ClassType:
             accessor:
                 getter: getId
                 setter: setId
-            type: IofXmlPhp\Model\IdType
+            type: Petrocki\IofXmlPhp\Model\IdType
         name:
             expose: true
             access_type: public_method
@@ -31,3 +121,133 @@ IofXmlPhp\Model\ClassType:
                 getter: getName
                 setter: setName
             type: string
+        shortName:
+            expose: true
+            access_type: public_method
+            serialized_name: ShortName
+            xml_element:
+                cdata: false
+                namespace: 'http://www.orienteering.org/datastandard/3.0'
+            accessor:
+                getter: getShortName
+                setter: setShortName
+            type: string
+        classType:
+            expose: true
+            access_type: public_method
+            serialized_name: ClassType
+            xml_element:
+                cdata: false
+                namespace: 'http://www.orienteering.org/datastandard/3.0'
+            accessor:
+                getter: getClassType
+                setter: setClassType
+            xml_list:
+                inline: true
+                entry_name: ClassType
+                namespace: 'http://www.orienteering.org/datastandard/3.0'
+            type: array<Petrocki\IofXmlPhp\Model\ClassTypeType>
+        leg:
+            expose: true
+            access_type: public_method
+            serialized_name: Leg
+            xml_element:
+                cdata: false
+                namespace: 'http://www.orienteering.org/datastandard/3.0'
+            accessor:
+                getter: getLeg
+                setter: setLeg
+            xml_list:
+                inline: true
+                entry_name: Leg
+                namespace: 'http://www.orienteering.org/datastandard/3.0'
+            type: array<Petrocki\IofXmlPhp\Model\LegType>
+        teamFee:
+            expose: true
+            access_type: public_method
+            serialized_name: TeamFee
+            xml_element:
+                cdata: false
+                namespace: 'http://www.orienteering.org/datastandard/3.0'
+            accessor:
+                getter: getTeamFee
+                setter: setTeamFee
+            xml_list:
+                inline: true
+                entry_name: TeamFee
+                namespace: 'http://www.orienteering.org/datastandard/3.0'
+            type: array<Petrocki\IofXmlPhp\Model\FeeType>
+        fee:
+            expose: true
+            access_type: public_method
+            serialized_name: Fee
+            xml_element:
+                cdata: false
+                namespace: 'http://www.orienteering.org/datastandard/3.0'
+            accessor:
+                getter: getFee
+                setter: setFee
+            xml_list:
+                inline: true
+                entry_name: Fee
+                namespace: 'http://www.orienteering.org/datastandard/3.0'
+            type: array<Petrocki\IofXmlPhp\Model\FeeType>
+        status:
+            expose: true
+            access_type: public_method
+            serialized_name: Status
+            xml_element:
+                cdata: false
+                namespace: 'http://www.orienteering.org/datastandard/3.0'
+            accessor:
+                getter: getStatus
+                setter: setStatus
+            type: string
+        raceClass:
+            expose: true
+            access_type: public_method
+            serialized_name: RaceClass
+            xml_element:
+                cdata: false
+                namespace: 'http://www.orienteering.org/datastandard/3.0'
+            accessor:
+                getter: getRaceClass
+                setter: setRaceClass
+            xml_list:
+                inline: true
+                entry_name: RaceClass
+                namespace: 'http://www.orienteering.org/datastandard/3.0'
+            type: array<Petrocki\IofXmlPhp\Model\RaceClassType>
+        tooFewEntriesSubstituteClass:
+            expose: true
+            access_type: public_method
+            serialized_name: TooFewEntriesSubstituteClass
+            xml_element:
+                cdata: false
+                namespace: 'http://www.orienteering.org/datastandard/3.0'
+            accessor:
+                getter: getTooFewEntriesSubstituteClass
+                setter: setTooFewEntriesSubstituteClass
+            type: Petrocki\IofXmlPhp\Model\ClassType
+        tooManyEntriesSubstituteClass:
+            expose: true
+            access_type: public_method
+            serialized_name: TooManyEntriesSubstituteClass
+            xml_element:
+                cdata: false
+                namespace: 'http://www.orienteering.org/datastandard/3.0'
+            accessor:
+                getter: getTooManyEntriesSubstituteClass
+                setter: setTooManyEntriesSubstituteClass
+            type: Petrocki\IofXmlPhp\Model\ClassType
+        extensions:
+            expose: true
+            access_type: public_method
+            serialized_name: Extensions
+            xml_element:
+                cdata: false
+                namespace: 'http://www.orienteering.org/datastandard/3.0'
+            accessor:
+                getter: getExtensions
+                setter: setExtensions
+            type: Petrocki\IofXmlPhp\Model\ExtensionsType

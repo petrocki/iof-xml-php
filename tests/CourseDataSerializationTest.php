@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Tests;
+namespace Petrocki\IofXmlPhp\Tests;
 
 /**
  * @internal
@@ -14,14 +14,14 @@ class CourseDataSerializationTest extends AbstractIofXmlTestCase
         $original = $this->deserializer->deserializeCourseData(file_get_contents(__DIR__.'/fixtures/CourseData_Individual_Step2.xml'));
         $xml = $this->serializer->serializeCourseData($original);
 
-        $this->assertValidIofXml($xml);
+        self::assertValidIofXml($xml);
 
         $reparsed = $this->deserializer->deserializeCourseData($xml);
-        $this->assertSame('Example event', $reparsed->getEvent()->getName());
+        self::assertSame('Example event', $reparsed->getEvent()->getName());
         $raceCourseData = $reparsed->getRaceCourseData()[0];
-        $this->assertCount(2, $raceCourseData->getCourse());
-        $this->assertSame('A', $raceCourseData->getCourse()[0]->getName());
-        $this->assertSame(2960.0, $raceCourseData->getCourse()[0]->getLength());
+        self::assertCount(2, $raceCourseData->getCourse());
+        self::assertSame('A', $raceCourseData->getCourse()[0]->getName());
+        self::assertSame(2960.0, $raceCourseData->getCourse()[0]->getLength());
     }
 
     public function testSerializesCourseDataRelay(): void
@@ -29,13 +29,13 @@ class CourseDataSerializationTest extends AbstractIofXmlTestCase
         $original = $this->deserializer->deserializeCourseData(file_get_contents(__DIR__.'/fixtures/CourseData_Relay_Step2.xml'));
         $xml = $this->serializer->serializeCourseData($original);
 
-        $this->assertValidIofXml($xml);
+        self::assertValidIofXml($xml);
 
         $reparsed = $this->deserializer->deserializeCourseData($xml);
-        $this->assertSame('Example event', $reparsed->getEvent()->getName());
+        self::assertSame('Example event', $reparsed->getEvent()->getName());
         $raceCourseData = $reparsed->getRaceCourseData()[0];
-        $this->assertCount(3, $raceCourseData->getCourse());
-        $this->assertSame('A', $raceCourseData->getCourse()[0]->getName());
-        $this->assertSame(1770.0, $raceCourseData->getCourse()[0]->getLength());
+        self::assertCount(3, $raceCourseData->getCourse());
+        self::assertSame('A', $raceCourseData->getCourse()[0]->getName());
+        self::assertSame(1770.0, $raceCourseData->getCourse()[0]->getLength());
     }
 }

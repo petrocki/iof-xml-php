@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing PersonResultType
@@ -10,235 +10,118 @@ namespace IofXmlPhp\Model;
  */
 class PersonResultType
 {
-    /**
-     * @var \DateTime $modifyTime
-     */
-    private $modifyTime = null;
+    private ?\DateTime $modifyTime = null;
 
     /**
      * The id corresponding to this person's entry in an EntryList.
-     *
-     * @var \IofXmlPhp\Model\IdType $entryId
      */
-    private $entryId = null;
+    private ?\Petrocki\IofXmlPhp\Model\IdType $entryId = null;
 
     /**
      * The person that the result belongs to.
-     *
-     * @var \IofXmlPhp\Model\PersonType $person
      */
-    private $person = null;
+    private ?\Petrocki\IofXmlPhp\Model\PersonType $person = null;
 
     /**
      * The organisation that the person is representing at the event.
-     *
-     * @var \IofXmlPhp\Model\OrganisationType $organisation
      */
-    private $organisation = null;
+    private ?\Petrocki\IofXmlPhp\Model\OrganisationType $organisation = null;
 
     /**
      * The core result information for the person; one element per race in the event.
      *
-     * @var \IofXmlPhp\Model\PersonRaceResultType[] $result
+     * @var \Petrocki\IofXmlPhp\Model\PersonRaceResultType[]
      */
-    private $result = [
-        
-    ];
+    private array $result = [];
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Gets as modifyTime
-     *
-     * @return \DateTime
-     */
-    public function getModifyTime()
+    public function getModifyTime(): ?\DateTime
     {
         return $this->modifyTime;
     }
 
-    /**
-     * Sets a new modifyTime
-     *
-     * @param \DateTime $modifyTime
-     * @return self
-     */
-    public function setModifyTime(\DateTime $modifyTime)
+    public function setModifyTime(\DateTime $modifyTime): self
     {
         $this->modifyTime = $modifyTime;
         return $this;
     }
 
-    /**
-     * Gets as entryId
-     *
-     * The id corresponding to this person's entry in an EntryList.
-     *
-     * @return \IofXmlPhp\Model\IdType
-     */
-    public function getEntryId()
+    public function getEntryId(): ?\Petrocki\IofXmlPhp\Model\IdType
     {
         return $this->entryId;
     }
 
-    /**
-     * Sets a new entryId
-     *
-     * The id corresponding to this person's entry in an EntryList.
-     *
-     * @param \IofXmlPhp\Model\IdType $entryId
-     * @return self
-     */
-    public function setEntryId(?\IofXmlPhp\Model\IdType $entryId = null)
+    public function setEntryId(?\Petrocki\IofXmlPhp\Model\IdType $entryId = null): self
     {
         $this->entryId = $entryId;
         return $this;
     }
 
-    /**
-     * Gets as person
-     *
-     * The person that the result belongs to.
-     *
-     * @return \IofXmlPhp\Model\PersonType
-     */
-    public function getPerson()
+    public function getPerson(): ?\Petrocki\IofXmlPhp\Model\PersonType
     {
         return $this->person;
     }
 
-    /**
-     * Sets a new person
-     *
-     * The person that the result belongs to.
-     *
-     * @param \IofXmlPhp\Model\PersonType $person
-     * @return self
-     */
-    public function setPerson(\IofXmlPhp\Model\PersonType $person)
+    public function setPerson(\Petrocki\IofXmlPhp\Model\PersonType $person): self
     {
         $this->person = $person;
         return $this;
     }
 
-    /**
-     * Gets as organisation
-     *
-     * The organisation that the person is representing at the event.
-     *
-     * @return \IofXmlPhp\Model\OrganisationType
-     */
-    public function getOrganisation()
+    public function getOrganisation(): ?\Petrocki\IofXmlPhp\Model\OrganisationType
     {
         return $this->organisation;
     }
 
-    /**
-     * Sets a new organisation
-     *
-     * The organisation that the person is representing at the event.
-     *
-     * @param \IofXmlPhp\Model\OrganisationType $organisation
-     * @return self
-     */
-    public function setOrganisation(?\IofXmlPhp\Model\OrganisationType $organisation = null)
+    public function setOrganisation(?\Petrocki\IofXmlPhp\Model\OrganisationType $organisation = null): self
     {
         $this->organisation = $organisation;
         return $this;
     }
 
-    /**
-     * Adds as result
-     *
-     * The core result information for the person; one element per race in the event.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\PersonRaceResultType $result
-     */
-    public function addToResult(\IofXmlPhp\Model\PersonRaceResultType $result)
+    public function addToResult(\Petrocki\IofXmlPhp\Model\PersonRaceResultType $result): self
     {
         $this->result[] = $result;
         return $this;
     }
 
-    /**
-     * isset result
-     *
-     * The core result information for the person; one element per race in the event.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetResult($index)
+    public function issetResult(int|string $index): bool
     {
         return isset($this->result[$index]);
     }
 
-    /**
-     * unset result
-     *
-     * The core result information for the person; one element per race in the event.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetResult($index)
+    public function unsetResult(int|string $index): void
     {
         unset($this->result[$index]);
     }
 
     /**
-     * Gets as result
-     *
-     * The core result information for the person; one element per race in the event.
-     *
-     * @return \IofXmlPhp\Model\PersonRaceResultType[]
+     * @return \Petrocki\IofXmlPhp\Model\PersonRaceResultType[]
      */
-    public function getResult()
+    public function getResult(): array
     {
         return $this->result;
     }
 
     /**
-     * Sets a new result
-     *
-     * The core result information for the person; one element per race in the event.
-     *
-     * @param \IofXmlPhp\Model\PersonRaceResultType[] $result
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\PersonRaceResultType[]|null $result
      */
-    public function setResult(?array $result = null)
+    public function setResult(?array $result = null): self
     {
-        $this->result = $result;
+        $this->result = $result ?? [];
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

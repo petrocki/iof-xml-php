@@ -1,4 +1,4 @@
-IofXmlPhp\Model\RaceCourseDataType:
+Petrocki\IofXmlPhp\Model\RaceCourseDataType:
     properties:
         raceNumber:
             expose: true
@@ -23,7 +23,7 @@ IofXmlPhp\Model\RaceCourseDataType:
                 inline: true
                 entry_name: Map
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\MapType>
+            type: array<Petrocki\IofXmlPhp\Model\MapType>
         control:
             expose: true
             access_type: public_method
@@ -38,7 +38,7 @@ IofXmlPhp\Model\RaceCourseDataType:
                 inline: true
                 entry_name: Control
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\ControlType>
+            type: array<Petrocki\IofXmlPhp\Model\ControlType>
         course:
             expose: true
             access_type: public_method
@@ -53,7 +53,7 @@ IofXmlPhp\Model\RaceCourseDataType:
                 inline: true
                 entry_name: Course
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\CourseType>
+            type: array<Petrocki\IofXmlPhp\Model\CourseType>
         classCourseAssignment:
             expose: true
             access_type: public_method
@@ -68,7 +68,7 @@ IofXmlPhp\Model\RaceCourseDataType:
                 inline: true
                 entry_name: ClassCourseAssignment
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\ClassCourseAssignmentType>
+            type: array<Petrocki\IofXmlPhp\Model\ClassCourseAssignmentType>
         personCourseAssignment:
             expose: true
             access_type: public_method
@@ -83,7 +83,7 @@ IofXmlPhp\Model\RaceCourseDataType:
                 inline: true
                 entry_name: PersonCourseAssignment
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\PersonCourseAssignmentType>
+            type: array<Petrocki\IofXmlPhp\Model\PersonCourseAssignmentType>
         teamCourseAssignment:
             expose: true
             access_type: public_method
@@ -98,7 +98,7 @@ IofXmlPhp\Model\RaceCourseDataType:
                 inline: true
                 entry_name: TeamCourseAssignment
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\TeamCourseAssignmentType>
+            type: array<Petrocki\IofXmlPhp\Model\TeamCourseAssignmentType>
         extensions:
             expose: true
             access_type: public_method
@@ -109,4 +109,4 @@ IofXmlPhp\Model\RaceCourseDataType:
             accessor:
                 getter: getExtensions
                 setter: setExtensions
-            type: IofXmlPhp\Model\ExtensionsType
+            type: Petrocki\IofXmlPhp\Model\ExtensionsType

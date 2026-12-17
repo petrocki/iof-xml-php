@@ -1,4 +1,4 @@
-IofXmlPhp\Model\CourseControlType:
+Petrocki\IofXmlPhp\Model\CourseControlType:
     properties:
         type:
             expose: true
@@ -81,7 +81,7 @@ IofXmlPhp\Model\CourseControlType:
             accessor:
                 getter: getMapTextPosition
                 setter: setMapTextPosition
-            type: IofXmlPhp\Model\MapPositionType
+            type: Petrocki\IofXmlPhp\Model\MapPositionType
         legLength:
             expose: true
             access_type: public_method
@@ -114,4 +114,4 @@ IofXmlPhp\Model\CourseControlType:
             accessor:
                 getter: getExtensions
                 setter: setExtensions
-            type: IofXmlPhp\Model\ExtensionsType
+            type: Petrocki\IofXmlPhp\Model\ExtensionsType

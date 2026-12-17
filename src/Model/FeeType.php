@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing FeeType
@@ -12,458 +12,225 @@ class FeeType
 {
     /**
      * The type of fee.
-     *
-     * @var string $type
      */
-    private $type = null;
+    private ?string $type = null;
 
-    /**
-     * @var \DateTime $modifyTime
-     */
-    private $modifyTime = null;
+    private ?\DateTime $modifyTime = null;
 
-    /**
-     * @var \IofXmlPhp\Model\IdType $id
-     */
-    private $id = null;
+    private ?\Petrocki\IofXmlPhp\Model\IdType $id = null;
 
     /**
      * A describing name of the fee, e.g. 'Late entry fee'.
      *
-     * @var \IofXmlPhp\Model\LanguageStringType[] $name
+     * @var \Petrocki\IofXmlPhp\Model\LanguageStringType[]
      */
-    private $name = [
-        
-    ];
+    private array $name = [];
 
     /**
      * The fee amount, optionally including currency code. This element must not be present if a Percentage element exists.
-     *
-     * @var \IofXmlPhp\Model\AmountType $amount
      */
-    private $amount = null;
+    private ?\Petrocki\IofXmlPhp\Model\AmountType $amount = null;
 
     /**
      * The fee amount that is taxable, i.e. considered when calculating taxes for an event. This element must not be present if a Percentage element exists, or if an Amount element does not exist.
-     *
-     * @var \IofXmlPhp\Model\AmountType $taxableAmount
      */
-    private $taxableAmount = null;
+    private ?\Petrocki\IofXmlPhp\Model\AmountType $taxableAmount = null;
 
     /**
      * The percentage to increase or decrease already existing fees in a fee list with. This element must not be present if an Amount element exists.
-     *
-     * @var float $percentage
      */
-    private $percentage = null;
+    private ?float $percentage = null;
 
     /**
      * The percentage to increase or decrease already existing taxable fees in a fee list with. This element must not be present if an Amount element exists, or if a Percentage element does not exist.
-     *
-     * @var float $taxablePercentage
      */
-    private $taxablePercentage = null;
+    private ?float $taxablePercentage = null;
 
     /**
      * The time when the fee takes effect.
-     *
-     * @var \DateTime $validFromTime
      */
-    private $validFromTime = null;
+    private ?\DateTime $validFromTime = null;
 
     /**
      * The time when the fee expires.
-     *
-     * @var \DateTime $validToTime
      */
-    private $validToTime = null;
+    private ?\DateTime $validToTime = null;
 
     /**
      * The start of the birth date interval that the fee should be applied to. Omit if no lower birth date restriction.
-     *
-     * @var \DateTime $fromDateOfBirth
      */
-    private $fromDateOfBirth = null;
+    private ?\DateTime $fromDateOfBirth = null;
 
     /**
      * The end of the birth date interval that the fee should be applied to. Omit if no upper birth date restriction.
-     *
-     * @var \DateTime $toDateOfBirth
      */
-    private $toDateOfBirth = null;
+    private ?\DateTime $toDateOfBirth = null;
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Gets as type
-     *
-     * The type of fee.
-     *
-     * @return string
-     */
-    public function getType()
+    public function getType(): ?string
     {
         return $this->type;
     }
 
-    /**
-     * Sets a new type
-     *
-     * The type of fee.
-     *
-     * @param string $type
-     * @return self
-     */
-    public function setType($type)
+    public function setType(?string $type): self
     {
         $this->type = $type;
         return $this;
     }
 
-    /**
-     * Gets as modifyTime
-     *
-     * @return \DateTime
-     */
-    public function getModifyTime()
+    public function getModifyTime(): ?\DateTime
     {
         return $this->modifyTime;
     }
 
-    /**
-     * Sets a new modifyTime
-     *
-     * @param \DateTime $modifyTime
-     * @return self
-     */
-    public function setModifyTime(\DateTime $modifyTime)
+    public function setModifyTime(\DateTime $modifyTime): self
     {
         $this->modifyTime = $modifyTime;
         return $this;
     }
 
-    /**
-     * Gets as id
-     *
-     * @return \IofXmlPhp\Model\IdType
-     */
-    public function getId()
+    public function getId(): ?\Petrocki\IofXmlPhp\Model\IdType
     {
         return $this->id;
     }
 
-    /**
-     * Sets a new id
-     *
-     * @param \IofXmlPhp\Model\IdType $id
-     * @return self
-     */
-    public function setId(?\IofXmlPhp\Model\IdType $id = null)
+    public function setId(?\Petrocki\IofXmlPhp\Model\IdType $id = null): self
     {
         $this->id = $id;
         return $this;
     }
 
-    /**
-     * Adds as name
-     *
-     * A describing name of the fee, e.g. 'Late entry fee'.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\LanguageStringType $name
-     */
-    public function addToName(\IofXmlPhp\Model\LanguageStringType $name)
+    public function addToName(\Petrocki\IofXmlPhp\Model\LanguageStringType $name): self
     {
         $this->name[] = $name;
         return $this;
     }
 
-    /**
-     * isset name
-     *
-     * A describing name of the fee, e.g. 'Late entry fee'.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetName($index)
+    public function issetName(int|string $index): bool
     {
         return isset($this->name[$index]);
     }
 
-    /**
-     * unset name
-     *
-     * A describing name of the fee, e.g. 'Late entry fee'.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetName($index)
+    public function unsetName(int|string $index): void
     {
         unset($this->name[$index]);
     }
 
     /**
-     * Gets as name
-     *
-     * A describing name of the fee, e.g. 'Late entry fee'.
-     *
-     * @return \IofXmlPhp\Model\LanguageStringType[]
+     * @return \Petrocki\IofXmlPhp\Model\LanguageStringType[]
      */
-    public function getName()
+    public function getName(): array
     {
         return $this->name;
     }
 
     /**
-     * Sets a new name
-     *
-     * A describing name of the fee, e.g. 'Late entry fee'.
-     *
-     * @param \IofXmlPhp\Model\LanguageStringType[] $name
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\LanguageStringType[] $name
      */
-    public function setName(array $name)
+    public function setName(array $name): self
     {
         $this->name = $name;
         return $this;
     }
 
-    /**
-     * Gets as amount
-     *
-     * The fee amount, optionally including currency code. This element must not be present if a Percentage element exists.
-     *
-     * @return \IofXmlPhp\Model\AmountType
-     */
-    public function getAmount()
+    public function getAmount(): ?\Petrocki\IofXmlPhp\Model\AmountType
     {
         return $this->amount;
     }
 
-    /**
-     * Sets a new amount
-     *
-     * The fee amount, optionally including currency code. This element must not be present if a Percentage element exists.
-     *
-     * @param \IofXmlPhp\Model\AmountType $amount
-     * @return self
-     */
-    public function setAmount(?\IofXmlPhp\Model\AmountType $amount = null)
+    public function setAmount(?\Petrocki\IofXmlPhp\Model\AmountType $amount = null): self
     {
         $this->amount = $amount;
         return $this;
     }
 
-    /**
-     * Gets as taxableAmount
-     *
-     * The fee amount that is taxable, i.e. considered when calculating taxes for an event. This element must not be present if a Percentage element exists, or if an Amount element does not exist.
-     *
-     * @return \IofXmlPhp\Model\AmountType
-     */
-    public function getTaxableAmount()
+    public function getTaxableAmount(): ?\Petrocki\IofXmlPhp\Model\AmountType
     {
         return $this->taxableAmount;
     }
 
-    /**
-     * Sets a new taxableAmount
-     *
-     * The fee amount that is taxable, i.e. considered when calculating taxes for an event. This element must not be present if a Percentage element exists, or if an Amount element does not exist.
-     *
-     * @param \IofXmlPhp\Model\AmountType $taxableAmount
-     * @return self
-     */
-    public function setTaxableAmount(?\IofXmlPhp\Model\AmountType $taxableAmount = null)
+    public function setTaxableAmount(?\Petrocki\IofXmlPhp\Model\AmountType $taxableAmount = null): self
     {
         $this->taxableAmount = $taxableAmount;
         return $this;
     }
 
-    /**
-     * Gets as percentage
-     *
-     * The percentage to increase or decrease already existing fees in a fee list with. This element must not be present if an Amount element exists.
-     *
-     * @return float
-     */
-    public function getPercentage()
+    public function getPercentage(): ?float
     {
         return $this->percentage;
     }
 
-    /**
-     * Sets a new percentage
-     *
-     * The percentage to increase or decrease already existing fees in a fee list with. This element must not be present if an Amount element exists.
-     *
-     * @param float $percentage
-     * @return self
-     */
-    public function setPercentage($percentage)
+    public function setPercentage(?float $percentage): self
     {
         $this->percentage = $percentage;
         return $this;
     }
 
-    /**
-     * Gets as taxablePercentage
-     *
-     * The percentage to increase or decrease already existing taxable fees in a fee list with. This element must not be present if an Amount element exists, or if a Percentage element does not exist.
-     *
-     * @return float
-     */
-    public function getTaxablePercentage()
+    public function getTaxablePercentage(): ?float
     {
         return $this->taxablePercentage;
     }
 
-    /**
-     * Sets a new taxablePercentage
-     *
-     * The percentage to increase or decrease already existing taxable fees in a fee list with. This element must not be present if an Amount element exists, or if a Percentage element does not exist.
-     *
-     * @param float $taxablePercentage
-     * @return self
-     */
-    public function setTaxablePercentage($taxablePercentage)
+    public function setTaxablePercentage(?float $taxablePercentage): self
     {
         $this->taxablePercentage = $taxablePercentage;
         return $this;
     }
 
-    /**
-     * Gets as validFromTime
-     *
-     * The time when the fee takes effect.
-     *
-     * @return \DateTime
-     */
-    public function getValidFromTime()
+    public function getValidFromTime(): ?\DateTime
     {
         return $this->validFromTime;
     }
 
-    /**
-     * Sets a new validFromTime
-     *
-     * The time when the fee takes effect.
-     *
-     * @param \DateTime $validFromTime
-     * @return self
-     */
-    public function setValidFromTime(?\DateTime $validFromTime = null)
+    public function setValidFromTime(?\DateTime $validFromTime = null): self
     {
         $this->validFromTime = $validFromTime;
         return $this;
     }
 
-    /**
-     * Gets as validToTime
-     *
-     * The time when the fee expires.
-     *
-     * @return \DateTime
-     */
-    public function getValidToTime()
+    public function getValidToTime(): ?\DateTime
     {
         return $this->validToTime;
     }
 
-    /**
-     * Sets a new validToTime
-     *
-     * The time when the fee expires.
-     *
-     * @param \DateTime $validToTime
-     * @return self
-     */
-    public function setValidToTime(?\DateTime $validToTime = null)
+    public function setValidToTime(?\DateTime $validToTime = null): self
     {
         $this->validToTime = $validToTime;
         return $this;
     }
 
-    /**
-     * Gets as fromDateOfBirth
-     *
-     * The start of the birth date interval that the fee should be applied to. Omit if no lower birth date restriction.
-     *
-     * @return \DateTime
-     */
-    public function getFromDateOfBirth()
+    public function getFromDateOfBirth(): ?\DateTime
     {
         return $this->fromDateOfBirth;
     }
 
-    /**
-     * Sets a new fromDateOfBirth
-     *
-     * The start of the birth date interval that the fee should be applied to. Omit if no lower birth date restriction.
-     *
-     * @param \DateTime $fromDateOfBirth
-     * @return self
-     */
-    public function setFromDateOfBirth(?\DateTime $fromDateOfBirth = null)
+    public function setFromDateOfBirth(?\DateTime $fromDateOfBirth = null): self
     {
         $this->fromDateOfBirth = $fromDateOfBirth;
         return $this;
     }
 
-    /**
-     * Gets as toDateOfBirth
-     *
-     * The end of the birth date interval that the fee should be applied to. Omit if no upper birth date restriction.
-     *
-     * @return \DateTime
-     */
-    public function getToDateOfBirth()
+    public function getToDateOfBirth(): ?\DateTime
     {
         return $this->toDateOfBirth;
     }
 
-    /**
-     * Sets a new toDateOfBirth
-     *
-     * The end of the birth date interval that the fee should be applied to. Omit if no upper birth date restriction.
-     *
-     * @param \DateTime $toDateOfBirth
-     * @return self
-     */
-    public function setToDateOfBirth(?\DateTime $toDateOfBirth = null)
+    public function setToDateOfBirth(?\DateTime $toDateOfBirth = null): self
     {
         $this->toDateOfBirth = $toDateOfBirth;
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

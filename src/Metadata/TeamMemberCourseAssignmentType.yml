@@ -1,4 +1,4 @@
-IofXmlPhp\Model\TeamMemberCourseAssignmentType:
+Petrocki\IofXmlPhp\Model\TeamMemberCourseAssignmentType:
     properties:
         entryId:
             expose: true
@@ -10,7 +10,7 @@ IofXmlPhp\Model\TeamMemberCourseAssignmentType:
             accessor:
                 getter: getEntryId
                 setter: setEntryId
-            type: IofXmlPhp\Model\IdType
+            type: Petrocki\IofXmlPhp\Model\IdType
         bibNumber:
             expose: true
             access_type: public_method
@@ -87,4 +87,4 @@ IofXmlPhp\Model\TeamMemberCourseAssignmentType:
             accessor:
                 getter: getExtensions
                 setter: setExtensions
-            type: IofXmlPhp\Model\ExtensionsType
+            type: Petrocki\IofXmlPhp\Model\ExtensionsType

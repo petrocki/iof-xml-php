@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing ImageType
@@ -10,205 +10,101 @@ namespace IofXmlPhp\Model;
  */
 class ImageType
 {
-    /**
-     * @var string $__value
-     */
-    private $__value = null;
+    private ?string $__value = null;
 
     /**
      * The url to the image if it is stored externally (i.e. not as base64-encoded binary data).
-     *
-     * @var string $url
      */
-    private $url = null;
+    private ?string $url = null;
 
     /**
      * The type of the image file, e.g. image/jpeg. Refer to https://www.iana.org/assignments/media-types/media-types.xhtml#image for available media types.
-     *
-     * @var string $mediaType
      */
-    private $mediaType = null;
+    private ?string $mediaType = null;
 
     /**
      * The width of the image in pixels.
-     *
-     * @var int $width
      */
-    private $width = null;
+    private ?int $width = null;
 
     /**
      * The height of the image in pixels.
-     *
-     * @var int $height
      */
-    private $height = null;
+    private ?int $height = null;
 
     /**
      * The resolution of the image in dpi.
-     *
-     * @var float $resolution
      */
-    private $resolution = null;
+    private ?float $resolution = null;
 
-    /**
-     * Construct
-     *
-     * @param string $value
-     */
-    public function __construct($value)
+    public function __construct(string $value)
     {
         $this->value($value);
     }
 
-    /**
-     * Gets or sets the inner value
-     *
-     * @param string $value
-     * @return string
-     */
-    public function value()
+    public function value(): ?string
     {
-        if ($args = func_get_args()) {
+        if ([] !== $args = func_get_args()) {
             $this->__value = $args[0];
         }
         return $this->__value;
     }
 
-    /**
-     * Gets a string value
-     *
-     * @return string
-     */
-    public function __toString()
+    public function __toString(): string
     {
         return strval($this->__value);
     }
 
-    /**
-     * Gets as url
-     *
-     * The url to the image if it is stored externally (i.e. not as base64-encoded binary data).
-     *
-     * @return string
-     */
-    public function getUrl()
+    public function getUrl(): ?string
     {
         return $this->url;
     }
 
-    /**
-     * Sets a new url
-     *
-     * The url to the image if it is stored externally (i.e. not as base64-encoded binary data).
-     *
-     * @param string $url
-     * @return self
-     */
-    public function setUrl($url)
+    public function setUrl(?string $url): self
     {
         $this->url = $url;
         return $this;
     }
 
-    /**
-     * Gets as mediaType
-     *
-     * The type of the image file, e.g. image/jpeg. Refer to https://www.iana.org/assignments/media-types/media-types.xhtml#image for available media types.
-     *
-     * @return string
-     */
-    public function getMediaType()
+    public function getMediaType(): ?string
     {
         return $this->mediaType;
     }
 
-    /**
-     * Sets a new mediaType
-     *
-     * The type of the image file, e.g. image/jpeg. Refer to https://www.iana.org/assignments/media-types/media-types.xhtml#image for available media types.
-     *
-     * @param string $mediaType
-     * @return self
-     */
-    public function setMediaType($mediaType)
+    public function setMediaType(?string $mediaType): self
     {
         $this->mediaType = $mediaType;
         return $this;
     }
 
-    /**
-     * Gets as width
-     *
-     * The width of the image in pixels.
-     *
-     * @return int
-     */
-    public function getWidth()
+    public function getWidth(): ?int
     {
         return $this->width;
     }
 
-    /**
-     * Sets a new width
-     *
-     * The width of the image in pixels.
-     *
-     * @param int $width
-     * @return self
-     */
-    public function setWidth($width)
+    public function setWidth(?int $width): self
     {
         $this->width = $width;
         return $this;
     }
 
-    /**
-     * Gets as height
-     *
-     * The height of the image in pixels.
-     *
-     * @return int
-     */
-    public function getHeight()
+    public function getHeight(): ?int
     {
         return $this->height;
     }
 
-    /**
-     * Sets a new height
-     *
-     * The height of the image in pixels.
-     *
-     * @param int $height
-     * @return self
-     */
-    public function setHeight($height)
+    public function setHeight(?int $height): self
     {
         $this->height = $height;
         return $this;
     }
 
-    /**
-     * Gets as resolution
-     *
-     * The resolution of the image in dpi.
-     *
-     * @return float
-     */
-    public function getResolution()
+    public function getResolution(): ?float
     {
         return $this->resolution;
     }
 
-    /**
-     * Sets a new resolution
-     *
-     * The resolution of the image in dpi.
-     *
-     * @param float $resolution
-     * @return self
-     */
-    public function setResolution($resolution)
+    public function setResolution(?float $resolution): self
     {
         $this->resolution = $resolution;
         return $this;

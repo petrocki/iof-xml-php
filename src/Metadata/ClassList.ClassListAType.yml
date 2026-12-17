@@ -1,4 +1,4 @@
-IofXmlPhp\Model\ClassList\ClassListAType:
+Petrocki\IofXmlPhp\Model\ClassList\ClassListAType:
     properties:
         class:
             expose: true
@@ -14,7 +14,7 @@ IofXmlPhp\Model\ClassList\ClassListAType:
                 inline: true
                 entry_name: Class
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\ClassType>
+            type: array<Petrocki\IofXmlPhp\Model\ClassType>
         extensions:
             expose: true
             access_type: public_method
@@ -25,4 +25,4 @@ IofXmlPhp\Model\ClassList\ClassListAType:
             accessor:
                 getter: getExtensions
                 setter: setExtensions
-            type: IofXmlPhp\Model\ExtensionsType
+            type: Petrocki\IofXmlPhp\Model\ExtensionsType

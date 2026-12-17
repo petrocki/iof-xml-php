@@ -1,8 +1,8 @@
 <?php
 
-namespace IofXmlPhp\Model\ControlCardList;
+namespace Petrocki\IofXmlPhp\Model\ControlCardList;
 
-use IofXmlPhp\Model\BaseMessageElementType;
+use Petrocki\IofXmlPhp\Model\BaseMessageElementType;
 
 /**
  * Class representing ControlCardListAType
@@ -11,140 +11,71 @@ class ControlCardListAType extends BaseMessageElementType
 {
     /**
      * The owner of the control cards.
-     *
-     * @var string $owner
      */
-    private $owner = null;
+    private ?string $owner = null;
 
     /**
      * The control cards.
      *
-     * @var \IofXmlPhp\Model\ControlCardType[] $controlCard
+     * @var \Petrocki\IofXmlPhp\Model\ControlCardType[]
      */
-    private $controlCard = [
-        
-    ];
+    private array $controlCard = [];
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Gets as owner
-     *
-     * The owner of the control cards.
-     *
-     * @return string
-     */
-    public function getOwner()
+    public function getOwner(): ?string
     {
         return $this->owner;
     }
 
-    /**
-     * Sets a new owner
-     *
-     * The owner of the control cards.
-     *
-     * @param string $owner
-     * @return self
-     */
-    public function setOwner($owner)
+    public function setOwner(?string $owner): self
     {
         $this->owner = $owner;
         return $this;
     }
 
-    /**
-     * Adds as controlCard
-     *
-     * The control cards.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\ControlCardType $controlCard
-     */
-    public function addToControlCard(\IofXmlPhp\Model\ControlCardType $controlCard)
+    public function addToControlCard(\Petrocki\IofXmlPhp\Model\ControlCardType $controlCard): self
     {
         $this->controlCard[] = $controlCard;
         return $this;
     }
 
-    /**
-     * isset controlCard
-     *
-     * The control cards.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetControlCard($index)
+    public function issetControlCard(int|string $index): bool
     {
         return isset($this->controlCard[$index]);
     }
 
-    /**
-     * unset controlCard
-     *
-     * The control cards.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetControlCard($index)
+    public function unsetControlCard(int|string $index): void
     {
         unset($this->controlCard[$index]);
     }
 
     /**
-     * Gets as controlCard
-     *
-     * The control cards.
-     *
-     * @return \IofXmlPhp\Model\ControlCardType[]
+     * @return \Petrocki\IofXmlPhp\Model\ControlCardType[]
      */
-    public function getControlCard()
+    public function getControlCard(): array
     {
         return $this->controlCard;
     }
 
     /**
-     * Sets a new controlCard
-     *
-     * The control cards.
-     *
-     * @param \IofXmlPhp\Model\ControlCardType[] $controlCard
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\ControlCardType[] $controlCard
      */
-    public function setControlCard(array $controlCard)
+    public function setControlCard(array $controlCard): self
     {
         $this->controlCard = $controlCard;
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

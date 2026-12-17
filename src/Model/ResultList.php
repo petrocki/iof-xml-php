@@ -1,8 +1,8 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
-use IofXmlPhp\Model\ResultList\ResultListAType;
+use Petrocki\IofXmlPhp\Model\ResultList\ResultListAType;
 
 /**
  * Class representing ResultList

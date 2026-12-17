@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Tests;
+namespace Petrocki\IofXmlPhp\Tests;
 
 /**
  * @internal
@@ -15,8 +15,8 @@ class OrganisationListParsingTest extends AbstractIofXmlTestCase
 
         $organisationList = $this->deserializer->deserializeOrganisationList($xml);
 
-        $this->assertCount(4, $organisationList->getOrganisation());
-        $this->assertSame('Super Fast Orienteers', $organisationList->getOrganisation()[0]->getName());
-        $this->assertSame('SFO', $organisationList->getOrganisation()[0]->getShortName());
+        self::assertCount(4, $organisationList->getOrganisation());
+        self::assertSame('Super Fast Orienteers', $organisationList->getOrganisation()[0]->getName());
+        self::assertSame('SFO', $organisationList->getOrganisation()[0]->getShortName());
     }
 }

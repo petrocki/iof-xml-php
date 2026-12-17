@@ -1,8 +1,8 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
-use IofXmlPhp\Model\EntryList\EntryListAType;
+use Petrocki\IofXmlPhp\Model\EntryList\EntryListAType;
 
 /**
  * Class representing EntryList

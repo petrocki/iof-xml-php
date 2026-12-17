@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing CompetitorType
@@ -10,388 +10,203 @@ namespace IofXmlPhp\Model;
  */
 class CompetitorType
 {
-    /**
-     * @var \DateTime $modifyTime
-     */
-    private $modifyTime = null;
+    private ?\DateTime $modifyTime = null;
 
-    /**
-     * @var \IofXmlPhp\Model\PersonType $person
-     */
-    private $person = null;
+    private ?\Petrocki\IofXmlPhp\Model\PersonType $person = null;
 
     /**
      * The organisations that the person is member of.
      *
-     * @var \IofXmlPhp\Model\OrganisationType[] $organisation
+     * @var \Petrocki\IofXmlPhp\Model\OrganisationType[]
      */
-    private $organisation = [
-        
-    ];
+    private array $organisation = [];
 
     /**
      * The default control cards of the competitor.
      *
-     * @var \IofXmlPhp\Model\ControlCardType[] $controlCard
+     * @var \Petrocki\IofXmlPhp\Model\ControlCardType[]
      */
-    private $controlCard = [
-        
-    ];
+    private array $controlCard = [];
 
     /**
      * The default classes of the competitor.
      *
-     * @var \IofXmlPhp\Model\ClassType[] $class
+     * @var \Petrocki\IofXmlPhp\Model\ClassType[]
      */
-    private $class = [
-        
-    ];
+    private array $class = [];
 
     /**
      * Any scores, e.g. ranking scores, for the person.
      *
-     * @var \IofXmlPhp\Model\ScoreType[] $score
+     * @var \Petrocki\IofXmlPhp\Model\ScoreType[]
      */
-    private $score = [
-        
-    ];
+    private array $score = [];
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Gets as modifyTime
-     *
-     * @return \DateTime
-     */
-    public function getModifyTime()
+    public function getModifyTime(): ?\DateTime
     {
         return $this->modifyTime;
     }
 
-    /**
-     * Sets a new modifyTime
-     *
-     * @param \DateTime $modifyTime
-     * @return self
-     */
-    public function setModifyTime(\DateTime $modifyTime)
+    public function setModifyTime(\DateTime $modifyTime): self
     {
         $this->modifyTime = $modifyTime;
         return $this;
     }
 
-    /**
-     * Gets as person
-     *
-     * @return \IofXmlPhp\Model\PersonType
-     */
-    public function getPerson()
+    public function getPerson(): ?\Petrocki\IofXmlPhp\Model\PersonType
     {
         return $this->person;
     }
 
-    /**
-     * Sets a new person
-     *
-     * @param \IofXmlPhp\Model\PersonType $person
-     * @return self
-     */
-    public function setPerson(\IofXmlPhp\Model\PersonType $person)
+    public function setPerson(\Petrocki\IofXmlPhp\Model\PersonType $person): self
     {
         $this->person = $person;
         return $this;
     }
 
-    /**
-     * Adds as organisation
-     *
-     * The organisations that the person is member of.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\OrganisationType $organisation
-     */
-    public function addToOrganisation(\IofXmlPhp\Model\OrganisationType $organisation)
+    public function addToOrganisation(\Petrocki\IofXmlPhp\Model\OrganisationType $organisation): self
     {
         $this->organisation[] = $organisation;
         return $this;
     }
 
-    /**
-     * isset organisation
-     *
-     * The organisations that the person is member of.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetOrganisation($index)
+    public function issetOrganisation(int|string $index): bool
     {
         return isset($this->organisation[$index]);
     }
 
-    /**
-     * unset organisation
-     *
-     * The organisations that the person is member of.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetOrganisation($index)
+    public function unsetOrganisation(int|string $index): void
     {
         unset($this->organisation[$index]);
     }
 
     /**
-     * Gets as organisation
-     *
-     * The organisations that the person is member of.
-     *
-     * @return \IofXmlPhp\Model\OrganisationType[]
+     * @return \Petrocki\IofXmlPhp\Model\OrganisationType[]
      */
-    public function getOrganisation()
+    public function getOrganisation(): array
     {
         return $this->organisation;
     }
 
     /**
-     * Sets a new organisation
-     *
-     * The organisations that the person is member of.
-     *
-     * @param \IofXmlPhp\Model\OrganisationType[] $organisation
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\OrganisationType[]|null $organisation
      */
-    public function setOrganisation(?array $organisation = null)
+    public function setOrganisation(?array $organisation = null): self
     {
-        $this->organisation = $organisation;
+        $this->organisation = $organisation ?? [];
         return $this;
     }
 
-    /**
-     * Adds as controlCard
-     *
-     * The default control cards of the competitor.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\ControlCardType $controlCard
-     */
-    public function addToControlCard(\IofXmlPhp\Model\ControlCardType $controlCard)
+    public function addToControlCard(\Petrocki\IofXmlPhp\Model\ControlCardType $controlCard): self
     {
         $this->controlCard[] = $controlCard;
         return $this;
     }
 
-    /**
-     * isset controlCard
-     *
-     * The default control cards of the competitor.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetControlCard($index)
+    public function issetControlCard(int|string $index): bool
     {
         return isset($this->controlCard[$index]);
     }
 
-    /**
-     * unset controlCard
-     *
-     * The default control cards of the competitor.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetControlCard($index)
+    public function unsetControlCard(int|string $index): void
     {
         unset($this->controlCard[$index]);
     }
 
     /**
-     * Gets as controlCard
-     *
-     * The default control cards of the competitor.
-     *
-     * @return \IofXmlPhp\Model\ControlCardType[]
+     * @return \Petrocki\IofXmlPhp\Model\ControlCardType[]
      */
-    public function getControlCard()
+    public function getControlCard(): array
     {
         return $this->controlCard;
     }
 
     /**
-     * Sets a new controlCard
-     *
-     * The default control cards of the competitor.
-     *
-     * @param \IofXmlPhp\Model\ControlCardType[] $controlCard
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\ControlCardType[]|null $controlCard
      */
-    public function setControlCard(?array $controlCard = null)
+    public function setControlCard(?array $controlCard = null): self
     {
-        $this->controlCard = $controlCard;
+        $this->controlCard = $controlCard ?? [];
         return $this;
     }
 
-    /**
-     * Adds as class
-     *
-     * The default classes of the competitor.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\ClassType $class
-     */
-    public function addToClass(\IofXmlPhp\Model\ClassType $class)
+    public function addToClass(\Petrocki\IofXmlPhp\Model\ClassType $class): self
     {
         $this->class[] = $class;
         return $this;
     }
 
-    /**
-     * isset class
-     *
-     * The default classes of the competitor.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetClass($index)
+    public function issetClass(int|string $index): bool
     {
         return isset($this->class[$index]);
     }
 
-    /**
-     * unset class
-     *
-     * The default classes of the competitor.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetClass($index)
+    public function unsetClass(int|string $index): void
     {
         unset($this->class[$index]);
     }
 
     /**
-     * Gets as class
-     *
-     * The default classes of the competitor.
-     *
-     * @return \IofXmlPhp\Model\ClassType[]
+     * @return \Petrocki\IofXmlPhp\Model\ClassType[]
      */
-    public function getClass()
+    public function getClass(): array
     {
         return $this->class;
     }
 
     /**
-     * Sets a new class
-     *
-     * The default classes of the competitor.
-     *
-     * @param \IofXmlPhp\Model\ClassType[] $class
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\ClassType[]|null $class
      */
-    public function setClass(?array $class = null)
+    public function setClass(?array $class = null): self
     {
-        $this->class = $class;
+        $this->class = $class ?? [];
         return $this;
     }
 
-    /**
-     * Adds as score
-     *
-     * Any scores, e.g. ranking scores, for the person.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\ScoreType $score
-     */
-    public function addToScore(\IofXmlPhp\Model\ScoreType $score)
+    public function addToScore(\Petrocki\IofXmlPhp\Model\ScoreType $score): self
     {
         $this->score[] = $score;
         return $this;
     }
 
-    /**
-     * isset score
-     *
-     * Any scores, e.g. ranking scores, for the person.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetScore($index)
+    public function issetScore(int|string $index): bool
     {
         return isset($this->score[$index]);
     }
 
-    /**
-     * unset score
-     *
-     * Any scores, e.g. ranking scores, for the person.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetScore($index)
+    public function unsetScore(int|string $index): void
     {
         unset($this->score[$index]);
     }
 
     /**
-     * Gets as score
-     *
-     * Any scores, e.g. ranking scores, for the person.
-     *
-     * @return \IofXmlPhp\Model\ScoreType[]
+     * @return \Petrocki\IofXmlPhp\Model\ScoreType[]
      */
-    public function getScore()
+    public function getScore(): array
     {
         return $this->score;
     }
 
     /**
-     * Sets a new score
-     *
-     * Any scores, e.g. ranking scores, for the person.
-     *
-     * @param \IofXmlPhp\Model\ScoreType[] $score
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\ScoreType[]|null $score
      */
-    public function setScore(?array $score = null)
+    public function setScore(?array $score = null): self
     {
-        $this->score = $score;
+        $this->score = $score ?? [];
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

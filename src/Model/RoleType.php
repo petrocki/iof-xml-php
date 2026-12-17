@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing RoleType
@@ -12,59 +12,28 @@ class RoleType
 {
     /**
      * The type of role that the person has.
-     *
-     * @var string $type
      */
-    private $type = null;
+    private ?string $type = null;
 
-    /**
-     * @var \IofXmlPhp\Model\PersonType $person
-     */
-    private $person = null;
+    private ?\Petrocki\IofXmlPhp\Model\PersonType $person = null;
 
-    /**
-     * Gets as type
-     *
-     * The type of role that the person has.
-     *
-     * @return string
-     */
-    public function getType()
+    public function getType(): ?string
     {
         return $this->type;
     }
 
-    /**
-     * Sets a new type
-     *
-     * The type of role that the person has.
-     *
-     * @param string $type
-     * @return self
-     */
-    public function setType($type)
+    public function setType(?string $type): self
     {
         $this->type = $type;
         return $this;
     }
 
-    /**
-     * Gets as person
-     *
-     * @return \IofXmlPhp\Model\PersonType
-     */
-    public function getPerson()
+    public function getPerson(): ?\Petrocki\IofXmlPhp\Model\PersonType
     {
         return $this->person;
     }
 
-    /**
-     * Sets a new person
-     *
-     * @param \IofXmlPhp\Model\PersonType $person
-     * @return self
-     */
-    public function setPerson(\IofXmlPhp\Model\PersonType $person)
+    public function setPerson(\Petrocki\IofXmlPhp\Model\PersonType $person): self
     {
         $this->person = $person;
         return $this;

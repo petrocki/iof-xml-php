@@ -1,8 +1,8 @@
 <?php
 
-namespace IofXmlPhp\Model\EventList;
+namespace Petrocki\IofXmlPhp\Model\EventList;
 
-use IofXmlPhp\Model\BaseMessageElementType;
+use Petrocki\IofXmlPhp\Model\BaseMessageElementType;
 
 /**
  * Class representing EventListAType
@@ -10,96 +10,54 @@ use IofXmlPhp\Model\BaseMessageElementType;
 class EventListAType extends BaseMessageElementType
 {
     /**
-     * @var \IofXmlPhp\Model\EventType[] $event
+     * @var \Petrocki\IofXmlPhp\Model\EventType[]
      */
-    private $event = [
-        
-    ];
+    private array $event = [];
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Adds as event
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\EventType $event
-     */
-    public function addToEvent(\IofXmlPhp\Model\EventType $event)
+    public function addToEvent(\Petrocki\IofXmlPhp\Model\EventType $event): self
     {
         $this->event[] = $event;
         return $this;
     }
 
-    /**
-     * isset event
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetEvent($index)
+    public function issetEvent(int|string $index): bool
     {
         return isset($this->event[$index]);
     }
 
-    /**
-     * unset event
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetEvent($index)
+    public function unsetEvent(int|string $index): void
     {
         unset($this->event[$index]);
     }
 
     /**
-     * Gets as event
-     *
-     * @return \IofXmlPhp\Model\EventType[]
+     * @return \Petrocki\IofXmlPhp\Model\EventType[]
      */
-    public function getEvent()
+    public function getEvent(): array
     {
         return $this->event;
     }
 
     /**
-     * Sets a new event
-     *
-     * @param \IofXmlPhp\Model\EventType[] $event
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\EventType[]|null $event
      */
-    public function setEvent(?array $event = null)
+    public function setEvent(?array $event = null): self
     {
-        $this->event = $event;
+        $this->event = $event ?? [];
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

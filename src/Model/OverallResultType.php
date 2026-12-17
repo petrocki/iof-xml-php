@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing OverallResultType
@@ -12,239 +12,119 @@ class OverallResultType
 {
     /**
      * The time, in seconds, that is shown in the result list. Fractions of seconds (e.g. 258.7) may be used if the time resolution is higher than one second.
-     *
-     * @var float $time
      */
-    private $time = null;
+    private ?float $time = null;
 
     /**
      * The time, in seconds, that the the person or team is behind the leader or winner. Fractions of seconds (e.g. 258.7) may be used if the time resolution is higher than one second.
-     *
-     * @var float $timeBehind
      */
-    private $timeBehind = null;
+    private ?float $timeBehind = null;
 
     /**
      * The position in the result list for the person or team that the result belongs to. This element should only be present when the Status element is set to OK.
-     *
-     * @var int $position
      */
-    private $position = null;
+    private ?int $position = null;
 
     /**
      * The status of the result.
-     *
-     * @var string $status
      */
-    private $status = null;
+    private ?string $status = null;
 
     /**
      * Any scores that are attached to the result, e.g. World Ranking points.
      *
-     * @var \IofXmlPhp\Model\ScoreType[] $score
+     * @var \Petrocki\IofXmlPhp\Model\ScoreType[]
      */
-    private $score = [
-        
-    ];
+    private array $score = [];
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Gets as time
-     *
-     * The time, in seconds, that is shown in the result list. Fractions of seconds (e.g. 258.7) may be used if the time resolution is higher than one second.
-     *
-     * @return float
-     */
-    public function getTime()
+    public function getTime(): ?float
     {
         return $this->time;
     }
 
-    /**
-     * Sets a new time
-     *
-     * The time, in seconds, that is shown in the result list. Fractions of seconds (e.g. 258.7) may be used if the time resolution is higher than one second.
-     *
-     * @param float $time
-     * @return self
-     */
-    public function setTime($time)
+    public function setTime(?float $time): self
     {
         $this->time = $time;
         return $this;
     }
 
-    /**
-     * Gets as timeBehind
-     *
-     * The time, in seconds, that the the person or team is behind the leader or winner. Fractions of seconds (e.g. 258.7) may be used if the time resolution is higher than one second.
-     *
-     * @return float
-     */
-    public function getTimeBehind()
+    public function getTimeBehind(): ?float
     {
         return $this->timeBehind;
     }
 
-    /**
-     * Sets a new timeBehind
-     *
-     * The time, in seconds, that the the person or team is behind the leader or winner. Fractions of seconds (e.g. 258.7) may be used if the time resolution is higher than one second.
-     *
-     * @param float $timeBehind
-     * @return self
-     */
-    public function setTimeBehind($timeBehind)
+    public function setTimeBehind(?float $timeBehind): self
     {
         $this->timeBehind = $timeBehind;
         return $this;
     }
 
-    /**
-     * Gets as position
-     *
-     * The position in the result list for the person or team that the result belongs to. This element should only be present when the Status element is set to OK.
-     *
-     * @return int
-     */
-    public function getPosition()
+    public function getPosition(): ?int
     {
         return $this->position;
     }
 
-    /**
-     * Sets a new position
-     *
-     * The position in the result list for the person or team that the result belongs to. This element should only be present when the Status element is set to OK.
-     *
-     * @param int $position
-     * @return self
-     */
-    public function setPosition($position)
+    public function setPosition(?int $position): self
     {
         $this->position = $position;
         return $this;
     }
 
-    /**
-     * Gets as status
-     *
-     * The status of the result.
-     *
-     * @return string
-     */
-    public function getStatus()
+    public function getStatus(): ?string
     {
         return $this->status;
     }
 
-    /**
-     * Sets a new status
-     *
-     * The status of the result.
-     *
-     * @param string $status
-     * @return self
-     */
-    public function setStatus($status)
+    public function setStatus(?string $status): self
     {
         $this->status = $status;
         return $this;
     }
 
-    /**
-     * Adds as score
-     *
-     * Any scores that are attached to the result, e.g. World Ranking points.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\ScoreType $score
-     */
-    public function addToScore(\IofXmlPhp\Model\ScoreType $score)
+    public function addToScore(\Petrocki\IofXmlPhp\Model\ScoreType $score): self
     {
         $this->score[] = $score;
         return $this;
     }
 
-    /**
-     * isset score
-     *
-     * Any scores that are attached to the result, e.g. World Ranking points.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetScore($index)
+    public function issetScore(int|string $index): bool
     {
         return isset($this->score[$index]);
     }
 
-    /**
-     * unset score
-     *
-     * Any scores that are attached to the result, e.g. World Ranking points.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetScore($index)
+    public function unsetScore(int|string $index): void
     {
         unset($this->score[$index]);
     }
 
     /**
-     * Gets as score
-     *
-     * Any scores that are attached to the result, e.g. World Ranking points.
-     *
-     * @return \IofXmlPhp\Model\ScoreType[]
+     * @return \Petrocki\IofXmlPhp\Model\ScoreType[]
      */
-    public function getScore()
+    public function getScore(): array
     {
         return $this->score;
     }
 
     /**
-     * Sets a new score
-     *
-     * Any scores that are attached to the result, e.g. World Ranking points.
-     *
-     * @param \IofXmlPhp\Model\ScoreType[] $score
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\ScoreType[]|null $score
      */
-    public function setScore(?array $score = null)
+    public function setScore(?array $score = null): self
     {
-        $this->score = $score;
+        $this->score = $score ?? [];
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

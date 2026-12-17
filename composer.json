@@ -6,12 +6,12 @@
     "license": "MIT",
     "autoload": {
         "psr-4": {
-            "IofXmlPhp\\": "src/"
+            "Petrocki\\IofXmlPhp\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "IofXmlPhp\\Tests\\": "tests/"
+            "Petrocki\\IofXmlPhp\\Tests\\": "tests/"
         }
     },
     "authors": [
@@ -28,11 +28,16 @@
         "ext-dom": "*",
         "goetas-webservices/xsd2php": "^0.4.14",
         "friendsofphp/php-cs-fixer": "^3.95",
-        "phpunit/phpunit": "^12.5"
+        "phpunit/phpunit": "^12.5",
+        "phpstan/phpstan": "^2.4",
+        "phpstan/phpstan-strict-rules": "^2.1"
     },
     "scripts": {
         "cs-check": "vendor/bin/php-cs-fixer check -vvv",
         "cs-fix": "vendor/bin/php-cs-fixer fix",
+        "generate": "php bin/generate.php",
+        "add-types": "php bin/add-types.php",
+        "phpstan": "vendor/bin/phpstan analyse",
         "phpunit": "vendor/bin/phpunit tests/"
     }
 }

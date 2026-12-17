@@ -1,4 +1,4 @@
-IofXmlPhp\Model\ControlCardType:
+Petrocki\IofXmlPhp\Model\ControlCardType:
     properties:
         __value:
             expose: true

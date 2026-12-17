@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing SimpleCourseType
@@ -10,193 +10,94 @@ namespace IofXmlPhp\Model;
  */
 class SimpleCourseType
 {
-    /**
-     * @var \IofXmlPhp\Model\IdType $id
-     */
-    private $id = null;
+    private ?\Petrocki\IofXmlPhp\Model\IdType $id = null;
 
     /**
      * The name of the course.
-     *
-     * @var string $name
      */
-    private $name = null;
+    private ?string $name = null;
 
     /**
      * The family or group of forked courses that the course is part of.
-     *
-     * @var string $courseFamily
      */
-    private $courseFamily = null;
+    private ?string $courseFamily = null;
 
     /**
      * The length of the course, in meters.
-     *
-     * @var float $length
      */
-    private $length = null;
+    private ?float $length = null;
 
     /**
      * The climb of the course, in meters, along the expected best route choice.
-     *
-     * @var float $climb
      */
-    private $climb = null;
+    private ?float $climb = null;
 
     /**
      * The number of controls in the course, excluding start and finish.
-     *
-     * @var int $numberOfControls
      */
-    private $numberOfControls = null;
+    private ?int $numberOfControls = null;
 
-    /**
-     * Gets as id
-     *
-     * @return \IofXmlPhp\Model\IdType
-     */
-    public function getId()
+    public function getId(): ?\Petrocki\IofXmlPhp\Model\IdType
     {
         return $this->id;
     }
 
-    /**
-     * Sets a new id
-     *
-     * @param \IofXmlPhp\Model\IdType $id
-     * @return self
-     */
-    public function setId(?\IofXmlPhp\Model\IdType $id = null)
+    public function setId(?\Petrocki\IofXmlPhp\Model\IdType $id = null): self
     {
         $this->id = $id;
         return $this;
     }
 
-    /**
-     * Gets as name
-     *
-     * The name of the course.
-     *
-     * @return string
-     */
-    public function getName()
+    public function getName(): ?string
     {
         return $this->name;
     }
 
-    /**
-     * Sets a new name
-     *
-     * The name of the course.
-     *
-     * @param string $name
-     * @return self
-     */
-    public function setName($name)
+    public function setName(?string $name): self
     {
         $this->name = $name;
         return $this;
     }
 
-    /**
-     * Gets as courseFamily
-     *
-     * The family or group of forked courses that the course is part of.
-     *
-     * @return string
-     */
-    public function getCourseFamily()
+    public function getCourseFamily(): ?string
     {
         return $this->courseFamily;
     }
 
-    /**
-     * Sets a new courseFamily
-     *
-     * The family or group of forked courses that the course is part of.
-     *
-     * @param string $courseFamily
-     * @return self
-     */
-    public function setCourseFamily($courseFamily)
+    public function setCourseFamily(?string $courseFamily): self
     {
         $this->courseFamily = $courseFamily;
         return $this;
     }
 
-    /**
-     * Gets as length
-     *
-     * The length of the course, in meters.
-     *
-     * @return float
-     */
-    public function getLength()
+    public function getLength(): ?float
     {
         return $this->length;
     }
 
-    /**
-     * Sets a new length
-     *
-     * The length of the course, in meters.
-     *
-     * @param float $length
-     * @return self
-     */
-    public function setLength($length)
+    public function setLength(?float $length): self
     {
         $this->length = $length;
         return $this;
     }
 
-    /**
-     * Gets as climb
-     *
-     * The climb of the course, in meters, along the expected best route choice.
-     *
-     * @return float
-     */
-    public function getClimb()
+    public function getClimb(): ?float
     {
         return $this->climb;
     }
 
-    /**
-     * Sets a new climb
-     *
-     * The climb of the course, in meters, along the expected best route choice.
-     *
-     * @param float $climb
-     * @return self
-     */
-    public function setClimb($climb)
+    public function setClimb(?float $climb): self
     {
         $this->climb = $climb;
         return $this;
     }
 
-    /**
-     * Gets as numberOfControls
-     *
-     * The number of controls in the course, excluding start and finish.
-     *
-     * @return int
-     */
-    public function getNumberOfControls()
+    public function getNumberOfControls(): ?int
     {
         return $this->numberOfControls;
     }
 
-    /**
-     * Sets a new numberOfControls
-     *
-     * The number of controls in the course, excluding start and finish.
-     *
-     * @param int $numberOfControls
-     * @return self
-     */
-    public function setNumberOfControls($numberOfControls)
+    public function setNumberOfControls(?int $numberOfControls): self
     {
         $this->numberOfControls = $numberOfControls;
         return $this;

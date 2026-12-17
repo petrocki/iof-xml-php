@@ -1,9 +1,9 @@
 <?php
 
-namespace IofXmlPhp\Tests;
+namespace Petrocki\IofXmlPhp\Tests;
 
-use IofXmlPhp\Deserializer\IofXmlDeserializer;
-use IofXmlPhp\Serializer\IofXmlSerializer;
+use Petrocki\IofXmlPhp\Deserializer\IofXmlDeserializer;
+use Petrocki\IofXmlPhp\Serializer\IofXmlSerializer;
 use PHPUnit\Framework\TestCase;
 
 abstract class AbstractIofXmlTestCase extends TestCase
@@ -21,6 +21,6 @@ abstract class AbstractIofXmlTestCase extends TestCase
     {
         $dom = new \DOMDocument();
         $dom->loadXML($xml);
-        $this->assertTrue($dom->schemaValidate(__DIR__.'/../resources/IOF.xsd'));
+        self::assertTrue($dom->schemaValidate(__DIR__.'/../resources/IOF.xsd'));
     }
 }

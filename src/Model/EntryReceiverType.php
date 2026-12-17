@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing EntryReceiverType
@@ -11,128 +11,78 @@ namespace IofXmlPhp\Model;
 class EntryReceiverType
 {
     /**
-     * @var \IofXmlPhp\Model\AddressType[] $address
+     * @var \Petrocki\IofXmlPhp\Model\AddressType[]
      */
-    private $address = [
-        
-    ];
+    private array $address = [];
 
     /**
-     * @var \IofXmlPhp\Model\ContactType[] $contact
+     * @var \Petrocki\IofXmlPhp\Model\ContactType[]
      */
-    private $contact = [
-        
-    ];
+    private array $contact = [];
 
-    /**
-     * Adds as address
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\AddressType $address
-     */
-    public function addToAddress(\IofXmlPhp\Model\AddressType $address)
+    public function addToAddress(\Petrocki\IofXmlPhp\Model\AddressType $address): self
     {
         $this->address[] = $address;
         return $this;
     }
 
-    /**
-     * isset address
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetAddress($index)
+    public function issetAddress(int|string $index): bool
     {
         return isset($this->address[$index]);
     }
 
-    /**
-     * unset address
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetAddress($index)
+    public function unsetAddress(int|string $index): void
     {
         unset($this->address[$index]);
     }
 
     /**
-     * Gets as address
-     *
-     * @return \IofXmlPhp\Model\AddressType[]
+     * @return \Petrocki\IofXmlPhp\Model\AddressType[]
      */
-    public function getAddress()
+    public function getAddress(): array
     {
         return $this->address;
     }
 
     /**
-     * Sets a new address
-     *
-     * @param \IofXmlPhp\Model\AddressType[] $address
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\AddressType[]|null $address
      */
-    public function setAddress(?array $address = null)
+    public function setAddress(?array $address = null): self
     {
-        $this->address = $address;
+        $this->address = $address ?? [];
         return $this;
     }
 
-    /**
-     * Adds as contact
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\ContactType $contact
-     */
-    public function addToContact(\IofXmlPhp\Model\ContactType $contact)
+    public function addToContact(\Petrocki\IofXmlPhp\Model\ContactType $contact): self
     {
         $this->contact[] = $contact;
         return $this;
     }
 
-    /**
-     * isset contact
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetContact($index)
+    public function issetContact(int|string $index): bool
     {
         return isset($this->contact[$index]);
     }
 
-    /**
-     * unset contact
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetContact($index)
+    public function unsetContact(int|string $index): void
     {
         unset($this->contact[$index]);
     }
 
     /**
-     * Gets as contact
-     *
-     * @return \IofXmlPhp\Model\ContactType[]
+     * @return \Petrocki\IofXmlPhp\Model\ContactType[]
      */
-    public function getContact()
+    public function getContact(): array
     {
         return $this->contact;
     }
 
     /**
-     * Sets a new contact
-     *
-     * @param \IofXmlPhp\Model\ContactType[] $contact
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\ContactType[]|null $contact
      */
-    public function setContact(?array $contact = null)
+    public function setContact(?array $contact = null): self
     {
-        $this->contact = $contact;
+        $this->contact = $contact ?? [];
         return $this;
     }
 }

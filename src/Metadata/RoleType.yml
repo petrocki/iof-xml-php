@@ -1,4 +1,4 @@
-IofXmlPhp\Model\RoleType:
+Petrocki\IofXmlPhp\Model\RoleType:
     properties:
         type:
             expose: true
@@ -19,4 +19,4 @@ IofXmlPhp\Model\RoleType:
             accessor:
                 getter: getPerson
                 setter: setPerson
-            type: IofXmlPhp\Model\PersonType
+            type: Petrocki\IofXmlPhp\Model\PersonType

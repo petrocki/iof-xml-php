@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing AssignedFeeType
@@ -10,127 +10,62 @@ namespace IofXmlPhp\Model;
  */
 class AssignedFeeType
 {
-    /**
-     * @var \DateTime $modifyTime
-     */
-    private $modifyTime = null;
+    private ?\DateTime $modifyTime = null;
 
     /**
      * The fee that has been assigned to the competitor or the team.
-     *
-     * @var \IofXmlPhp\Model\FeeType $fee
      */
-    private $fee = null;
+    private ?\Petrocki\IofXmlPhp\Model\FeeType $fee = null;
 
     /**
      * The amount that has been paid, optionally including currency code.
-     *
-     * @var \IofXmlPhp\Model\AmountType $paidAmount
      */
-    private $paidAmount = null;
+    private ?\Petrocki\IofXmlPhp\Model\AmountType $paidAmount = null;
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Gets as modifyTime
-     *
-     * @return \DateTime
-     */
-    public function getModifyTime()
+    public function getModifyTime(): ?\DateTime
     {
         return $this->modifyTime;
     }
 
-    /**
-     * Sets a new modifyTime
-     *
-     * @param \DateTime $modifyTime
-     * @return self
-     */
-    public function setModifyTime(\DateTime $modifyTime)
+    public function setModifyTime(\DateTime $modifyTime): self
     {
         $this->modifyTime = $modifyTime;
         return $this;
     }
 
-    /**
-     * Gets as fee
-     *
-     * The fee that has been assigned to the competitor or the team.
-     *
-     * @return \IofXmlPhp\Model\FeeType
-     */
-    public function getFee()
+    public function getFee(): ?\Petrocki\IofXmlPhp\Model\FeeType
     {
         return $this->fee;
     }
 
-    /**
-     * Sets a new fee
-     *
-     * The fee that has been assigned to the competitor or the team.
-     *
-     * @param \IofXmlPhp\Model\FeeType $fee
-     * @return self
-     */
-    public function setFee(\IofXmlPhp\Model\FeeType $fee)
+    public function setFee(\Petrocki\IofXmlPhp\Model\FeeType $fee): self
     {
         $this->fee = $fee;
         return $this;
     }
 
-    /**
-     * Gets as paidAmount
-     *
-     * The amount that has been paid, optionally including currency code.
-     *
-     * @return \IofXmlPhp\Model\AmountType
-     */
-    public function getPaidAmount()
+    public function getPaidAmount(): ?\Petrocki\IofXmlPhp\Model\AmountType
     {
         return $this->paidAmount;
     }
 
-    /**
-     * Sets a new paidAmount
-     *
-     * The amount that has been paid, optionally including currency code.
-     *
-     * @param \IofXmlPhp\Model\AmountType $paidAmount
-     * @return self
-     */
-    public function setPaidAmount(?\IofXmlPhp\Model\AmountType $paidAmount = null)
+    public function setPaidAmount(?\Petrocki\IofXmlPhp\Model\AmountType $paidAmount = null): self
     {
         $this->paidAmount = $paidAmount;
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

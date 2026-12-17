@@ -19,7 +19,7 @@ composer require petrocki/iof-xml-php
 ### Deserializing (XML → PHP objects)
 
 ```php
-use IofXmlPhp\Deserializer\IofXmlDeserializer;
+use Petrocki\IofXmlPhp\Deserializer\IofXmlDeserializer;
 
 $deserializer = new IofXmlDeserializer();
 $entryList = $deserializer->deserializeEntryList(file_get_contents('entry-list.xml'));
@@ -30,7 +30,7 @@ echo $entryList->getEvent()->getName();
 ### Serializing (PHP objects → XML)
 
 ```php
-use IofXmlPhp\Serializer\IofXmlSerializer;
+use Petrocki\IofXmlPhp\Serializer\IofXmlSerializer;
 
 $serializer = new IofXmlSerializer();
 $xml = $serializer->serializeEntryList($entryList);
@@ -70,13 +70,21 @@ docker run -it -v "$(pwd):/var/www/iof-xml-php" iof-xml-php:current bash
 The classes in `src/Model/` and metadata in `src/Metadata/` are auto-generated from `resources/IOF.xsd`. Do not edit them manually. To regenerate after an XSD change:
 
 ```bash
-vendor/bin/xsd2php convert config/xsd2php.yaml resources/IOF.xsd
+composer generate
 ```
+
+`composer generate` (`bin/generate.php`) runs xsd2php and then `bin/add-types.php`, which moves the types from the generated docblocks to native PHP types (only the element types of arrays remain as `@var`/`@param`/`@return`, as PHP cannot express them natively). The XSD defines both a `Class` and a `ClassType` complex type, which xsd2php would both name `ClassType`; the script renames the XSD `ClassType` to `ClassTypeType` in a temporary copy of the XSD before generating.
 
 ### Running tests
 
 ```bash
 composer phpunit
+```
+
+### Static analysis
+
+```bash
+composer phpstan
 ```
 
 ### Code style

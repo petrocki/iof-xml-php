@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing PersonType
@@ -10,376 +10,201 @@ namespace IofXmlPhp\Model;
  */
 class PersonType
 {
-    /**
-     * @var string $sex
-     */
-    private $sex = null;
+    private ?string $sex = null;
 
-    /**
-     * @var \DateTime $modifyTime
-     */
-    private $modifyTime = null;
+    private ?\DateTime $modifyTime = null;
 
     /**
      * The identifier of the person. Multiple identifiers can be included, e.g. when there is both a World Ranking Event identifier and a national database identifier for the person.
      *
-     * @var \IofXmlPhp\Model\IdType[] $id
+     * @var \Petrocki\IofXmlPhp\Model\IdType[]
      */
-    private $id = [
-        
-    ];
+    private array $id = [];
 
-    /**
-     * @var \IofXmlPhp\Model\PersonNameType $name
-     */
-    private $name = null;
+    private ?\Petrocki\IofXmlPhp\Model\PersonNameType $name = null;
 
     /**
      * The date when the person was born, expressed in ISO 8601 format.
-     *
-     * @var \DateTime $birthDate
      */
-    private $birthDate = null;
+    private ?\DateTime $birthDate = null;
+
+    private ?\Petrocki\IofXmlPhp\Model\CountryType $nationality = null;
 
     /**
-     * @var \IofXmlPhp\Model\CountryType $nationality
+     * @var \Petrocki\IofXmlPhp\Model\AddressType[]
      */
-    private $nationality = null;
+    private array $address = [];
 
     /**
-     * @var \IofXmlPhp\Model\AddressType[] $address
+     * @var \Petrocki\IofXmlPhp\Model\ContactType[]
      */
-    private $address = [
-        
-    ];
-
-    /**
-     * @var \IofXmlPhp\Model\ContactType[] $contact
-     */
-    private $contact = [
-        
-    ];
+    private array $contact = [];
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Gets as sex
-     *
-     * @return string
-     */
-    public function getSex()
+    public function getSex(): ?string
     {
         return $this->sex;
     }
 
-    /**
-     * Sets a new sex
-     *
-     * @param string $sex
-     * @return self
-     */
-    public function setSex($sex)
+    public function setSex(?string $sex): self
     {
         $this->sex = $sex;
         return $this;
     }
 
-    /**
-     * Gets as modifyTime
-     *
-     * @return \DateTime
-     */
-    public function getModifyTime()
+    public function getModifyTime(): ?\DateTime
     {
         return $this->modifyTime;
     }
 
-    /**
-     * Sets a new modifyTime
-     *
-     * @param \DateTime $modifyTime
-     * @return self
-     */
-    public function setModifyTime(\DateTime $modifyTime)
+    public function setModifyTime(\DateTime $modifyTime): self
     {
         $this->modifyTime = $modifyTime;
         return $this;
     }
 
-    /**
-     * Adds as id
-     *
-     * The identifier of the person. Multiple identifiers can be included, e.g. when there is both a World Ranking Event identifier and a national database identifier for the person.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\IdType $id
-     */
-    public function addToId(\IofXmlPhp\Model\IdType $id)
+    public function addToId(\Petrocki\IofXmlPhp\Model\IdType $id): self
     {
         $this->id[] = $id;
         return $this;
     }
 
-    /**
-     * isset id
-     *
-     * The identifier of the person. Multiple identifiers can be included, e.g. when there is both a World Ranking Event identifier and a national database identifier for the person.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetId($index)
+    public function issetId(int|string $index): bool
     {
         return isset($this->id[$index]);
     }
 
-    /**
-     * unset id
-     *
-     * The identifier of the person. Multiple identifiers can be included, e.g. when there is both a World Ranking Event identifier and a national database identifier for the person.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetId($index)
+    public function unsetId(int|string $index): void
     {
         unset($this->id[$index]);
     }
 
     /**
-     * Gets as id
-     *
-     * The identifier of the person. Multiple identifiers can be included, e.g. when there is both a World Ranking Event identifier and a national database identifier for the person.
-     *
-     * @return \IofXmlPhp\Model\IdType[]
+     * @return \Petrocki\IofXmlPhp\Model\IdType[]
      */
-    public function getId()
+    public function getId(): array
     {
         return $this->id;
     }
 
     /**
-     * Sets a new id
-     *
-     * The identifier of the person. Multiple identifiers can be included, e.g. when there is both a World Ranking Event identifier and a national database identifier for the person.
-     *
-     * @param \IofXmlPhp\Model\IdType[] $id
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\IdType[]|null $id
      */
-    public function setId(?array $id = null)
+    public function setId(?array $id = null): self
     {
-        $this->id = $id;
+        $this->id = $id ?? [];
         return $this;
     }
 
-    /**
-     * Gets as name
-     *
-     * @return \IofXmlPhp\Model\PersonNameType
-     */
-    public function getName()
+    public function getName(): ?\Petrocki\IofXmlPhp\Model\PersonNameType
     {
         return $this->name;
     }
 
-    /**
-     * Sets a new name
-     *
-     * @param \IofXmlPhp\Model\PersonNameType $name
-     * @return self
-     */
-    public function setName(\IofXmlPhp\Model\PersonNameType $name)
+    public function setName(\Petrocki\IofXmlPhp\Model\PersonNameType $name): self
     {
         $this->name = $name;
         return $this;
     }
 
-    /**
-     * Gets as birthDate
-     *
-     * The date when the person was born, expressed in ISO 8601 format.
-     *
-     * @return \DateTime
-     */
-    public function getBirthDate()
+    public function getBirthDate(): ?\DateTime
     {
         return $this->birthDate;
     }
 
-    /**
-     * Sets a new birthDate
-     *
-     * The date when the person was born, expressed in ISO 8601 format.
-     *
-     * @param \DateTime $birthDate
-     * @return self
-     */
-    public function setBirthDate(?\DateTime $birthDate = null)
+    public function setBirthDate(?\DateTime $birthDate = null): self
     {
         $this->birthDate = $birthDate;
         return $this;
     }
 
-    /**
-     * Gets as nationality
-     *
-     * @return \IofXmlPhp\Model\CountryType
-     */
-    public function getNationality()
+    public function getNationality(): ?\Petrocki\IofXmlPhp\Model\CountryType
     {
         return $this->nationality;
     }
 
-    /**
-     * Sets a new nationality
-     *
-     * @param \IofXmlPhp\Model\CountryType $nationality
-     * @return self
-     */
-    public function setNationality(?\IofXmlPhp\Model\CountryType $nationality = null)
+    public function setNationality(?\Petrocki\IofXmlPhp\Model\CountryType $nationality = null): self
     {
         $this->nationality = $nationality;
         return $this;
     }
 
-    /**
-     * Adds as address
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\AddressType $address
-     */
-    public function addToAddress(\IofXmlPhp\Model\AddressType $address)
+    public function addToAddress(\Petrocki\IofXmlPhp\Model\AddressType $address): self
     {
         $this->address[] = $address;
         return $this;
     }
 
-    /**
-     * isset address
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetAddress($index)
+    public function issetAddress(int|string $index): bool
     {
         return isset($this->address[$index]);
     }
 
-    /**
-     * unset address
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetAddress($index)
+    public function unsetAddress(int|string $index): void
     {
         unset($this->address[$index]);
     }
 
     /**
-     * Gets as address
-     *
-     * @return \IofXmlPhp\Model\AddressType[]
+     * @return \Petrocki\IofXmlPhp\Model\AddressType[]
      */
-    public function getAddress()
+    public function getAddress(): array
     {
         return $this->address;
     }
 
     /**
-     * Sets a new address
-     *
-     * @param \IofXmlPhp\Model\AddressType[] $address
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\AddressType[]|null $address
      */
-    public function setAddress(?array $address = null)
+    public function setAddress(?array $address = null): self
     {
-        $this->address = $address;
+        $this->address = $address ?? [];
         return $this;
     }
 
-    /**
-     * Adds as contact
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\ContactType $contact
-     */
-    public function addToContact(\IofXmlPhp\Model\ContactType $contact)
+    public function addToContact(\Petrocki\IofXmlPhp\Model\ContactType $contact): self
     {
         $this->contact[] = $contact;
         return $this;
     }
 
-    /**
-     * isset contact
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetContact($index)
+    public function issetContact(int|string $index): bool
     {
         return isset($this->contact[$index]);
     }
 
-    /**
-     * unset contact
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetContact($index)
+    public function unsetContact(int|string $index): void
     {
         unset($this->contact[$index]);
     }
 
     /**
-     * Gets as contact
-     *
-     * @return \IofXmlPhp\Model\ContactType[]
+     * @return \Petrocki\IofXmlPhp\Model\ContactType[]
      */
-    public function getContact()
+    public function getContact(): array
     {
         return $this->contact;
     }
 
     /**
-     * Sets a new contact
-     *
-     * @param \IofXmlPhp\Model\ContactType[] $contact
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\ContactType[]|null $contact
      */
-    public function setContact(?array $contact = null)
+    public function setContact(?array $contact = null): self
     {
-        $this->contact = $contact;
+        $this->contact = $contact ?? [];
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

@@ -1,4 +1,4 @@
-IofXmlPhp\Model\MapPositionType:
+Petrocki\IofXmlPhp\Model\MapPositionType:
     properties:
         x:
             expose: true

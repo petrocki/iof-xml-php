@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing DateAndOptionalTimeType
@@ -12,65 +12,31 @@ class DateAndOptionalTimeType
 {
     /**
      * The date part, expressed in ISO 8601 format.
-     *
-     * @var \DateTime $date
      */
-    private $date = null;
+    private ?\DateTime $date = null;
 
     /**
      * The time part, expressed in ISO 8601 format.
-     *
-     * @var \DateTime $time
      */
-    private $time = null;
+    private ?\DateTime $time = null;
 
-    /**
-     * Gets as date
-     *
-     * The date part, expressed in ISO 8601 format.
-     *
-     * @return \DateTime
-     */
-    public function getDate()
+    public function getDate(): ?\DateTime
     {
         return $this->date;
     }
 
-    /**
-     * Sets a new date
-     *
-     * The date part, expressed in ISO 8601 format.
-     *
-     * @param \DateTime $date
-     * @return self
-     */
-    public function setDate(\DateTime $date)
+    public function setDate(\DateTime $date): self
     {
         $this->date = $date;
         return $this;
     }
 
-    /**
-     * Gets as time
-     *
-     * The time part, expressed in ISO 8601 format.
-     *
-     * @return \DateTime
-     */
-    public function getTime()
+    public function getTime(): ?\DateTime
     {
         return $this->time;
     }
 
-    /**
-     * Sets a new time
-     *
-     * The time part, expressed in ISO 8601 format.
-     *
-     * @param \DateTime $time
-     * @return self
-     */
-    public function setTime(?\DateTime $time = null)
+    public function setTime(?\DateTime $time = null): self
     {
         $this->time = $time;
         return $this;

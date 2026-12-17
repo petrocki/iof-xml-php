@@ -1,4 +1,4 @@
-IofXmlPhp\Model\TeamResultType:
+Petrocki\IofXmlPhp\Model\TeamResultType:
     properties:
         entryId:
             expose: true
@@ -10,7 +10,7 @@ IofXmlPhp\Model\TeamResultType:
             accessor:
                 getter: getEntryId
                 setter: setEntryId
-            type: IofXmlPhp\Model\IdType
+            type: Petrocki\IofXmlPhp\Model\IdType
         name:
             expose: true
             access_type: public_method
@@ -36,7 +36,7 @@ IofXmlPhp\Model\TeamResultType:
                 inline: true
                 entry_name: Organisation
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\OrganisationType>
+            type: array<Petrocki\IofXmlPhp\Model\OrganisationType>
         bibNumber:
             expose: true
             access_type: public_method
@@ -62,7 +62,7 @@ IofXmlPhp\Model\TeamResultType:
                 inline: true
                 entry_name: TeamMemberResult
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\TeamMemberResultType>
+            type: array<Petrocki\IofXmlPhp\Model\TeamMemberResultType>
         assignedFee:
             expose: true
             access_type: public_method
@@ -77,7 +77,7 @@ IofXmlPhp\Model\TeamResultType:
                 inline: true
                 entry_name: AssignedFee
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\AssignedFeeType>
+            type: array<Petrocki\IofXmlPhp\Model\AssignedFeeType>
         serviceRequest:
             expose: true
             access_type: public_method
@@ -92,7 +92,7 @@ IofXmlPhp\Model\TeamResultType:
                 inline: true
                 entry_name: ServiceRequest
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\ServiceRequestType>
+            type: array<Petrocki\IofXmlPhp\Model\ServiceRequestType>
         extensions:
             expose: true
             access_type: public_method
@@ -103,4 +103,4 @@ IofXmlPhp\Model\TeamResultType:
             accessor:
                 getter: getExtensions
                 setter: setExtensions
-            type: IofXmlPhp\Model\ExtensionsType
+            type: Petrocki\IofXmlPhp\Model\ExtensionsType

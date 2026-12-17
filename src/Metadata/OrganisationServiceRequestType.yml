@@ -1,4 +1,4 @@
-IofXmlPhp\Model\OrganisationServiceRequestType:
+Petrocki\IofXmlPhp\Model\OrganisationServiceRequestType:
     properties:
         organisation:
             expose: true
@@ -10,7 +10,7 @@ IofXmlPhp\Model\OrganisationServiceRequestType:
             accessor:
                 getter: getOrganisation
                 setter: setOrganisation
-            type: IofXmlPhp\Model\OrganisationType
+            type: Petrocki\IofXmlPhp\Model\OrganisationType
         serviceRequest:
             expose: true
             access_type: public_method
@@ -25,7 +25,7 @@ IofXmlPhp\Model\OrganisationServiceRequestType:
                 inline: true
                 entry_name: ServiceRequest
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\ServiceRequestType>
+            type: array<Petrocki\IofXmlPhp\Model\ServiceRequestType>
         personServiceRequest:
             expose: true
             access_type: public_method
@@ -40,4 +40,4 @@ IofXmlPhp\Model\OrganisationServiceRequestType:
                 inline: true
                 entry_name: PersonServiceRequest
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\PersonServiceRequestType>
+            type: array<Petrocki\IofXmlPhp\Model\PersonServiceRequestType>

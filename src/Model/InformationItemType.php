@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing InformationItemType
@@ -10,94 +10,46 @@ namespace IofXmlPhp\Model;
  */
 class InformationItemType
 {
-    /**
-     * @var \DateTime $modifyTime
-     */
-    private $modifyTime = null;
+    private ?\DateTime $modifyTime = null;
 
     /**
      * A short summary of the information.
-     *
-     * @var string $title
      */
-    private $title = null;
+    private ?string $title = null;
 
     /**
      * The information in detailed form.
-     *
-     * @var string $content
      */
-    private $content = null;
+    private ?string $content = null;
 
-    /**
-     * Gets as modifyTime
-     *
-     * @return \DateTime
-     */
-    public function getModifyTime()
+    public function getModifyTime(): ?\DateTime
     {
         return $this->modifyTime;
     }
 
-    /**
-     * Sets a new modifyTime
-     *
-     * @param \DateTime $modifyTime
-     * @return self
-     */
-    public function setModifyTime(\DateTime $modifyTime)
+    public function setModifyTime(\DateTime $modifyTime): self
     {
         $this->modifyTime = $modifyTime;
         return $this;
     }
 
-    /**
-     * Gets as title
-     *
-     * A short summary of the information.
-     *
-     * @return string
-     */
-    public function getTitle()
+    public function getTitle(): ?string
     {
         return $this->title;
     }
 
-    /**
-     * Sets a new title
-     *
-     * A short summary of the information.
-     *
-     * @param string $title
-     * @return self
-     */
-    public function setTitle($title)
+    public function setTitle(?string $title): self
     {
         $this->title = $title;
         return $this;
     }
 
-    /**
-     * Gets as content
-     *
-     * The information in detailed form.
-     *
-     * @return string
-     */
-    public function getContent()
+    public function getContent(): ?string
     {
         return $this->content;
     }
 
-    /**
-     * Sets a new content
-     *
-     * The information in detailed form.
-     *
-     * @param string $content
-     * @return self
-     */
-    public function setContent($content)
+    public function setContent(?string $content): self
     {
         $this->content = $content;
         return $this;

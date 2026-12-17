@@ -1,4 +1,4 @@
-IofXmlPhp\Model\TeamCourseAssignmentType:
+Petrocki\IofXmlPhp\Model\TeamCourseAssignmentType:
     properties:
         bibNumber:
             expose: true
@@ -47,7 +47,7 @@ IofXmlPhp\Model\TeamCourseAssignmentType:
                 inline: true
                 entry_name: TeamMemberCourseAssignment
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\TeamMemberCourseAssignmentType>
+            type: array<Petrocki\IofXmlPhp\Model\TeamMemberCourseAssignmentType>
         extensions:
             expose: true
             access_type: public_method
@@ -58,4 +58,4 @@ IofXmlPhp\Model\TeamCourseAssignmentType:
             accessor:
                 getter: getExtensions
                 setter: setExtensions
-            type: IofXmlPhp\Model\ExtensionsType
+            type: Petrocki\IofXmlPhp\Model\ExtensionsType

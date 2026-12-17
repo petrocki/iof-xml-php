@@ -1,8 +1,8 @@
 <?php
 
-namespace IofXmlPhp\Model\ServiceRequestList;
+namespace Petrocki\IofXmlPhp\Model\ServiceRequestList;
 
-use IofXmlPhp\Model\BaseMessageElementType;
+use Petrocki\IofXmlPhp\Model\BaseMessageElementType;
 
 /**
  * Class representing ServiceRequestListAType
@@ -11,215 +11,111 @@ class ServiceRequestListAType extends BaseMessageElementType
 {
     /**
      * The event that the service requests are valid for.
-     *
-     * @var \IofXmlPhp\Model\EventType $event
      */
-    private $event = null;
+    private ?\Petrocki\IofXmlPhp\Model\EventType $event = null;
 
     /**
      * Service requests made by organisations.
      *
-     * @var \IofXmlPhp\Model\OrganisationServiceRequestType[] $organisationServiceRequest
+     * @var \Petrocki\IofXmlPhp\Model\OrganisationServiceRequestType[]
      */
-    private $organisationServiceRequest = [
-        
-    ];
+    private array $organisationServiceRequest = [];
 
     /**
      * Service requests made by persons.
      *
-     * @var \IofXmlPhp\Model\PersonServiceRequestType[] $personServiceRequest
+     * @var \Petrocki\IofXmlPhp\Model\PersonServiceRequestType[]
      */
-    private $personServiceRequest = [
-        
-    ];
+    private array $personServiceRequest = [];
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Gets as event
-     *
-     * The event that the service requests are valid for.
-     *
-     * @return \IofXmlPhp\Model\EventType
-     */
-    public function getEvent()
+    public function getEvent(): ?\Petrocki\IofXmlPhp\Model\EventType
     {
         return $this->event;
     }
 
-    /**
-     * Sets a new event
-     *
-     * The event that the service requests are valid for.
-     *
-     * @param \IofXmlPhp\Model\EventType $event
-     * @return self
-     */
-    public function setEvent(\IofXmlPhp\Model\EventType $event)
+    public function setEvent(\Petrocki\IofXmlPhp\Model\EventType $event): self
     {
         $this->event = $event;
         return $this;
     }
 
-    /**
-     * Adds as organisationServiceRequest
-     *
-     * Service requests made by organisations.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\OrganisationServiceRequestType $organisationServiceRequest
-     */
-    public function addToOrganisationServiceRequest(\IofXmlPhp\Model\OrganisationServiceRequestType $organisationServiceRequest)
+    public function addToOrganisationServiceRequest(\Petrocki\IofXmlPhp\Model\OrganisationServiceRequestType $organisationServiceRequest): self
     {
         $this->organisationServiceRequest[] = $organisationServiceRequest;
         return $this;
     }
 
-    /**
-     * isset organisationServiceRequest
-     *
-     * Service requests made by organisations.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetOrganisationServiceRequest($index)
+    public function issetOrganisationServiceRequest(int|string $index): bool
     {
         return isset($this->organisationServiceRequest[$index]);
     }
 
-    /**
-     * unset organisationServiceRequest
-     *
-     * Service requests made by organisations.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetOrganisationServiceRequest($index)
+    public function unsetOrganisationServiceRequest(int|string $index): void
     {
         unset($this->organisationServiceRequest[$index]);
     }
 
     /**
-     * Gets as organisationServiceRequest
-     *
-     * Service requests made by organisations.
-     *
-     * @return \IofXmlPhp\Model\OrganisationServiceRequestType[]
+     * @return \Petrocki\IofXmlPhp\Model\OrganisationServiceRequestType[]
      */
-    public function getOrganisationServiceRequest()
+    public function getOrganisationServiceRequest(): array
     {
         return $this->organisationServiceRequest;
     }
 
     /**
-     * Sets a new organisationServiceRequest
-     *
-     * Service requests made by organisations.
-     *
-     * @param \IofXmlPhp\Model\OrganisationServiceRequestType[] $organisationServiceRequest
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\OrganisationServiceRequestType[]|null $organisationServiceRequest
      */
-    public function setOrganisationServiceRequest(?array $organisationServiceRequest = null)
+    public function setOrganisationServiceRequest(?array $organisationServiceRequest = null): self
     {
-        $this->organisationServiceRequest = $organisationServiceRequest;
+        $this->organisationServiceRequest = $organisationServiceRequest ?? [];
         return $this;
     }
 
-    /**
-     * Adds as personServiceRequest
-     *
-     * Service requests made by persons.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\PersonServiceRequestType $personServiceRequest
-     */
-    public function addToPersonServiceRequest(\IofXmlPhp\Model\PersonServiceRequestType $personServiceRequest)
+    public function addToPersonServiceRequest(\Petrocki\IofXmlPhp\Model\PersonServiceRequestType $personServiceRequest): self
     {
         $this->personServiceRequest[] = $personServiceRequest;
         return $this;
     }
 
-    /**
-     * isset personServiceRequest
-     *
-     * Service requests made by persons.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetPersonServiceRequest($index)
+    public function issetPersonServiceRequest(int|string $index): bool
     {
         return isset($this->personServiceRequest[$index]);
     }
 
-    /**
-     * unset personServiceRequest
-     *
-     * Service requests made by persons.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetPersonServiceRequest($index)
+    public function unsetPersonServiceRequest(int|string $index): void
     {
         unset($this->personServiceRequest[$index]);
     }
 
     /**
-     * Gets as personServiceRequest
-     *
-     * Service requests made by persons.
-     *
-     * @return \IofXmlPhp\Model\PersonServiceRequestType[]
+     * @return \Petrocki\IofXmlPhp\Model\PersonServiceRequestType[]
      */
-    public function getPersonServiceRequest()
+    public function getPersonServiceRequest(): array
     {
         return $this->personServiceRequest;
     }
 
     /**
-     * Sets a new personServiceRequest
-     *
-     * Service requests made by persons.
-     *
-     * @param \IofXmlPhp\Model\PersonServiceRequestType[] $personServiceRequest
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\PersonServiceRequestType[]|null $personServiceRequest
      */
-    public function setPersonServiceRequest(?array $personServiceRequest = null)
+    public function setPersonServiceRequest(?array $personServiceRequest = null): self
     {
-        $this->personServiceRequest = $personServiceRequest;
+        $this->personServiceRequest = $personServiceRequest ?? [];
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

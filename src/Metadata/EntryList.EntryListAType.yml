@@ -1,4 +1,4 @@
-IofXmlPhp\Model\EntryList\EntryListAType:
+Petrocki\IofXmlPhp\Model\EntryList\EntryListAType:
     properties:
         event:
             expose: true
@@ -10,7 +10,7 @@ IofXmlPhp\Model\EntryList\EntryListAType:
             accessor:
                 getter: getEvent
                 setter: setEvent
-            type: IofXmlPhp\Model\EventType
+            type: Petrocki\IofXmlPhp\Model\EventType
         teamEntry:
             expose: true
             access_type: public_method
@@ -25,7 +25,7 @@ IofXmlPhp\Model\EntryList\EntryListAType:
                 inline: true
                 entry_name: TeamEntry
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\TeamEntryType>
+            type: array<Petrocki\IofXmlPhp\Model\TeamEntryType>
         personEntry:
             expose: true
             access_type: public_method
@@ -40,7 +40,7 @@ IofXmlPhp\Model\EntryList\EntryListAType:
                 inline: true
                 entry_name: PersonEntry
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\PersonEntryType>
+            type: array<Petrocki\IofXmlPhp\Model\PersonEntryType>
         extensions:
             expose: true
             access_type: public_method
@@ -51,4 +51,4 @@ IofXmlPhp\Model\EntryList\EntryListAType:
             accessor:
                 getter: getExtensions
                 setter: setExtensions
-            type: IofXmlPhp\Model\ExtensionsType
+            type: Petrocki\IofXmlPhp\Model\ExtensionsType

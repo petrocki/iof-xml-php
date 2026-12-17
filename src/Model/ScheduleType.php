@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing ScheduleType
@@ -10,226 +10,110 @@ namespace IofXmlPhp\Model;
  */
 class ScheduleType
 {
-    /**
-     * @var \DateTime $modifyTime
-     */
-    private $modifyTime = null;
+    private ?\DateTime $modifyTime = null;
 
     /**
      * The start time of the sub-event.
-     *
-     * @var \DateTime $startTime
      */
-    private $startTime = null;
+    private ?\DateTime $startTime = null;
 
     /**
      * The end time of the sub-event.
-     *
-     * @var \DateTime $endTime
      */
-    private $endTime = null;
+    private ?\DateTime $endTime = null;
 
     /**
      * The name or title of the sub-event.
-     *
-     * @var string $name
      */
-    private $name = null;
+    private ?string $name = null;
 
     /**
      * The name of the place where the sub-event occurs.
-     *
-     * @var string $venue
      */
-    private $venue = null;
+    private ?string $venue = null;
 
     /**
      * The geographical position of the sub-event.
-     *
-     * @var \IofXmlPhp\Model\GeoPositionType $position
      */
-    private $position = null;
+    private ?\Petrocki\IofXmlPhp\Model\GeoPositionType $position = null;
 
     /**
      * Any extra information about the sub-event.
-     *
-     * @var string $details
      */
-    private $details = null;
+    private ?string $details = null;
 
-    /**
-     * Gets as modifyTime
-     *
-     * @return \DateTime
-     */
-    public function getModifyTime()
+    public function getModifyTime(): ?\DateTime
     {
         return $this->modifyTime;
     }
 
-    /**
-     * Sets a new modifyTime
-     *
-     * @param \DateTime $modifyTime
-     * @return self
-     */
-    public function setModifyTime(\DateTime $modifyTime)
+    public function setModifyTime(\DateTime $modifyTime): self
     {
         $this->modifyTime = $modifyTime;
         return $this;
     }
 
-    /**
-     * Gets as startTime
-     *
-     * The start time of the sub-event.
-     *
-     * @return \DateTime
-     */
-    public function getStartTime()
+    public function getStartTime(): ?\DateTime
     {
         return $this->startTime;
     }
 
-    /**
-     * Sets a new startTime
-     *
-     * The start time of the sub-event.
-     *
-     * @param \DateTime $startTime
-     * @return self
-     */
-    public function setStartTime(\DateTime $startTime)
+    public function setStartTime(\DateTime $startTime): self
     {
         $this->startTime = $startTime;
         return $this;
     }
 
-    /**
-     * Gets as endTime
-     *
-     * The end time of the sub-event.
-     *
-     * @return \DateTime
-     */
-    public function getEndTime()
+    public function getEndTime(): ?\DateTime
     {
         return $this->endTime;
     }
 
-    /**
-     * Sets a new endTime
-     *
-     * The end time of the sub-event.
-     *
-     * @param \DateTime $endTime
-     * @return self
-     */
-    public function setEndTime(?\DateTime $endTime = null)
+    public function setEndTime(?\DateTime $endTime = null): self
     {
         $this->endTime = $endTime;
         return $this;
     }
 
-    /**
-     * Gets as name
-     *
-     * The name or title of the sub-event.
-     *
-     * @return string
-     */
-    public function getName()
+    public function getName(): ?string
     {
         return $this->name;
     }
 
-    /**
-     * Sets a new name
-     *
-     * The name or title of the sub-event.
-     *
-     * @param string $name
-     * @return self
-     */
-    public function setName($name)
+    public function setName(?string $name): self
     {
         $this->name = $name;
         return $this;
     }
 
-    /**
-     * Gets as venue
-     *
-     * The name of the place where the sub-event occurs.
-     *
-     * @return string
-     */
-    public function getVenue()
+    public function getVenue(): ?string
     {
         return $this->venue;
     }
 
-    /**
-     * Sets a new venue
-     *
-     * The name of the place where the sub-event occurs.
-     *
-     * @param string $venue
-     * @return self
-     */
-    public function setVenue($venue)
+    public function setVenue(?string $venue): self
     {
         $this->venue = $venue;
         return $this;
     }
 
-    /**
-     * Gets as position
-     *
-     * The geographical position of the sub-event.
-     *
-     * @return \IofXmlPhp\Model\GeoPositionType
-     */
-    public function getPosition()
+    public function getPosition(): ?\Petrocki\IofXmlPhp\Model\GeoPositionType
     {
         return $this->position;
     }
 
-    /**
-     * Sets a new position
-     *
-     * The geographical position of the sub-event.
-     *
-     * @param \IofXmlPhp\Model\GeoPositionType $position
-     * @return self
-     */
-    public function setPosition(?\IofXmlPhp\Model\GeoPositionType $position = null)
+    public function setPosition(?\Petrocki\IofXmlPhp\Model\GeoPositionType $position = null): self
     {
         $this->position = $position;
         return $this;
     }
 
-    /**
-     * Gets as details
-     *
-     * Any extra information about the sub-event.
-     *
-     * @return string
-     */
-    public function getDetails()
+    public function getDetails(): ?string
     {
         return $this->details;
     }
 
-    /**
-     * Sets a new details
-     *
-     * Any extra information about the sub-event.
-     *
-     * @param string $details
-     * @return self
-     */
-    public function setDetails($details)
+    public function setDetails(?string $details): self
     {
         $this->details = $details;
         return $this;

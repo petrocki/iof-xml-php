@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing BaseMessageElementType
@@ -12,98 +12,47 @@ class BaseMessageElementType
 {
     /**
      * The version of the IOF Interface Standard that the file conforms to.
-     *
-     * @var string $iofVersion
      */
-    private $iofVersion = null;
+    private ?string $iofVersion = null;
 
     /**
      * The time when the file was created.
-     *
-     * @var \DateTime $createTime
      */
-    private $createTime = null;
+    private ?\DateTime $createTime = null;
 
     /**
      * The name of the software that created the file.
-     *
-     * @var string $creator
      */
-    private $creator = null;
+    private ?string $creator = null;
 
-    /**
-     * Gets as iofVersion
-     *
-     * The version of the IOF Interface Standard that the file conforms to.
-     *
-     * @return string
-     */
-    public function getIofVersion()
+    public function getIofVersion(): ?string
     {
         return $this->iofVersion;
     }
 
-    /**
-     * Sets a new iofVersion
-     *
-     * The version of the IOF Interface Standard that the file conforms to.
-     *
-     * @param string $iofVersion
-     * @return self
-     */
-    public function setIofVersion($iofVersion)
+    public function setIofVersion(?string $iofVersion): self
     {
         $this->iofVersion = $iofVersion;
         return $this;
     }
 
-    /**
-     * Gets as createTime
-     *
-     * The time when the file was created.
-     *
-     * @return \DateTime
-     */
-    public function getCreateTime()
+    public function getCreateTime(): ?\DateTime
     {
         return $this->createTime;
     }
 
-    /**
-     * Sets a new createTime
-     *
-     * The time when the file was created.
-     *
-     * @param \DateTime $createTime
-     * @return self
-     */
-    public function setCreateTime(\DateTime $createTime)
+    public function setCreateTime(\DateTime $createTime): self
     {
         $this->createTime = $createTime;
         return $this;
     }
 
-    /**
-     * Gets as creator
-     *
-     * The name of the software that created the file.
-     *
-     * @return string
-     */
-    public function getCreator()
+    public function getCreator(): ?string
     {
         return $this->creator;
     }
 
-    /**
-     * Sets a new creator
-     *
-     * The name of the software that created the file.
-     *
-     * @param string $creator
-     * @return self
-     */
-    public function setCreator($creator)
+    public function setCreator(?string $creator): self
     {
         $this->creator = $creator;
         return $this;

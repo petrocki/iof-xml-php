@@ -1,4 +1,4 @@
-IofXmlPhp\Model\EventType:
+Petrocki\IofXmlPhp\Model\EventType:
     properties:
         modifyTime:
             expose: true
@@ -19,7 +19,7 @@ IofXmlPhp\Model\EventType:
             accessor:
                 getter: getId
                 setter: setId
-            type: IofXmlPhp\Model\IdType
+            type: Petrocki\IofXmlPhp\Model\IdType
         name:
             expose: true
             access_type: public_method
@@ -41,7 +41,7 @@ IofXmlPhp\Model\EventType:
             accessor:
                 getter: getStartTime
                 setter: setStartTime
-            type: IofXmlPhp\Model\DateAndOptionalTimeType
+            type: Petrocki\IofXmlPhp\Model\DateAndOptionalTimeType
         endTime:
             expose: true
             access_type: public_method
@@ -52,7 +52,7 @@ IofXmlPhp\Model\EventType:
             accessor:
                 getter: getEndTime
                 setter: setEndTime
-            type: IofXmlPhp\Model\DateAndOptionalTimeType
+            type: Petrocki\IofXmlPhp\Model\DateAndOptionalTimeType
         status:
             expose: true
             access_type: public_method
@@ -104,7 +104,7 @@ IofXmlPhp\Model\EventType:
                 inline: true
                 entry_name: Organiser
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\OrganisationType>
+            type: array<Petrocki\IofXmlPhp\Model\OrganisationType>
         official:
             expose: true
             access_type: public_method
@@ -119,7 +119,7 @@ IofXmlPhp\Model\EventType:
                 inline: true
                 entry_name: Official
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\RoleType>
+            type: array<Petrocki\IofXmlPhp\Model\RoleType>
         class:
             expose: true
             access_type: public_method
@@ -134,7 +134,7 @@ IofXmlPhp\Model\EventType:
                 inline: true
                 entry_name: Class
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\ClassType>
+            type: array<Petrocki\IofXmlPhp\Model\ClassType>
         race:
             expose: true
             access_type: public_method
@@ -149,7 +149,7 @@ IofXmlPhp\Model\EventType:
                 inline: true
                 entry_name: Race
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\RaceType>
+            type: array<Petrocki\IofXmlPhp\Model\RaceType>
         entryReceiver:
             expose: true
             access_type: public_method
@@ -160,7 +160,7 @@ IofXmlPhp\Model\EventType:
             accessor:
                 getter: getEntryReceiver
                 setter: setEntryReceiver
-            type: IofXmlPhp\Model\EntryReceiverType
+            type: Petrocki\IofXmlPhp\Model\EntryReceiverType
         service:
             expose: true
             access_type: public_method
@@ -175,7 +175,7 @@ IofXmlPhp\Model\EventType:
                 inline: true
                 entry_name: Service
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\ServiceType>
+            type: array<Petrocki\IofXmlPhp\Model\ServiceType>
         account:
             expose: true
             access_type: public_method
@@ -190,7 +190,7 @@ IofXmlPhp\Model\EventType:
                 inline: true
                 entry_name: Account
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\AccountType>
+            type: array<Petrocki\IofXmlPhp\Model\AccountType>
         uRL:
             expose: true
             access_type: public_method
@@ -205,7 +205,7 @@ IofXmlPhp\Model\EventType:
                 inline: true
                 entry_name: URL
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\EventURLType>
+            type: array<Petrocki\IofXmlPhp\Model\EventURLType>
         information:
             expose: true
             access_type: public_method
@@ -220,7 +220,7 @@ IofXmlPhp\Model\EventType:
                 inline: true
                 entry_name: Information
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\InformationItemType>
+            type: array<Petrocki\IofXmlPhp\Model\InformationItemType>
         schedule:
             expose: true
             access_type: public_method
@@ -235,7 +235,7 @@ IofXmlPhp\Model\EventType:
                 inline: true
                 entry_name: Schedule
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\ScheduleType>
+            type: array<Petrocki\IofXmlPhp\Model\ScheduleType>
         news:
             expose: true
             access_type: public_method
@@ -250,7 +250,7 @@ IofXmlPhp\Model\EventType:
                 inline: true
                 entry_name: News
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\InformationItemType>
+            type: array<Petrocki\IofXmlPhp\Model\InformationItemType>
         extensions:
             expose: true
             access_type: public_method
@@ -261,4 +261,4 @@ IofXmlPhp\Model\EventType:
             accessor:
                 getter: getExtensions
                 setter: setExtensions
-            type: IofXmlPhp\Model\ExtensionsType
+            type: Petrocki\IofXmlPhp\Model\ExtensionsType

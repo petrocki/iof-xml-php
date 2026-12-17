@@ -1,4 +1,4 @@
-IofXmlPhp\Model\ScheduleType:
+Petrocki\IofXmlPhp\Model\ScheduleType:
     properties:
         modifyTime:
             expose: true
@@ -63,7 +63,7 @@ IofXmlPhp\Model\ScheduleType:
             accessor:
                 getter: getPosition
                 setter: setPosition
-            type: IofXmlPhp\Model\GeoPositionType
+            type: Petrocki\IofXmlPhp\Model\GeoPositionType
         details:
             expose: true
             access_type: public_method

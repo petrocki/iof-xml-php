@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing PersonServiceRequestType
@@ -12,107 +12,55 @@ class PersonServiceRequestType
 {
     /**
      * The person that made the requests.
-     *
-     * @var \IofXmlPhp\Model\PersonType $person
      */
-    private $person = null;
+    private ?\Petrocki\IofXmlPhp\Model\PersonType $person = null;
 
     /**
      * The service requests.
      *
-     * @var \IofXmlPhp\Model\ServiceRequestType[] $serviceRequest
+     * @var \Petrocki\IofXmlPhp\Model\ServiceRequestType[]
      */
-    private $serviceRequest = [
-        
-    ];
+    private array $serviceRequest = [];
 
-    /**
-     * Gets as person
-     *
-     * The person that made the requests.
-     *
-     * @return \IofXmlPhp\Model\PersonType
-     */
-    public function getPerson()
+    public function getPerson(): ?\Petrocki\IofXmlPhp\Model\PersonType
     {
         return $this->person;
     }
 
-    /**
-     * Sets a new person
-     *
-     * The person that made the requests.
-     *
-     * @param \IofXmlPhp\Model\PersonType $person
-     * @return self
-     */
-    public function setPerson(\IofXmlPhp\Model\PersonType $person)
+    public function setPerson(\Petrocki\IofXmlPhp\Model\PersonType $person): self
     {
         $this->person = $person;
         return $this;
     }
 
-    /**
-     * Adds as serviceRequest
-     *
-     * The service requests.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\ServiceRequestType $serviceRequest
-     */
-    public function addToServiceRequest(\IofXmlPhp\Model\ServiceRequestType $serviceRequest)
+    public function addToServiceRequest(\Petrocki\IofXmlPhp\Model\ServiceRequestType $serviceRequest): self
     {
         $this->serviceRequest[] = $serviceRequest;
         return $this;
     }
 
-    /**
-     * isset serviceRequest
-     *
-     * The service requests.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetServiceRequest($index)
+    public function issetServiceRequest(int|string $index): bool
     {
         return isset($this->serviceRequest[$index]);
     }
 
-    /**
-     * unset serviceRequest
-     *
-     * The service requests.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetServiceRequest($index)
+    public function unsetServiceRequest(int|string $index): void
     {
         unset($this->serviceRequest[$index]);
     }
 
     /**
-     * Gets as serviceRequest
-     *
-     * The service requests.
-     *
-     * @return \IofXmlPhp\Model\ServiceRequestType[]
+     * @return \Petrocki\IofXmlPhp\Model\ServiceRequestType[]
      */
-    public function getServiceRequest()
+    public function getServiceRequest(): array
     {
         return $this->serviceRequest;
     }
 
     /**
-     * Sets a new serviceRequest
-     *
-     * The service requests.
-     *
-     * @param \IofXmlPhp\Model\ServiceRequestType[] $serviceRequest
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\ServiceRequestType[] $serviceRequest
      */
-    public function setServiceRequest(array $serviceRequest)
+    public function setServiceRequest(array $serviceRequest): self
     {
         $this->serviceRequest = $serviceRequest;
         return $this;

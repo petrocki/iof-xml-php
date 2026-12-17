@@ -1,4 +1,4 @@
-IofXmlPhp\Model\SimpleCourseType:
+Petrocki\IofXmlPhp\Model\SimpleCourseType:
     properties:
         id:
             expose: true
@@ -10,7 +10,7 @@ IofXmlPhp\Model\SimpleCourseType:
             accessor:
                 getter: getId
                 setter: setId
-            type: IofXmlPhp\Model\IdType
+            type: Petrocki\IofXmlPhp\Model\IdType
         name:
             expose: true
             access_type: public_method

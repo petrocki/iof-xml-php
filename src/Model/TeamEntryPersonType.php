@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing TeamEntryPersonType
@@ -12,389 +12,199 @@ class TeamEntryPersonType
 {
     /**
      * The person. Omit if the person is not known at the moment, but for example the control card is known.
-     *
-     * @var \IofXmlPhp\Model\PersonType $person
      */
-    private $person = null;
+    private ?\Petrocki\IofXmlPhp\Model\PersonType $person = null;
 
     /**
      * The organisation that the person represent. Omit if this is the same as the organsiation given in the TeamEntry element.
-     *
-     * @var \IofXmlPhp\Model\OrganisationType $organisation
      */
-    private $organisation = null;
+    private ?\Petrocki\IofXmlPhp\Model\OrganisationType $organisation = null;
 
     /**
      * For relay entries, the number of the leg that this person is taking part in.
-     *
-     * @var int $leg
      */
-    private $leg = null;
+    private ?int $leg = null;
 
     /**
      * Defines the person's starting order within a team at a parallel relay leg.
-     *
-     * @var int $legOrder
      */
-    private $legOrder = null;
+    private ?int $legOrder = null;
 
     /**
      * Information about the control cards (punching cards) that the person uses at the event. Multiple control cards can be specified, e.g. one for punch checking and another for timing.
      *
-     * @var \IofXmlPhp\Model\ControlCardType[] $controlCard
+     * @var \Petrocki\IofXmlPhp\Model\ControlCardType[]
      */
-    private $controlCard = [
-        
-    ];
+    private array $controlCard = [];
 
     /**
      * Any score that is submitted together with the entry, e.g. World Ranking points.
      *
-     * @var \IofXmlPhp\Model\ScoreType[] $score
+     * @var \Petrocki\IofXmlPhp\Model\ScoreType[]
      */
-    private $score = [
-        
-    ];
+    private array $score = [];
 
     /**
      * The fees that this particular person has to pay when entering the event. In a multi-race event, there is usually one element for each race. Fees assigned to the team as a whole should be defined in the TeamEntry element.
      *
-     * @var \IofXmlPhp\Model\AssignedFeeType[] $assignedFee
+     * @var \Petrocki\IofXmlPhp\Model\AssignedFeeType[]
      */
-    private $assignedFee = [
-        
-    ];
+    private array $assignedFee = [];
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Gets as person
-     *
-     * The person. Omit if the person is not known at the moment, but for example the control card is known.
-     *
-     * @return \IofXmlPhp\Model\PersonType
-     */
-    public function getPerson()
+    public function getPerson(): ?\Petrocki\IofXmlPhp\Model\PersonType
     {
         return $this->person;
     }
 
-    /**
-     * Sets a new person
-     *
-     * The person. Omit if the person is not known at the moment, but for example the control card is known.
-     *
-     * @param \IofXmlPhp\Model\PersonType $person
-     * @return self
-     */
-    public function setPerson(?\IofXmlPhp\Model\PersonType $person = null)
+    public function setPerson(?\Petrocki\IofXmlPhp\Model\PersonType $person = null): self
     {
         $this->person = $person;
         return $this;
     }
 
-    /**
-     * Gets as organisation
-     *
-     * The organisation that the person represent. Omit if this is the same as the organsiation given in the TeamEntry element.
-     *
-     * @return \IofXmlPhp\Model\OrganisationType
-     */
-    public function getOrganisation()
+    public function getOrganisation(): ?\Petrocki\IofXmlPhp\Model\OrganisationType
     {
         return $this->organisation;
     }
 
-    /**
-     * Sets a new organisation
-     *
-     * The organisation that the person represent. Omit if this is the same as the organsiation given in the TeamEntry element.
-     *
-     * @param \IofXmlPhp\Model\OrganisationType $organisation
-     * @return self
-     */
-    public function setOrganisation(?\IofXmlPhp\Model\OrganisationType $organisation = null)
+    public function setOrganisation(?\Petrocki\IofXmlPhp\Model\OrganisationType $organisation = null): self
     {
         $this->organisation = $organisation;
         return $this;
     }
 
-    /**
-     * Gets as leg
-     *
-     * For relay entries, the number of the leg that this person is taking part in.
-     *
-     * @return int
-     */
-    public function getLeg()
+    public function getLeg(): ?int
     {
         return $this->leg;
     }
 
-    /**
-     * Sets a new leg
-     *
-     * For relay entries, the number of the leg that this person is taking part in.
-     *
-     * @param int $leg
-     * @return self
-     */
-    public function setLeg($leg)
+    public function setLeg(?int $leg): self
     {
         $this->leg = $leg;
         return $this;
     }
 
-    /**
-     * Gets as legOrder
-     *
-     * Defines the person's starting order within a team at a parallel relay leg.
-     *
-     * @return int
-     */
-    public function getLegOrder()
+    public function getLegOrder(): ?int
     {
         return $this->legOrder;
     }
 
-    /**
-     * Sets a new legOrder
-     *
-     * Defines the person's starting order within a team at a parallel relay leg.
-     *
-     * @param int $legOrder
-     * @return self
-     */
-    public function setLegOrder($legOrder)
+    public function setLegOrder(?int $legOrder): self
     {
         $this->legOrder = $legOrder;
         return $this;
     }
 
-    /**
-     * Adds as controlCard
-     *
-     * Information about the control cards (punching cards) that the person uses at the event. Multiple control cards can be specified, e.g. one for punch checking and another for timing.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\ControlCardType $controlCard
-     */
-    public function addToControlCard(\IofXmlPhp\Model\ControlCardType $controlCard)
+    public function addToControlCard(\Petrocki\IofXmlPhp\Model\ControlCardType $controlCard): self
     {
         $this->controlCard[] = $controlCard;
         return $this;
     }
 
-    /**
-     * isset controlCard
-     *
-     * Information about the control cards (punching cards) that the person uses at the event. Multiple control cards can be specified, e.g. one for punch checking and another for timing.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetControlCard($index)
+    public function issetControlCard(int|string $index): bool
     {
         return isset($this->controlCard[$index]);
     }
 
-    /**
-     * unset controlCard
-     *
-     * Information about the control cards (punching cards) that the person uses at the event. Multiple control cards can be specified, e.g. one for punch checking and another for timing.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetControlCard($index)
+    public function unsetControlCard(int|string $index): void
     {
         unset($this->controlCard[$index]);
     }
 
     /**
-     * Gets as controlCard
-     *
-     * Information about the control cards (punching cards) that the person uses at the event. Multiple control cards can be specified, e.g. one for punch checking and another for timing.
-     *
-     * @return \IofXmlPhp\Model\ControlCardType[]
+     * @return \Petrocki\IofXmlPhp\Model\ControlCardType[]
      */
-    public function getControlCard()
+    public function getControlCard(): array
     {
         return $this->controlCard;
     }
 
     /**
-     * Sets a new controlCard
-     *
-     * Information about the control cards (punching cards) that the person uses at the event. Multiple control cards can be specified, e.g. one for punch checking and another for timing.
-     *
-     * @param \IofXmlPhp\Model\ControlCardType[] $controlCard
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\ControlCardType[]|null $controlCard
      */
-    public function setControlCard(?array $controlCard = null)
+    public function setControlCard(?array $controlCard = null): self
     {
-        $this->controlCard = $controlCard;
+        $this->controlCard = $controlCard ?? [];
         return $this;
     }
 
-    /**
-     * Adds as score
-     *
-     * Any score that is submitted together with the entry, e.g. World Ranking points.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\ScoreType $score
-     */
-    public function addToScore(\IofXmlPhp\Model\ScoreType $score)
+    public function addToScore(\Petrocki\IofXmlPhp\Model\ScoreType $score): self
     {
         $this->score[] = $score;
         return $this;
     }
 
-    /**
-     * isset score
-     *
-     * Any score that is submitted together with the entry, e.g. World Ranking points.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetScore($index)
+    public function issetScore(int|string $index): bool
     {
         return isset($this->score[$index]);
     }
 
-    /**
-     * unset score
-     *
-     * Any score that is submitted together with the entry, e.g. World Ranking points.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetScore($index)
+    public function unsetScore(int|string $index): void
     {
         unset($this->score[$index]);
     }
 
     /**
-     * Gets as score
-     *
-     * Any score that is submitted together with the entry, e.g. World Ranking points.
-     *
-     * @return \IofXmlPhp\Model\ScoreType[]
+     * @return \Petrocki\IofXmlPhp\Model\ScoreType[]
      */
-    public function getScore()
+    public function getScore(): array
     {
         return $this->score;
     }
 
     /**
-     * Sets a new score
-     *
-     * Any score that is submitted together with the entry, e.g. World Ranking points.
-     *
-     * @param \IofXmlPhp\Model\ScoreType[] $score
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\ScoreType[]|null $score
      */
-    public function setScore(?array $score = null)
+    public function setScore(?array $score = null): self
     {
-        $this->score = $score;
+        $this->score = $score ?? [];
         return $this;
     }
 
-    /**
-     * Adds as assignedFee
-     *
-     * The fees that this particular person has to pay when entering the event. In a multi-race event, there is usually one element for each race. Fees assigned to the team as a whole should be defined in the TeamEntry element.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\AssignedFeeType $assignedFee
-     */
-    public function addToAssignedFee(\IofXmlPhp\Model\AssignedFeeType $assignedFee)
+    public function addToAssignedFee(\Petrocki\IofXmlPhp\Model\AssignedFeeType $assignedFee): self
     {
         $this->assignedFee[] = $assignedFee;
         return $this;
     }
 
-    /**
-     * isset assignedFee
-     *
-     * The fees that this particular person has to pay when entering the event. In a multi-race event, there is usually one element for each race. Fees assigned to the team as a whole should be defined in the TeamEntry element.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetAssignedFee($index)
+    public function issetAssignedFee(int|string $index): bool
     {
         return isset($this->assignedFee[$index]);
     }
 
-    /**
-     * unset assignedFee
-     *
-     * The fees that this particular person has to pay when entering the event. In a multi-race event, there is usually one element for each race. Fees assigned to the team as a whole should be defined in the TeamEntry element.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetAssignedFee($index)
+    public function unsetAssignedFee(int|string $index): void
     {
         unset($this->assignedFee[$index]);
     }
 
     /**
-     * Gets as assignedFee
-     *
-     * The fees that this particular person has to pay when entering the event. In a multi-race event, there is usually one element for each race. Fees assigned to the team as a whole should be defined in the TeamEntry element.
-     *
-     * @return \IofXmlPhp\Model\AssignedFeeType[]
+     * @return \Petrocki\IofXmlPhp\Model\AssignedFeeType[]
      */
-    public function getAssignedFee()
+    public function getAssignedFee(): array
     {
         return $this->assignedFee;
     }
 
     /**
-     * Sets a new assignedFee
-     *
-     * The fees that this particular person has to pay when entering the event. In a multi-race event, there is usually one element for each race. Fees assigned to the team as a whole should be defined in the TeamEntry element.
-     *
-     * @param \IofXmlPhp\Model\AssignedFeeType[] $assignedFee
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\AssignedFeeType[]|null $assignedFee
      */
-    public function setAssignedFee(?array $assignedFee = null)
+    public function setAssignedFee(?array $assignedFee = null): self
     {
-        $this->assignedFee = $assignedFee;
+        $this->assignedFee = $assignedFee ?? [];
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

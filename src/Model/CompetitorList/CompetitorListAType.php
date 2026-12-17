@@ -1,8 +1,8 @@
 <?php
 
-namespace IofXmlPhp\Model\CompetitorList;
+namespace Petrocki\IofXmlPhp\Model\CompetitorList;
 
-use IofXmlPhp\Model\BaseMessageElementType;
+use Petrocki\IofXmlPhp\Model\BaseMessageElementType;
 
 /**
  * Class representing CompetitorListAType
@@ -10,96 +10,54 @@ use IofXmlPhp\Model\BaseMessageElementType;
 class CompetitorListAType extends BaseMessageElementType
 {
     /**
-     * @var \IofXmlPhp\Model\CompetitorType[] $competitor
+     * @var \Petrocki\IofXmlPhp\Model\CompetitorType[]
      */
-    private $competitor = [
-        
-    ];
+    private array $competitor = [];
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Adds as competitor
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\CompetitorType $competitor
-     */
-    public function addToCompetitor(\IofXmlPhp\Model\CompetitorType $competitor)
+    public function addToCompetitor(\Petrocki\IofXmlPhp\Model\CompetitorType $competitor): self
     {
         $this->competitor[] = $competitor;
         return $this;
     }
 
-    /**
-     * isset competitor
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetCompetitor($index)
+    public function issetCompetitor(int|string $index): bool
     {
         return isset($this->competitor[$index]);
     }
 
-    /**
-     * unset competitor
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetCompetitor($index)
+    public function unsetCompetitor(int|string $index): void
     {
         unset($this->competitor[$index]);
     }
 
     /**
-     * Gets as competitor
-     *
-     * @return \IofXmlPhp\Model\CompetitorType[]
+     * @return \Petrocki\IofXmlPhp\Model\CompetitorType[]
      */
-    public function getCompetitor()
+    public function getCompetitor(): array
     {
         return $this->competitor;
     }
 
     /**
-     * Sets a new competitor
-     *
-     * @param \IofXmlPhp\Model\CompetitorType[] $competitor
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\CompetitorType[]|null $competitor
      */
-    public function setCompetitor(?array $competitor = null)
+    public function setCompetitor(?array $competitor = null): self
     {
-        $this->competitor = $competitor;
+        $this->competitor = $competitor ?? [];
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing RaceCourseDataType
@@ -12,515 +12,271 @@ class RaceCourseDataType
 {
     /**
      * The ordinal number of the race that the information belongs to for a multi-race event, starting at 1.
-     *
-     * @var int $raceNumber
      */
-    private $raceNumber = null;
+    private ?int $raceNumber = null;
 
     /**
      * The map(s) used in this race. Usually just one map, but different courses may use different scales and/or areas.
      *
-     * @var \IofXmlPhp\Model\MapType[] $map
+     * @var \Petrocki\IofXmlPhp\Model\MapType[]
      */
-    private $map = [
-        
-    ];
+    private array $map = [];
 
     /**
      * All controls of the race.
      *
-     * @var \IofXmlPhp\Model\ControlType[] $control
+     * @var \Petrocki\IofXmlPhp\Model\ControlType[]
      */
-    private $control = [
-        
-    ];
+    private array $control = [];
 
     /**
      * All courses of the race.
      *
-     * @var \IofXmlPhp\Model\CourseType[] $course
+     * @var \Petrocki\IofXmlPhp\Model\CourseType[]
      */
-    private $course = [
-        
-    ];
+    private array $course = [];
 
     /**
      * The assignment of courses to classes.
      *
-     * @var \IofXmlPhp\Model\ClassCourseAssignmentType[] $classCourseAssignment
+     * @var \Petrocki\IofXmlPhp\Model\ClassCourseAssignmentType[]
      */
-    private $classCourseAssignment = [
-        
-    ];
+    private array $classCourseAssignment = [];
 
     /**
      * The assignment of courses to individual competitors.
      *
-     * @var \IofXmlPhp\Model\PersonCourseAssignmentType[] $personCourseAssignment
+     * @var \Petrocki\IofXmlPhp\Model\PersonCourseAssignmentType[]
      */
-    private $personCourseAssignment = [
-        
-    ];
+    private array $personCourseAssignment = [];
 
     /**
      * The assignment of courses to relay team members teams.
      *
-     * @var \IofXmlPhp\Model\TeamCourseAssignmentType[] $teamCourseAssignment
+     * @var \Petrocki\IofXmlPhp\Model\TeamCourseAssignmentType[]
      */
-    private $teamCourseAssignment = [
-        
-    ];
+    private array $teamCourseAssignment = [];
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Gets as raceNumber
-     *
-     * The ordinal number of the race that the information belongs to for a multi-race event, starting at 1.
-     *
-     * @return int
-     */
-    public function getRaceNumber()
+    public function getRaceNumber(): ?int
     {
         return $this->raceNumber;
     }
 
-    /**
-     * Sets a new raceNumber
-     *
-     * The ordinal number of the race that the information belongs to for a multi-race event, starting at 1.
-     *
-     * @param int $raceNumber
-     * @return self
-     */
-    public function setRaceNumber($raceNumber)
+    public function setRaceNumber(?int $raceNumber): self
     {
         $this->raceNumber = $raceNumber;
         return $this;
     }
 
-    /**
-     * Adds as map
-     *
-     * The map(s) used in this race. Usually just one map, but different courses may use different scales and/or areas.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\MapType $map
-     */
-    public function addToMap(\IofXmlPhp\Model\MapType $map)
+    public function addToMap(\Petrocki\IofXmlPhp\Model\MapType $map): self
     {
         $this->map[] = $map;
         return $this;
     }
 
-    /**
-     * isset map
-     *
-     * The map(s) used in this race. Usually just one map, but different courses may use different scales and/or areas.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetMap($index)
+    public function issetMap(int|string $index): bool
     {
         return isset($this->map[$index]);
     }
 
-    /**
-     * unset map
-     *
-     * The map(s) used in this race. Usually just one map, but different courses may use different scales and/or areas.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetMap($index)
+    public function unsetMap(int|string $index): void
     {
         unset($this->map[$index]);
     }
 
     /**
-     * Gets as map
-     *
-     * The map(s) used in this race. Usually just one map, but different courses may use different scales and/or areas.
-     *
-     * @return \IofXmlPhp\Model\MapType[]
+     * @return \Petrocki\IofXmlPhp\Model\MapType[]
      */
-    public function getMap()
+    public function getMap(): array
     {
         return $this->map;
     }
 
     /**
-     * Sets a new map
-     *
-     * The map(s) used in this race. Usually just one map, but different courses may use different scales and/or areas.
-     *
-     * @param \IofXmlPhp\Model\MapType[] $map
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\MapType[]|null $map
      */
-    public function setMap(?array $map = null)
+    public function setMap(?array $map = null): self
     {
-        $this->map = $map;
+        $this->map = $map ?? [];
         return $this;
     }
 
-    /**
-     * Adds as control
-     *
-     * All controls of the race.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\ControlType $control
-     */
-    public function addToControl(\IofXmlPhp\Model\ControlType $control)
+    public function addToControl(\Petrocki\IofXmlPhp\Model\ControlType $control): self
     {
         $this->control[] = $control;
         return $this;
     }
 
-    /**
-     * isset control
-     *
-     * All controls of the race.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetControl($index)
+    public function issetControl(int|string $index): bool
     {
         return isset($this->control[$index]);
     }
 
-    /**
-     * unset control
-     *
-     * All controls of the race.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetControl($index)
+    public function unsetControl(int|string $index): void
     {
         unset($this->control[$index]);
     }
 
     /**
-     * Gets as control
-     *
-     * All controls of the race.
-     *
-     * @return \IofXmlPhp\Model\ControlType[]
+     * @return \Petrocki\IofXmlPhp\Model\ControlType[]
      */
-    public function getControl()
+    public function getControl(): array
     {
         return $this->control;
     }
 
     /**
-     * Sets a new control
-     *
-     * All controls of the race.
-     *
-     * @param \IofXmlPhp\Model\ControlType[] $control
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\ControlType[]|null $control
      */
-    public function setControl(?array $control = null)
+    public function setControl(?array $control = null): self
     {
-        $this->control = $control;
+        $this->control = $control ?? [];
         return $this;
     }
 
-    /**
-     * Adds as course
-     *
-     * All courses of the race.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\CourseType $course
-     */
-    public function addToCourse(\IofXmlPhp\Model\CourseType $course)
+    public function addToCourse(\Petrocki\IofXmlPhp\Model\CourseType $course): self
     {
         $this->course[] = $course;
         return $this;
     }
 
-    /**
-     * isset course
-     *
-     * All courses of the race.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetCourse($index)
+    public function issetCourse(int|string $index): bool
     {
         return isset($this->course[$index]);
     }
 
-    /**
-     * unset course
-     *
-     * All courses of the race.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetCourse($index)
+    public function unsetCourse(int|string $index): void
     {
         unset($this->course[$index]);
     }
 
     /**
-     * Gets as course
-     *
-     * All courses of the race.
-     *
-     * @return \IofXmlPhp\Model\CourseType[]
+     * @return \Petrocki\IofXmlPhp\Model\CourseType[]
      */
-    public function getCourse()
+    public function getCourse(): array
     {
         return $this->course;
     }
 
     /**
-     * Sets a new course
-     *
-     * All courses of the race.
-     *
-     * @param \IofXmlPhp\Model\CourseType[] $course
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\CourseType[]|null $course
      */
-    public function setCourse(?array $course = null)
+    public function setCourse(?array $course = null): self
     {
-        $this->course = $course;
+        $this->course = $course ?? [];
         return $this;
     }
 
-    /**
-     * Adds as classCourseAssignment
-     *
-     * The assignment of courses to classes.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\ClassCourseAssignmentType $classCourseAssignment
-     */
-    public function addToClassCourseAssignment(\IofXmlPhp\Model\ClassCourseAssignmentType $classCourseAssignment)
+    public function addToClassCourseAssignment(\Petrocki\IofXmlPhp\Model\ClassCourseAssignmentType $classCourseAssignment): self
     {
         $this->classCourseAssignment[] = $classCourseAssignment;
         return $this;
     }
 
-    /**
-     * isset classCourseAssignment
-     *
-     * The assignment of courses to classes.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetClassCourseAssignment($index)
+    public function issetClassCourseAssignment(int|string $index): bool
     {
         return isset($this->classCourseAssignment[$index]);
     }
 
-    /**
-     * unset classCourseAssignment
-     *
-     * The assignment of courses to classes.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetClassCourseAssignment($index)
+    public function unsetClassCourseAssignment(int|string $index): void
     {
         unset($this->classCourseAssignment[$index]);
     }
 
     /**
-     * Gets as classCourseAssignment
-     *
-     * The assignment of courses to classes.
-     *
-     * @return \IofXmlPhp\Model\ClassCourseAssignmentType[]
+     * @return \Petrocki\IofXmlPhp\Model\ClassCourseAssignmentType[]
      */
-    public function getClassCourseAssignment()
+    public function getClassCourseAssignment(): array
     {
         return $this->classCourseAssignment;
     }
 
     /**
-     * Sets a new classCourseAssignment
-     *
-     * The assignment of courses to classes.
-     *
-     * @param \IofXmlPhp\Model\ClassCourseAssignmentType[] $classCourseAssignment
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\ClassCourseAssignmentType[]|null $classCourseAssignment
      */
-    public function setClassCourseAssignment(?array $classCourseAssignment = null)
+    public function setClassCourseAssignment(?array $classCourseAssignment = null): self
     {
-        $this->classCourseAssignment = $classCourseAssignment;
+        $this->classCourseAssignment = $classCourseAssignment ?? [];
         return $this;
     }
 
-    /**
-     * Adds as personCourseAssignment
-     *
-     * The assignment of courses to individual competitors.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\PersonCourseAssignmentType $personCourseAssignment
-     */
-    public function addToPersonCourseAssignment(\IofXmlPhp\Model\PersonCourseAssignmentType $personCourseAssignment)
+    public function addToPersonCourseAssignment(\Petrocki\IofXmlPhp\Model\PersonCourseAssignmentType $personCourseAssignment): self
     {
         $this->personCourseAssignment[] = $personCourseAssignment;
         return $this;
     }
 
-    /**
-     * isset personCourseAssignment
-     *
-     * The assignment of courses to individual competitors.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetPersonCourseAssignment($index)
+    public function issetPersonCourseAssignment(int|string $index): bool
     {
         return isset($this->personCourseAssignment[$index]);
     }
 
-    /**
-     * unset personCourseAssignment
-     *
-     * The assignment of courses to individual competitors.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetPersonCourseAssignment($index)
+    public function unsetPersonCourseAssignment(int|string $index): void
     {
         unset($this->personCourseAssignment[$index]);
     }
 
     /**
-     * Gets as personCourseAssignment
-     *
-     * The assignment of courses to individual competitors.
-     *
-     * @return \IofXmlPhp\Model\PersonCourseAssignmentType[]
+     * @return \Petrocki\IofXmlPhp\Model\PersonCourseAssignmentType[]
      */
-    public function getPersonCourseAssignment()
+    public function getPersonCourseAssignment(): array
     {
         return $this->personCourseAssignment;
     }
 
     /**
-     * Sets a new personCourseAssignment
-     *
-     * The assignment of courses to individual competitors.
-     *
-     * @param \IofXmlPhp\Model\PersonCourseAssignmentType[] $personCourseAssignment
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\PersonCourseAssignmentType[]|null $personCourseAssignment
      */
-    public function setPersonCourseAssignment(?array $personCourseAssignment = null)
+    public function setPersonCourseAssignment(?array $personCourseAssignment = null): self
     {
-        $this->personCourseAssignment = $personCourseAssignment;
+        $this->personCourseAssignment = $personCourseAssignment ?? [];
         return $this;
     }
 
-    /**
-     * Adds as teamCourseAssignment
-     *
-     * The assignment of courses to relay team members teams.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\TeamCourseAssignmentType $teamCourseAssignment
-     */
-    public function addToTeamCourseAssignment(\IofXmlPhp\Model\TeamCourseAssignmentType $teamCourseAssignment)
+    public function addToTeamCourseAssignment(\Petrocki\IofXmlPhp\Model\TeamCourseAssignmentType $teamCourseAssignment): self
     {
         $this->teamCourseAssignment[] = $teamCourseAssignment;
         return $this;
     }
 
-    /**
-     * isset teamCourseAssignment
-     *
-     * The assignment of courses to relay team members teams.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetTeamCourseAssignment($index)
+    public function issetTeamCourseAssignment(int|string $index): bool
     {
         return isset($this->teamCourseAssignment[$index]);
     }
 
-    /**
-     * unset teamCourseAssignment
-     *
-     * The assignment of courses to relay team members teams.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetTeamCourseAssignment($index)
+    public function unsetTeamCourseAssignment(int|string $index): void
     {
         unset($this->teamCourseAssignment[$index]);
     }
 
     /**
-     * Gets as teamCourseAssignment
-     *
-     * The assignment of courses to relay team members teams.
-     *
-     * @return \IofXmlPhp\Model\TeamCourseAssignmentType[]
+     * @return \Petrocki\IofXmlPhp\Model\TeamCourseAssignmentType[]
      */
-    public function getTeamCourseAssignment()
+    public function getTeamCourseAssignment(): array
     {
         return $this->teamCourseAssignment;
     }
 
     /**
-     * Sets a new teamCourseAssignment
-     *
-     * The assignment of courses to relay team members teams.
-     *
-     * @param \IofXmlPhp\Model\TeamCourseAssignmentType[] $teamCourseAssignment
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\TeamCourseAssignmentType[]|null $teamCourseAssignment
      */
-    public function setTeamCourseAssignment(?array $teamCourseAssignment = null)
+    public function setTeamCourseAssignment(?array $teamCourseAssignment = null): self
     {
-        $this->teamCourseAssignment = $teamCourseAssignment;
+        $this->teamCourseAssignment = $teamCourseAssignment ?? [];
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

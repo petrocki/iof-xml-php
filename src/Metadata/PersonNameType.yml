@@ -1,4 +1,4 @@
-IofXmlPhp\Model\PersonNameType:
+Petrocki\IofXmlPhp\Model\PersonNameType:
     properties:
         family:
             expose: true

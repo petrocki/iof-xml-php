@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Tests;
+namespace Petrocki\IofXmlPhp\Tests;
 
 /**
  * @internal
@@ -15,12 +15,12 @@ class CourseDataParsingTest extends AbstractIofXmlTestCase
 
         $courseData = $this->deserializer->deserializeCourseData($xml);
 
-        $this->assertSame('Example event', $courseData->getEvent()->getName());
-        $this->assertCount(1, $courseData->getRaceCourseData());
+        self::assertSame('Example event', $courseData->getEvent()->getName());
+        self::assertCount(1, $courseData->getRaceCourseData());
         $raceCourseData = $courseData->getRaceCourseData()[0];
-        $this->assertCount(2, $raceCourseData->getCourse());
-        $this->assertSame('A', $raceCourseData->getCourse()[0]->getName());
-        $this->assertSame(2960.0, $raceCourseData->getCourse()[0]->getLength());
+        self::assertCount(2, $raceCourseData->getCourse());
+        self::assertSame('A', $raceCourseData->getCourse()[0]->getName());
+        self::assertSame(2960.0, $raceCourseData->getCourse()[0]->getLength());
     }
 
     public function testParsesCourseDataRelay(): void
@@ -29,11 +29,11 @@ class CourseDataParsingTest extends AbstractIofXmlTestCase
 
         $courseData = $this->deserializer->deserializeCourseData($xml);
 
-        $this->assertSame('Example event', $courseData->getEvent()->getName());
-        $this->assertCount(1, $courseData->getRaceCourseData());
+        self::assertSame('Example event', $courseData->getEvent()->getName());
+        self::assertCount(1, $courseData->getRaceCourseData());
         $raceCourseData = $courseData->getRaceCourseData()[0];
-        $this->assertCount(3, $raceCourseData->getCourse());
-        $this->assertSame('A', $raceCourseData->getCourse()[0]->getName());
-        $this->assertSame(1770.0, $raceCourseData->getCourse()[0]->getLength());
+        self::assertCount(3, $raceCourseData->getCourse());
+        self::assertSame('A', $raceCourseData->getCourse()[0]->getName());
+        self::assertSame(1770.0, $raceCourseData->getCourse()[0]->getLength());
     }
 }

@@ -1,4 +1,4 @@
-IofXmlPhp\Model\SimpleRaceCourseType:
+Petrocki\IofXmlPhp\Model\SimpleRaceCourseType:
     properties:
         raceNumber:
             expose: true

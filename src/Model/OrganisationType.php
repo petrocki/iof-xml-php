@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing OrganisationType
@@ -12,650 +12,344 @@ class OrganisationType
 {
     /**
      * The hierarchical level or type of an organisation.
-     *
-     * @var string $type
      */
-    private $type = null;
+    private ?string $type = null;
 
-    /**
-     * @var \DateTime $modifyTime
-     */
-    private $modifyTime = null;
+    private ?\DateTime $modifyTime = null;
 
-    /**
-     * @var \IofXmlPhp\Model\IdType $id
-     */
-    private $id = null;
+    private ?\Petrocki\IofXmlPhp\Model\IdType $id = null;
 
     /**
      * The full name of the organisation.
-     *
-     * @var string $name
      */
-    private $name = null;
+    private ?string $name = null;
 
     /**
      * The short (abbreviated) name of the organisation.
-     *
-     * @var string $shortName
      */
-    private $shortName = null;
+    private ?string $shortName = null;
 
     /**
      * The name of the organisation as appearing in result lists targeted to media.
-     *
-     * @var string $mediaName
      */
-    private $mediaName = null;
+    private ?string $mediaName = null;
 
     /**
      * The id of the parent of this organisation, e.g. a regional organisation for a club.
-     *
-     * @var int $parentOrganisationId
      */
-    private $parentOrganisationId = null;
+    private ?int $parentOrganisationId = null;
+
+    private ?\Petrocki\IofXmlPhp\Model\CountryType $country = null;
 
     /**
-     * @var \IofXmlPhp\Model\CountryType $country
+     * @var \Petrocki\IofXmlPhp\Model\AddressType[]
      */
-    private $country = null;
+    private array $address = [];
 
     /**
-     * @var \IofXmlPhp\Model\AddressType[] $address
+     * @var \Petrocki\IofXmlPhp\Model\ContactType[]
      */
-    private $address = [
-        
-    ];
-
-    /**
-     * @var \IofXmlPhp\Model\ContactType[] $contact
-     */
-    private $contact = [
-        
-    ];
+    private array $contact = [];
 
     /**
      * The geographical location of the organisation, e.g. a city center, an office or a club house.
-     *
-     * @var \IofXmlPhp\Model\GeoPositionType $position
      */
-    private $position = null;
+    private ?\Petrocki\IofXmlPhp\Model\GeoPositionType $position = null;
 
     /**
-     * @var \IofXmlPhp\Model\AccountType[] $account
+     * @var \Petrocki\IofXmlPhp\Model\AccountType[]
      */
-    private $account = [
-        
-    ];
+    private array $account = [];
 
     /**
      * Persons having certain roles within the organisation, e.g. chairman, secretary, and treasurer.
      *
-     * @var \IofXmlPhp\Model\RoleType[] $role
+     * @var \Petrocki\IofXmlPhp\Model\RoleType[]
      */
-    private $role = [
-        
-    ];
+    private array $role = [];
 
     /**
      * The logotype for the organisation. Multiple logotypes may be included; in this case, make sure to include width and height attributes.
      *
-     * @var \IofXmlPhp\Model\ImageType[] $logotype
+     * @var \Petrocki\IofXmlPhp\Model\ImageType[]
      */
-    private $logotype = [
-        
-    ];
+    private array $logotype = [];
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Gets as type
-     *
-     * The hierarchical level or type of an organisation.
-     *
-     * @return string
-     */
-    public function getType()
+    public function getType(): ?string
     {
         return $this->type;
     }
 
-    /**
-     * Sets a new type
-     *
-     * The hierarchical level or type of an organisation.
-     *
-     * @param string $type
-     * @return self
-     */
-    public function setType($type)
+    public function setType(?string $type): self
     {
         $this->type = $type;
         return $this;
     }
 
-    /**
-     * Gets as modifyTime
-     *
-     * @return \DateTime
-     */
-    public function getModifyTime()
+    public function getModifyTime(): ?\DateTime
     {
         return $this->modifyTime;
     }
 
-    /**
-     * Sets a new modifyTime
-     *
-     * @param \DateTime $modifyTime
-     * @return self
-     */
-    public function setModifyTime(\DateTime $modifyTime)
+    public function setModifyTime(\DateTime $modifyTime): self
     {
         $this->modifyTime = $modifyTime;
         return $this;
     }
 
-    /**
-     * Gets as id
-     *
-     * @return \IofXmlPhp\Model\IdType
-     */
-    public function getId()
+    public function getId(): ?\Petrocki\IofXmlPhp\Model\IdType
     {
         return $this->id;
     }
 
-    /**
-     * Sets a new id
-     *
-     * @param \IofXmlPhp\Model\IdType $id
-     * @return self
-     */
-    public function setId(?\IofXmlPhp\Model\IdType $id = null)
+    public function setId(?\Petrocki\IofXmlPhp\Model\IdType $id = null): self
     {
         $this->id = $id;
         return $this;
     }
 
-    /**
-     * Gets as name
-     *
-     * The full name of the organisation.
-     *
-     * @return string
-     */
-    public function getName()
+    public function getName(): ?string
     {
         return $this->name;
     }
 
-    /**
-     * Sets a new name
-     *
-     * The full name of the organisation.
-     *
-     * @param string $name
-     * @return self
-     */
-    public function setName($name)
+    public function setName(?string $name): self
     {
         $this->name = $name;
         return $this;
     }
 
-    /**
-     * Gets as shortName
-     *
-     * The short (abbreviated) name of the organisation.
-     *
-     * @return string
-     */
-    public function getShortName()
+    public function getShortName(): ?string
     {
         return $this->shortName;
     }
 
-    /**
-     * Sets a new shortName
-     *
-     * The short (abbreviated) name of the organisation.
-     *
-     * @param string $shortName
-     * @return self
-     */
-    public function setShortName($shortName)
+    public function setShortName(?string $shortName): self
     {
         $this->shortName = $shortName;
         return $this;
     }
 
-    /**
-     * Gets as mediaName
-     *
-     * The name of the organisation as appearing in result lists targeted to media.
-     *
-     * @return string
-     */
-    public function getMediaName()
+    public function getMediaName(): ?string
     {
         return $this->mediaName;
     }
 
-    /**
-     * Sets a new mediaName
-     *
-     * The name of the organisation as appearing in result lists targeted to media.
-     *
-     * @param string $mediaName
-     * @return self
-     */
-    public function setMediaName($mediaName)
+    public function setMediaName(?string $mediaName): self
     {
         $this->mediaName = $mediaName;
         return $this;
     }
 
-    /**
-     * Gets as parentOrganisationId
-     *
-     * The id of the parent of this organisation, e.g. a regional organisation for a club.
-     *
-     * @return int
-     */
-    public function getParentOrganisationId()
+    public function getParentOrganisationId(): ?int
     {
         return $this->parentOrganisationId;
     }
 
-    /**
-     * Sets a new parentOrganisationId
-     *
-     * The id of the parent of this organisation, e.g. a regional organisation for a club.
-     *
-     * @param int $parentOrganisationId
-     * @return self
-     */
-    public function setParentOrganisationId($parentOrganisationId)
+    public function setParentOrganisationId(?int $parentOrganisationId): self
     {
         $this->parentOrganisationId = $parentOrganisationId;
         return $this;
     }
 
-    /**
-     * Gets as country
-     *
-     * @return \IofXmlPhp\Model\CountryType
-     */
-    public function getCountry()
+    public function getCountry(): ?\Petrocki\IofXmlPhp\Model\CountryType
     {
         return $this->country;
     }
 
-    /**
-     * Sets a new country
-     *
-     * @param \IofXmlPhp\Model\CountryType $country
-     * @return self
-     */
-    public function setCountry(?\IofXmlPhp\Model\CountryType $country = null)
+    public function setCountry(?\Petrocki\IofXmlPhp\Model\CountryType $country = null): self
     {
         $this->country = $country;
         return $this;
     }
 
-    /**
-     * Adds as address
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\AddressType $address
-     */
-    public function addToAddress(\IofXmlPhp\Model\AddressType $address)
+    public function addToAddress(\Petrocki\IofXmlPhp\Model\AddressType $address): self
     {
         $this->address[] = $address;
         return $this;
     }
 
-    /**
-     * isset address
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetAddress($index)
+    public function issetAddress(int|string $index): bool
     {
         return isset($this->address[$index]);
     }
 
-    /**
-     * unset address
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetAddress($index)
+    public function unsetAddress(int|string $index): void
     {
         unset($this->address[$index]);
     }
 
     /**
-     * Gets as address
-     *
-     * @return \IofXmlPhp\Model\AddressType[]
+     * @return \Petrocki\IofXmlPhp\Model\AddressType[]
      */
-    public function getAddress()
+    public function getAddress(): array
     {
         return $this->address;
     }
 
     /**
-     * Sets a new address
-     *
-     * @param \IofXmlPhp\Model\AddressType[] $address
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\AddressType[]|null $address
      */
-    public function setAddress(?array $address = null)
+    public function setAddress(?array $address = null): self
     {
-        $this->address = $address;
+        $this->address = $address ?? [];
         return $this;
     }
 
-    /**
-     * Adds as contact
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\ContactType $contact
-     */
-    public function addToContact(\IofXmlPhp\Model\ContactType $contact)
+    public function addToContact(\Petrocki\IofXmlPhp\Model\ContactType $contact): self
     {
         $this->contact[] = $contact;
         return $this;
     }
 
-    /**
-     * isset contact
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetContact($index)
+    public function issetContact(int|string $index): bool
     {
         return isset($this->contact[$index]);
     }
 
-    /**
-     * unset contact
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetContact($index)
+    public function unsetContact(int|string $index): void
     {
         unset($this->contact[$index]);
     }
 
     /**
-     * Gets as contact
-     *
-     * @return \IofXmlPhp\Model\ContactType[]
+     * @return \Petrocki\IofXmlPhp\Model\ContactType[]
      */
-    public function getContact()
+    public function getContact(): array
     {
         return $this->contact;
     }
 
     /**
-     * Sets a new contact
-     *
-     * @param \IofXmlPhp\Model\ContactType[] $contact
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\ContactType[]|null $contact
      */
-    public function setContact(?array $contact = null)
+    public function setContact(?array $contact = null): self
     {
-        $this->contact = $contact;
+        $this->contact = $contact ?? [];
         return $this;
     }
 
-    /**
-     * Gets as position
-     *
-     * The geographical location of the organisation, e.g. a city center, an office or a club house.
-     *
-     * @return \IofXmlPhp\Model\GeoPositionType
-     */
-    public function getPosition()
+    public function getPosition(): ?\Petrocki\IofXmlPhp\Model\GeoPositionType
     {
         return $this->position;
     }
 
-    /**
-     * Sets a new position
-     *
-     * The geographical location of the organisation, e.g. a city center, an office or a club house.
-     *
-     * @param \IofXmlPhp\Model\GeoPositionType $position
-     * @return self
-     */
-    public function setPosition(?\IofXmlPhp\Model\GeoPositionType $position = null)
+    public function setPosition(?\Petrocki\IofXmlPhp\Model\GeoPositionType $position = null): self
     {
         $this->position = $position;
         return $this;
     }
 
-    /**
-     * Adds as account
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\AccountType $account
-     */
-    public function addToAccount(\IofXmlPhp\Model\AccountType $account)
+    public function addToAccount(\Petrocki\IofXmlPhp\Model\AccountType $account): self
     {
         $this->account[] = $account;
         return $this;
     }
 
-    /**
-     * isset account
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetAccount($index)
+    public function issetAccount(int|string $index): bool
     {
         return isset($this->account[$index]);
     }
 
-    /**
-     * unset account
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetAccount($index)
+    public function unsetAccount(int|string $index): void
     {
         unset($this->account[$index]);
     }
 
     /**
-     * Gets as account
-     *
-     * @return \IofXmlPhp\Model\AccountType[]
+     * @return \Petrocki\IofXmlPhp\Model\AccountType[]
      */
-    public function getAccount()
+    public function getAccount(): array
     {
         return $this->account;
     }
 
     /**
-     * Sets a new account
-     *
-     * @param \IofXmlPhp\Model\AccountType[] $account
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\AccountType[]|null $account
      */
-    public function setAccount(?array $account = null)
+    public function setAccount(?array $account = null): self
     {
-        $this->account = $account;
+        $this->account = $account ?? [];
         return $this;
     }
 
-    /**
-     * Adds as role
-     *
-     * Persons having certain roles within the organisation, e.g. chairman, secretary, and treasurer.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\RoleType $role
-     */
-    public function addToRole(\IofXmlPhp\Model\RoleType $role)
+    public function addToRole(\Petrocki\IofXmlPhp\Model\RoleType $role): self
     {
         $this->role[] = $role;
         return $this;
     }
 
-    /**
-     * isset role
-     *
-     * Persons having certain roles within the organisation, e.g. chairman, secretary, and treasurer.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetRole($index)
+    public function issetRole(int|string $index): bool
     {
         return isset($this->role[$index]);
     }
 
-    /**
-     * unset role
-     *
-     * Persons having certain roles within the organisation, e.g. chairman, secretary, and treasurer.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetRole($index)
+    public function unsetRole(int|string $index): void
     {
         unset($this->role[$index]);
     }
 
     /**
-     * Gets as role
-     *
-     * Persons having certain roles within the organisation, e.g. chairman, secretary, and treasurer.
-     *
-     * @return \IofXmlPhp\Model\RoleType[]
+     * @return \Petrocki\IofXmlPhp\Model\RoleType[]
      */
-    public function getRole()
+    public function getRole(): array
     {
         return $this->role;
     }
 
     /**
-     * Sets a new role
-     *
-     * Persons having certain roles within the organisation, e.g. chairman, secretary, and treasurer.
-     *
-     * @param \IofXmlPhp\Model\RoleType[] $role
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\RoleType[]|null $role
      */
-    public function setRole(?array $role = null)
+    public function setRole(?array $role = null): self
     {
-        $this->role = $role;
+        $this->role = $role ?? [];
         return $this;
     }
 
-    /**
-     * Adds as logotype
-     *
-     * The logotype for the organisation. Multiple logotypes may be included; in this case, make sure to include width and height attributes.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\ImageType $logotype
-     */
-    public function addToLogotype(\IofXmlPhp\Model\ImageType $logotype)
+    public function addToLogotype(\Petrocki\IofXmlPhp\Model\ImageType $logotype): self
     {
         $this->logotype[] = $logotype;
         return $this;
     }
 
-    /**
-     * isset logotype
-     *
-     * The logotype for the organisation. Multiple logotypes may be included; in this case, make sure to include width and height attributes.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetLogotype($index)
+    public function issetLogotype(int|string $index): bool
     {
         return isset($this->logotype[$index]);
     }
 
-    /**
-     * unset logotype
-     *
-     * The logotype for the organisation. Multiple logotypes may be included; in this case, make sure to include width and height attributes.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetLogotype($index)
+    public function unsetLogotype(int|string $index): void
     {
         unset($this->logotype[$index]);
     }
 
     /**
-     * Gets as logotype
-     *
-     * The logotype for the organisation. Multiple logotypes may be included; in this case, make sure to include width and height attributes.
-     *
-     * @return \IofXmlPhp\Model\ImageType[]
+     * @return \Petrocki\IofXmlPhp\Model\ImageType[]
      */
-    public function getLogotype()
+    public function getLogotype(): array
     {
         return $this->logotype;
     }
 
     /**
-     * Sets a new logotype
-     *
-     * The logotype for the organisation. Multiple logotypes may be included; in this case, make sure to include width and height attributes.
-     *
-     * @param \IofXmlPhp\Model\ImageType[] $logotype
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\ImageType[]|null $logotype
      */
-    public function setLogotype(?array $logotype = null)
+    public function setLogotype(?array $logotype = null): self
     {
-        $this->logotype = $logotype;
+        $this->logotype = $logotype ?? [];
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

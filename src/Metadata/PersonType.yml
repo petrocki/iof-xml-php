@@ -1,4 +1,4 @@
-IofXmlPhp\Model\PersonType:
+Petrocki\IofXmlPhp\Model\PersonType:
     properties:
         sex:
             expose: true
@@ -32,7 +32,7 @@ IofXmlPhp\Model\PersonType:
                 inline: true
                 entry_name: Id
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\IdType>
+            type: array<Petrocki\IofXmlPhp\Model\IdType>
         name:
             expose: true
             access_type: public_method
@@ -43,7 +43,7 @@ IofXmlPhp\Model\PersonType:
             accessor:
                 getter: getName
                 setter: setName
-            type: IofXmlPhp\Model\PersonNameType
+            type: Petrocki\IofXmlPhp\Model\PersonNameType
         birthDate:
             expose: true
             access_type: public_method
@@ -65,7 +65,7 @@ IofXmlPhp\Model\PersonType:
             accessor:
                 getter: getNationality
                 setter: setNationality
-            type: IofXmlPhp\Model\CountryType
+            type: Petrocki\IofXmlPhp\Model\CountryType
         address:
             expose: true
             access_type: public_method
@@ -80,7 +80,7 @@ IofXmlPhp\Model\PersonType:
                 inline: true
                 entry_name: Address
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\AddressType>
+            type: array<Petrocki\IofXmlPhp\Model\AddressType>
         contact:
             expose: true
             access_type: public_method
@@ -95,7 +95,7 @@ IofXmlPhp\Model\PersonType:
                 inline: true
                 entry_name: Contact
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\ContactType>
+            type: array<Petrocki\IofXmlPhp\Model\ContactType>
         extensions:
             expose: true
             access_type: public_method
@@ -106,4 +106,4 @@ IofXmlPhp\Model\PersonType:
             accessor:
                 getter: getExtensions
                 setter: setExtensions
-            type: IofXmlPhp\Model\ExtensionsType
+            type: Petrocki\IofXmlPhp\Model\ExtensionsType

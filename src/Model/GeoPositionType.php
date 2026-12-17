@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing GeoPositionType
@@ -12,98 +12,47 @@ class GeoPositionType
 {
     /**
      * The longitude.
-     *
-     * @var float $lng
      */
-    private $lng = null;
+    private ?float $lng = null;
 
     /**
      * The latitude.
-     *
-     * @var float $lat
      */
-    private $lat = null;
+    private ?float $lat = null;
 
     /**
      * The altitude (elevation above sea level), in meters.
-     *
-     * @var float $alt
      */
-    private $alt = null;
+    private ?float $alt = null;
 
-    /**
-     * Gets as lng
-     *
-     * The longitude.
-     *
-     * @return float
-     */
-    public function getLng()
+    public function getLng(): ?float
     {
         return $this->lng;
     }
 
-    /**
-     * Sets a new lng
-     *
-     * The longitude.
-     *
-     * @param float $lng
-     * @return self
-     */
-    public function setLng($lng)
+    public function setLng(?float $lng): self
     {
         $this->lng = $lng;
         return $this;
     }
 
-    /**
-     * Gets as lat
-     *
-     * The latitude.
-     *
-     * @return float
-     */
-    public function getLat()
+    public function getLat(): ?float
     {
         return $this->lat;
     }
 
-    /**
-     * Sets a new lat
-     *
-     * The latitude.
-     *
-     * @param float $lat
-     * @return self
-     */
-    public function setLat($lat)
+    public function setLat(?float $lat): self
     {
         $this->lat = $lat;
         return $this;
     }
 
-    /**
-     * Gets as alt
-     *
-     * The altitude (elevation above sea level), in meters.
-     *
-     * @return float
-     */
-    public function getAlt()
+    public function getAlt(): ?float
     {
         return $this->alt;
     }
 
-    /**
-     * Sets a new alt
-     *
-     * The altitude (elevation above sea level), in meters.
-     *
-     * @param float $alt
-     * @return self
-     */
-    public function setAlt($alt)
+    public function setAlt(?float $alt): self
     {
         $this->alt = $alt;
         return $this;

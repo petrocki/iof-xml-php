@@ -1,8 +1,8 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
-use IofXmlPhp\Model\ControlCardList\ControlCardListAType;
+use Petrocki\IofXmlPhp\Model\ControlCardList\ControlCardListAType;
 
 /**
  * Class representing ControlCardList

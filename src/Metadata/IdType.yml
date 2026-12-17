@@ -1,4 +1,4 @@
-IofXmlPhp\Model\IdType:
+Petrocki\IofXmlPhp\Model\IdType:
     properties:
         __value:
             expose: true

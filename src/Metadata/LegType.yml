@@ -1,4 +1,4 @@
-IofXmlPhp\Model\LegType:
+Petrocki\IofXmlPhp\Model\LegType:
     properties:
         minNumberOfCompetitors:
             expose: true
@@ -39,4 +39,4 @@ IofXmlPhp\Model\LegType:
             accessor:
                 getter: getExtensions
                 setter: setExtensions
-            type: IofXmlPhp\Model\ExtensionsType
+            type: Petrocki\IofXmlPhp\Model\ExtensionsType

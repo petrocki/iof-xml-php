@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing SimpleRaceCourseType
@@ -12,32 +12,15 @@ class SimpleRaceCourseType extends SimpleCourseType
 {
     /**
      * The ordinal number of the race that the information belongs to for a multi-race event, starting at 1.
-     *
-     * @var int $raceNumber
      */
-    private $raceNumber = null;
+    private ?int $raceNumber = null;
 
-    /**
-     * Gets as raceNumber
-     *
-     * The ordinal number of the race that the information belongs to for a multi-race event, starting at 1.
-     *
-     * @return int
-     */
-    public function getRaceNumber()
+    public function getRaceNumber(): ?int
     {
         return $this->raceNumber;
     }
 
-    /**
-     * Sets a new raceNumber
-     *
-     * The ordinal number of the race that the information belongs to for a multi-race event, starting at 1.
-     *
-     * @param int $raceNumber
-     * @return self
-     */
-    public function setRaceNumber($raceNumber)
+    public function setRaceNumber(?int $raceNumber): self
     {
         $this->raceNumber = $raceNumber;
         return $this;

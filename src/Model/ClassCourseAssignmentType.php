@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing ClassCourseAssignmentType
@@ -12,272 +12,135 @@ class ClassCourseAssignmentType
 {
     /**
      * The number of competitors in the class. A competitor corresponds to a person (if an individual event) or a team (if a team or relay event).
-     *
-     * @var int $numberOfCompetitors
      */
-    private $numberOfCompetitors = null;
+    private ?int $numberOfCompetitors = null;
 
     /**
      * The id of the class.
-     *
-     * @var \IofXmlPhp\Model\IdType $classId
      */
-    private $classId = null;
+    private ?\Petrocki\IofXmlPhp\Model\IdType $classId = null;
 
     /**
      * The name of the class.
-     *
-     * @var string $className
      */
-    private $className = null;
+    private ?string $className = null;
 
     /**
      * The legs that the course can be assigned to in a relay class. This element can be omitted for individual classes.
      *
-     * @var int[] $allowedOnLeg
+     * @var int[]
      */
-    private $allowedOnLeg = [
-        
-    ];
+    private array $allowedOnLeg = [];
 
     /**
      * The name of the course.
-     *
-     * @var string $courseName
      */
-    private $courseName = null;
+    private ?string $courseName = null;
 
     /**
      * The family or group of forked courses that the course is part of.
-     *
-     * @var string $courseFamily
      */
-    private $courseFamily = null;
+    private ?string $courseFamily = null;
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Gets as numberOfCompetitors
-     *
-     * The number of competitors in the class. A competitor corresponds to a person (if an individual event) or a team (if a team or relay event).
-     *
-     * @return int
-     */
-    public function getNumberOfCompetitors()
+    public function getNumberOfCompetitors(): ?int
     {
         return $this->numberOfCompetitors;
     }
 
-    /**
-     * Sets a new numberOfCompetitors
-     *
-     * The number of competitors in the class. A competitor corresponds to a person (if an individual event) or a team (if a team or relay event).
-     *
-     * @param int $numberOfCompetitors
-     * @return self
-     */
-    public function setNumberOfCompetitors($numberOfCompetitors)
+    public function setNumberOfCompetitors(?int $numberOfCompetitors): self
     {
         $this->numberOfCompetitors = $numberOfCompetitors;
         return $this;
     }
 
-    /**
-     * Gets as classId
-     *
-     * The id of the class.
-     *
-     * @return \IofXmlPhp\Model\IdType
-     */
-    public function getClassId()
+    public function getClassId(): ?\Petrocki\IofXmlPhp\Model\IdType
     {
         return $this->classId;
     }
 
-    /**
-     * Sets a new classId
-     *
-     * The id of the class.
-     *
-     * @param \IofXmlPhp\Model\IdType $classId
-     * @return self
-     */
-    public function setClassId(?\IofXmlPhp\Model\IdType $classId = null)
+    public function setClassId(?\Petrocki\IofXmlPhp\Model\IdType $classId = null): self
     {
         $this->classId = $classId;
         return $this;
     }
 
-    /**
-     * Gets as className
-     *
-     * The name of the class.
-     *
-     * @return string
-     */
-    public function getClassName()
+    public function getClassName(): ?string
     {
         return $this->className;
     }
 
-    /**
-     * Sets a new className
-     *
-     * The name of the class.
-     *
-     * @param string $className
-     * @return self
-     */
-    public function setClassName($className)
+    public function setClassName(?string $className): self
     {
         $this->className = $className;
         return $this;
     }
 
-    /**
-     * Adds as allowedOnLeg
-     *
-     * The legs that the course can be assigned to in a relay class. This element can be omitted for individual classes.
-     *
-     * @return self
-     * @param int $allowedOnLeg
-     */
-    public function addToAllowedOnLeg($allowedOnLeg)
+    public function addToAllowedOnLeg(int $allowedOnLeg): self
     {
         $this->allowedOnLeg[] = $allowedOnLeg;
         return $this;
     }
 
-    /**
-     * isset allowedOnLeg
-     *
-     * The legs that the course can be assigned to in a relay class. This element can be omitted for individual classes.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetAllowedOnLeg($index)
+    public function issetAllowedOnLeg(int|string $index): bool
     {
         return isset($this->allowedOnLeg[$index]);
     }
 
-    /**
-     * unset allowedOnLeg
-     *
-     * The legs that the course can be assigned to in a relay class. This element can be omitted for individual classes.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetAllowedOnLeg($index)
+    public function unsetAllowedOnLeg(int|string $index): void
     {
         unset($this->allowedOnLeg[$index]);
     }
 
     /**
-     * Gets as allowedOnLeg
-     *
-     * The legs that the course can be assigned to in a relay class. This element can be omitted for individual classes.
-     *
      * @return int[]
      */
-    public function getAllowedOnLeg()
+    public function getAllowedOnLeg(): array
     {
         return $this->allowedOnLeg;
     }
 
     /**
-     * Sets a new allowedOnLeg
-     *
-     * The legs that the course can be assigned to in a relay class. This element can be omitted for individual classes.
-     *
-     * @param int[] $allowedOnLeg
-     * @return self
+     * @param int[]|null $allowedOnLeg
      */
-    public function setAllowedOnLeg(?array $allowedOnLeg = null)
+    public function setAllowedOnLeg(?array $allowedOnLeg = null): self
     {
-        $this->allowedOnLeg = $allowedOnLeg;
+        $this->allowedOnLeg = $allowedOnLeg ?? [];
         return $this;
     }
 
-    /**
-     * Gets as courseName
-     *
-     * The name of the course.
-     *
-     * @return string
-     */
-    public function getCourseName()
+    public function getCourseName(): ?string
     {
         return $this->courseName;
     }
 
-    /**
-     * Sets a new courseName
-     *
-     * The name of the course.
-     *
-     * @param string $courseName
-     * @return self
-     */
-    public function setCourseName($courseName)
+    public function setCourseName(?string $courseName): self
     {
         $this->courseName = $courseName;
         return $this;
     }
 
-    /**
-     * Gets as courseFamily
-     *
-     * The family or group of forked courses that the course is part of.
-     *
-     * @return string
-     */
-    public function getCourseFamily()
+    public function getCourseFamily(): ?string
     {
         return $this->courseFamily;
     }
 
-    /**
-     * Sets a new courseFamily
-     *
-     * The family or group of forked courses that the course is part of.
-     *
-     * @param string $courseFamily
-     * @return self
-     */
-    public function setCourseFamily($courseFamily)
+    public function setCourseFamily(?string $courseFamily): self
     {
         $this->courseFamily = $courseFamily;
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

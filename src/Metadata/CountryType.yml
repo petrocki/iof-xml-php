@@ -1,4 +1,4 @@
-IofXmlPhp\Model\CountryType:
+Petrocki\IofXmlPhp\Model\CountryType:
     properties:
         __value:
             expose: true

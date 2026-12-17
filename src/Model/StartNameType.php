@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing StartNameType
@@ -10,73 +10,37 @@ namespace IofXmlPhp\Model;
  */
 class StartNameType
 {
-    /**
-     * @var string $__value
-     */
-    private $__value = null;
+    private ?string $__value = null;
 
     /**
      * The ordinal number of the race that the information belongs to for a multi-race event, starting at 1.
-     *
-     * @var int $raceNumber
      */
-    private $raceNumber = null;
+    private ?int $raceNumber = null;
 
-    /**
-     * Construct
-     *
-     * @param string $value
-     */
-    public function __construct($value)
+    public function __construct(string $value)
     {
         $this->value($value);
     }
 
-    /**
-     * Gets or sets the inner value
-     *
-     * @param string $value
-     * @return string
-     */
-    public function value()
+    public function value(): ?string
     {
-        if ($args = func_get_args()) {
+        if ([] !== $args = func_get_args()) {
             $this->__value = $args[0];
         }
         return $this->__value;
     }
 
-    /**
-     * Gets a string value
-     *
-     * @return string
-     */
-    public function __toString()
+    public function __toString(): string
     {
         return strval($this->__value);
     }
 
-    /**
-     * Gets as raceNumber
-     *
-     * The ordinal number of the race that the information belongs to for a multi-race event, starting at 1.
-     *
-     * @return int
-     */
-    public function getRaceNumber()
+    public function getRaceNumber(): ?int
     {
         return $this->raceNumber;
     }
 
-    /**
-     * Sets a new raceNumber
-     *
-     * The ordinal number of the race that the information belongs to for a multi-race event, starting at 1.
-     *
-     * @param int $raceNumber
-     * @return self
-     */
-    public function setRaceNumber($raceNumber)
+    public function setRaceNumber(?int $raceNumber): self
     {
         $this->raceNumber = $raceNumber;
         return $this;

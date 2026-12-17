@@ -1,4 +1,4 @@
-IofXmlPhp\Model\MapType:
+Petrocki\IofXmlPhp\Model\MapType:
     properties:
         id:
             expose: true
@@ -10,7 +10,7 @@ IofXmlPhp\Model\MapType:
             accessor:
                 getter: getId
                 setter: setId
-            type: IofXmlPhp\Model\IdType
+            type: Petrocki\IofXmlPhp\Model\IdType
         image:
             expose: true
             access_type: public_method
@@ -21,7 +21,7 @@ IofXmlPhp\Model\MapType:
             accessor:
                 getter: getImage
                 setter: setImage
-            type: IofXmlPhp\Model\ImageType
+            type: Petrocki\IofXmlPhp\Model\ImageType
         scale:
             expose: true
             access_type: public_method
@@ -43,7 +43,7 @@ IofXmlPhp\Model\MapType:
             accessor:
                 getter: getMapPositionTopLeft
                 setter: setMapPositionTopLeft
-            type: IofXmlPhp\Model\MapPositionType
+            type: Petrocki\IofXmlPhp\Model\MapPositionType
         mapPositionBottomRight:
             expose: true
             access_type: public_method
@@ -54,7 +54,7 @@ IofXmlPhp\Model\MapType:
             accessor:
                 getter: getMapPositionBottomRight
                 setter: setMapPositionBottomRight
-            type: IofXmlPhp\Model\MapPositionType
+            type: Petrocki\IofXmlPhp\Model\MapPositionType
         extensions:
             expose: true
             access_type: public_method
@@ -65,4 +65,4 @@ IofXmlPhp\Model\MapType:
             accessor:
                 getter: getExtensions
                 setter: setExtensions
-            type: IofXmlPhp\Model\ExtensionsType
+            type: Petrocki\IofXmlPhp\Model\ExtensionsType

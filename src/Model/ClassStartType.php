@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing ClassStartType
@@ -12,425 +12,220 @@ class ClassStartType
 {
     /**
      * The time resolution of the start times, normally 1. For tenths of a second, use 0.1.
-     *
-     * @var float $timeResolution
      */
-    private $timeResolution = null;
+    private ?float $timeResolution = null;
 
-    /**
-     * @var \DateTime $modifyTime
-     */
-    private $modifyTime = null;
+    private ?\DateTime $modifyTime = null;
 
     /**
      * The class that the start list belongs to.
-     *
-     * @var \IofXmlPhp\Model\ClassType $class
      */
-    private $class = null;
+    private ?\Petrocki\IofXmlPhp\Model\ClassType $class = null;
 
     /**
      * Defines the course assigned to the class. If courses are unique per competitor, use PersonStart/Course or TeamStart/TeamMemberStart/Course instead. One element per race.
      *
-     * @var \IofXmlPhp\Model\SimpleRaceCourseType[] $course
+     * @var \Petrocki\IofXmlPhp\Model\SimpleRaceCourseType[]
      */
-    private $course = [
-        
-    ];
+    private array $course = [];
 
     /**
      * Defines the name of the start place (e.g. Start 1), if the race has multiple start places. One element per race.
      *
-     * @var \IofXmlPhp\Model\StartNameType[] $startName
+     * @var \Petrocki\IofXmlPhp\Model\StartNameType[]
      */
-    private $startName = [
-        
-    ];
+    private array $startName = [];
 
     /**
      * Start times for individual competitors in the class.
      *
-     * @var \IofXmlPhp\Model\PersonStartType[] $personStart
+     * @var \Petrocki\IofXmlPhp\Model\PersonStartType[]
      */
-    private $personStart = [
-        
-    ];
+    private array $personStart = [];
 
     /**
      * Start times for teams in the class.
      *
-     * @var \IofXmlPhp\Model\TeamStartType[] $teamStart
+     * @var \Petrocki\IofXmlPhp\Model\TeamStartType[]
      */
-    private $teamStart = [
-        
-    ];
+    private array $teamStart = [];
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Gets as timeResolution
-     *
-     * The time resolution of the start times, normally 1. For tenths of a second, use 0.1.
-     *
-     * @return float
-     */
-    public function getTimeResolution()
+    public function getTimeResolution(): ?float
     {
         return $this->timeResolution;
     }
 
-    /**
-     * Sets a new timeResolution
-     *
-     * The time resolution of the start times, normally 1. For tenths of a second, use 0.1.
-     *
-     * @param float $timeResolution
-     * @return self
-     */
-    public function setTimeResolution($timeResolution)
+    public function setTimeResolution(?float $timeResolution): self
     {
         $this->timeResolution = $timeResolution;
         return $this;
     }
 
-    /**
-     * Gets as modifyTime
-     *
-     * @return \DateTime
-     */
-    public function getModifyTime()
+    public function getModifyTime(): ?\DateTime
     {
         return $this->modifyTime;
     }
 
-    /**
-     * Sets a new modifyTime
-     *
-     * @param \DateTime $modifyTime
-     * @return self
-     */
-    public function setModifyTime(\DateTime $modifyTime)
+    public function setModifyTime(\DateTime $modifyTime): self
     {
         $this->modifyTime = $modifyTime;
         return $this;
     }
 
-    /**
-     * Gets as class
-     *
-     * The class that the start list belongs to.
-     *
-     * @return \IofXmlPhp\Model\ClassType
-     */
-    public function getClass()
+    public function getClass(): ?\Petrocki\IofXmlPhp\Model\ClassType
     {
         return $this->class;
     }
 
-    /**
-     * Sets a new class
-     *
-     * The class that the start list belongs to.
-     *
-     * @param \IofXmlPhp\Model\ClassType $class
-     * @return self
-     */
-    public function setClass(\IofXmlPhp\Model\ClassType $class)
+    public function setClass(\Petrocki\IofXmlPhp\Model\ClassType $class): self
     {
         $this->class = $class;
         return $this;
     }
 
-    /**
-     * Adds as course
-     *
-     * Defines the course assigned to the class. If courses are unique per competitor, use PersonStart/Course or TeamStart/TeamMemberStart/Course instead. One element per race.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\SimpleRaceCourseType $course
-     */
-    public function addToCourse(\IofXmlPhp\Model\SimpleRaceCourseType $course)
+    public function addToCourse(\Petrocki\IofXmlPhp\Model\SimpleRaceCourseType $course): self
     {
         $this->course[] = $course;
         return $this;
     }
 
-    /**
-     * isset course
-     *
-     * Defines the course assigned to the class. If courses are unique per competitor, use PersonStart/Course or TeamStart/TeamMemberStart/Course instead. One element per race.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetCourse($index)
+    public function issetCourse(int|string $index): bool
     {
         return isset($this->course[$index]);
     }
 
-    /**
-     * unset course
-     *
-     * Defines the course assigned to the class. If courses are unique per competitor, use PersonStart/Course or TeamStart/TeamMemberStart/Course instead. One element per race.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetCourse($index)
+    public function unsetCourse(int|string $index): void
     {
         unset($this->course[$index]);
     }
 
     /**
-     * Gets as course
-     *
-     * Defines the course assigned to the class. If courses are unique per competitor, use PersonStart/Course or TeamStart/TeamMemberStart/Course instead. One element per race.
-     *
-     * @return \IofXmlPhp\Model\SimpleRaceCourseType[]
+     * @return \Petrocki\IofXmlPhp\Model\SimpleRaceCourseType[]
      */
-    public function getCourse()
+    public function getCourse(): array
     {
         return $this->course;
     }
 
     /**
-     * Sets a new course
-     *
-     * Defines the course assigned to the class. If courses are unique per competitor, use PersonStart/Course or TeamStart/TeamMemberStart/Course instead. One element per race.
-     *
-     * @param \IofXmlPhp\Model\SimpleRaceCourseType[] $course
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\SimpleRaceCourseType[]|null $course
      */
-    public function setCourse(?array $course = null)
+    public function setCourse(?array $course = null): self
     {
-        $this->course = $course;
+        $this->course = $course ?? [];
         return $this;
     }
 
-    /**
-     * Adds as startName
-     *
-     * Defines the name of the start place (e.g. Start 1), if the race has multiple start places. One element per race.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\StartNameType $startName
-     */
-    public function addToStartName(\IofXmlPhp\Model\StartNameType $startName)
+    public function addToStartName(\Petrocki\IofXmlPhp\Model\StartNameType $startName): self
     {
         $this->startName[] = $startName;
         return $this;
     }
 
-    /**
-     * isset startName
-     *
-     * Defines the name of the start place (e.g. Start 1), if the race has multiple start places. One element per race.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetStartName($index)
+    public function issetStartName(int|string $index): bool
     {
         return isset($this->startName[$index]);
     }
 
-    /**
-     * unset startName
-     *
-     * Defines the name of the start place (e.g. Start 1), if the race has multiple start places. One element per race.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetStartName($index)
+    public function unsetStartName(int|string $index): void
     {
         unset($this->startName[$index]);
     }
 
     /**
-     * Gets as startName
-     *
-     * Defines the name of the start place (e.g. Start 1), if the race has multiple start places. One element per race.
-     *
-     * @return \IofXmlPhp\Model\StartNameType[]
+     * @return \Petrocki\IofXmlPhp\Model\StartNameType[]
      */
-    public function getStartName()
+    public function getStartName(): array
     {
         return $this->startName;
     }
 
     /**
-     * Sets a new startName
-     *
-     * Defines the name of the start place (e.g. Start 1), if the race has multiple start places. One element per race.
-     *
-     * @param \IofXmlPhp\Model\StartNameType[] $startName
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\StartNameType[]|null $startName
      */
-    public function setStartName(?array $startName = null)
+    public function setStartName(?array $startName = null): self
     {
-        $this->startName = $startName;
+        $this->startName = $startName ?? [];
         return $this;
     }
 
-    /**
-     * Adds as personStart
-     *
-     * Start times for individual competitors in the class.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\PersonStartType $personStart
-     */
-    public function addToPersonStart(\IofXmlPhp\Model\PersonStartType $personStart)
+    public function addToPersonStart(\Petrocki\IofXmlPhp\Model\PersonStartType $personStart): self
     {
         $this->personStart[] = $personStart;
         return $this;
     }
 
-    /**
-     * isset personStart
-     *
-     * Start times for individual competitors in the class.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetPersonStart($index)
+    public function issetPersonStart(int|string $index): bool
     {
         return isset($this->personStart[$index]);
     }
 
-    /**
-     * unset personStart
-     *
-     * Start times for individual competitors in the class.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetPersonStart($index)
+    public function unsetPersonStart(int|string $index): void
     {
         unset($this->personStart[$index]);
     }
 
     /**
-     * Gets as personStart
-     *
-     * Start times for individual competitors in the class.
-     *
-     * @return \IofXmlPhp\Model\PersonStartType[]
+     * @return \Petrocki\IofXmlPhp\Model\PersonStartType[]
      */
-    public function getPersonStart()
+    public function getPersonStart(): array
     {
         return $this->personStart;
     }
 
     /**
-     * Sets a new personStart
-     *
-     * Start times for individual competitors in the class.
-     *
-     * @param \IofXmlPhp\Model\PersonStartType[] $personStart
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\PersonStartType[]|null $personStart
      */
-    public function setPersonStart(?array $personStart = null)
+    public function setPersonStart(?array $personStart = null): self
     {
-        $this->personStart = $personStart;
+        $this->personStart = $personStart ?? [];
         return $this;
     }
 
-    /**
-     * Adds as teamStart
-     *
-     * Start times for teams in the class.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\TeamStartType $teamStart
-     */
-    public function addToTeamStart(\IofXmlPhp\Model\TeamStartType $teamStart)
+    public function addToTeamStart(\Petrocki\IofXmlPhp\Model\TeamStartType $teamStart): self
     {
         $this->teamStart[] = $teamStart;
         return $this;
     }
 
-    /**
-     * isset teamStart
-     *
-     * Start times for teams in the class.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetTeamStart($index)
+    public function issetTeamStart(int|string $index): bool
     {
         return isset($this->teamStart[$index]);
     }
 
-    /**
-     * unset teamStart
-     *
-     * Start times for teams in the class.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetTeamStart($index)
+    public function unsetTeamStart(int|string $index): void
     {
         unset($this->teamStart[$index]);
     }
 
     /**
-     * Gets as teamStart
-     *
-     * Start times for teams in the class.
-     *
-     * @return \IofXmlPhp\Model\TeamStartType[]
+     * @return \Petrocki\IofXmlPhp\Model\TeamStartType[]
      */
-    public function getTeamStart()
+    public function getTeamStart(): array
     {
         return $this->teamStart;
     }
 
     /**
-     * Sets a new teamStart
-     *
-     * Start times for teams in the class.
-     *
-     * @param \IofXmlPhp\Model\TeamStartType[] $teamStart
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\TeamStartType[]|null $teamStart
      */
-    public function setTeamStart(?array $teamStart = null)
+    public function setTeamStart(?array $teamStart = null): self
     {
-        $this->teamStart = $teamStart;
+        $this->teamStart = $teamStart ?? [];
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

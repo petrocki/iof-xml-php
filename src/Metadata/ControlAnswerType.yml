@@ -1,4 +1,4 @@
-IofXmlPhp\Model\ControlAnswerType:
+Petrocki\IofXmlPhp\Model\ControlAnswerType:
     properties:
         answer:
             expose: true
@@ -43,4 +43,4 @@ IofXmlPhp\Model\ControlAnswerType:
             accessor:
                 getter: getExtensions
                 setter: setExtensions
-            type: IofXmlPhp\Model\ExtensionsType
+            type: Petrocki\IofXmlPhp\Model\ExtensionsType

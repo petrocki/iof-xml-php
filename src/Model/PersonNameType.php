@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing PersonNameType
@@ -10,55 +10,27 @@ namespace IofXmlPhp\Model;
  */
 class PersonNameType
 {
-    /**
-     * @var string $family
-     */
-    private $family = null;
+    private ?string $family = null;
 
-    /**
-     * @var string $given
-     */
-    private $given = null;
+    private ?string $given = null;
 
-    /**
-     * Gets as family
-     *
-     * @return string
-     */
-    public function getFamily()
+    public function getFamily(): ?string
     {
         return $this->family;
     }
 
-    /**
-     * Sets a new family
-     *
-     * @param string $family
-     * @return self
-     */
-    public function setFamily($family)
+    public function setFamily(?string $family): self
     {
         $this->family = $family;
         return $this;
     }
 
-    /**
-     * Gets as given
-     *
-     * @return string
-     */
-    public function getGiven()
+    public function getGiven(): ?string
     {
         return $this->given;
     }
 
-    /**
-     * Sets a new given
-     *
-     * @param string $given
-     * @return self
-     */
-    public function setGiven($given)
+    public function setGiven(?string $given): self
     {
         $this->given = $given;
         return $this;

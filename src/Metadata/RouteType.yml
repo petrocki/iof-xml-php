@@ -1,4 +1,4 @@
-IofXmlPhp\Model\RouteType:
+Petrocki\IofXmlPhp\Model\RouteType:
     properties:
         __value:
             expose: true

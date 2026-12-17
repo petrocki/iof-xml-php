@@ -1,73 +1,40 @@
 <?php
 
-namespace IofXmlPhp\Model\TeamMemberRaceResultType;
+namespace Petrocki\IofXmlPhp\Model\TeamMemberRaceResultType;
 
 /**
  * Class representing PositionAType
  */
 class PositionAType
 {
-    /**
-     * @var int $__value
-     */
-    private $__value = null;
+    private ?int $__value = null;
 
-    /**
-     * @var string $type
-     */
-    private $type = null;
+    private ?string $type = null;
 
-    /**
-     * Construct
-     *
-     * @param int $value
-     */
-    public function __construct($value)
+    public function __construct(int $value)
     {
         $this->value($value);
     }
 
-    /**
-     * Gets or sets the inner value
-     *
-     * @param int $value
-     * @return int
-     */
-    public function value()
+    public function value(): ?int
     {
-        if ($args = func_get_args()) {
+        if ([] !== $args = func_get_args()) {
             $this->__value = $args[0];
         }
         return $this->__value;
     }
 
-    /**
-     * Gets a string value
-     *
-     * @return string
-     */
-    public function __toString()
+    public function __toString(): string
     {
         return strval($this->__value);
     }
 
-    /**
-     * Gets as type
-     *
-     * @return string
-     */
-    public function getType()
+    public function getType(): ?string
     {
         return $this->type;
     }
 
-    /**
-     * Sets a new type
-     *
-     * @param string $type
-     * @return self
-     */
-    public function setType($type)
+    public function setType(?string $type): self
     {
         $this->type = $type;
         return $this;

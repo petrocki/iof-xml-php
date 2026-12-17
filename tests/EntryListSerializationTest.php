@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Tests;
+namespace Petrocki\IofXmlPhp\Tests;
 
 /**
  * @internal
@@ -14,13 +14,13 @@ class EntryListSerializationTest extends AbstractIofXmlTestCase
         $original = $this->deserializer->deserializeEntryList(file_get_contents(__DIR__.'/fixtures/EntryList1.xml'));
         $xml = $this->serializer->serializeEntryList($original);
 
-        $this->assertValidIofXml($xml);
+        self::assertValidIofXml($xml);
 
         $reparsed = $this->deserializer->deserializeEntryList($xml);
-        $this->assertSame('Example event', $reparsed->getEvent()->getName());
-        $this->assertCount(3, $reparsed->getPersonEntry());
-        $this->assertSame('Wood', $reparsed->getPersonEntry()[0]->getPerson()->getName()->getFamily());
-        $this->assertSame('794021', (string) $reparsed->getPersonEntry()[0]->getControlCard()[0]);
+        self::assertSame('Example event', $reparsed->getEvent()->getName());
+        self::assertCount(3, $reparsed->getPersonEntry());
+        self::assertSame('Wood', $reparsed->getPersonEntry()[0]->getPerson()->getName()->getFamily());
+        self::assertSame('794021', (string) $reparsed->getPersonEntry()[0]->getControlCard()[0]);
     }
 
     public function testSerializesEntryList2Relay(): void
@@ -28,11 +28,11 @@ class EntryListSerializationTest extends AbstractIofXmlTestCase
         $original = $this->deserializer->deserializeEntryList(file_get_contents(__DIR__.'/fixtures/EntryList2.xml'));
         $xml = $this->serializer->serializeEntryList($original);
 
-        $this->assertValidIofXml($xml);
+        self::assertValidIofXml($xml);
 
         $reparsed = $this->deserializer->deserializeEntryList($xml);
-        $this->assertSame('Example event', $reparsed->getEvent()->getName());
-        $this->assertCount(2, $reparsed->getTeamEntry());
-        $this->assertSame('Forest Vagabonds 1', $reparsed->getTeamEntry()[0]->getName());
+        self::assertSame('Example event', $reparsed->getEvent()->getName());
+        self::assertCount(2, $reparsed->getTeamEntry());
+        self::assertSame('Forest Vagabonds 1', $reparsed->getTeamEntry()[0]->getName());
     }
 }

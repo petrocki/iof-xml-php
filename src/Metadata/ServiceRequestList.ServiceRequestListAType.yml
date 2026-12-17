@@ -1,4 +1,4 @@
-IofXmlPhp\Model\ServiceRequestList\ServiceRequestListAType:
+Petrocki\IofXmlPhp\Model\ServiceRequestList\ServiceRequestListAType:
     properties:
         event:
             expose: true
@@ -10,7 +10,7 @@ IofXmlPhp\Model\ServiceRequestList\ServiceRequestListAType:
             accessor:
                 getter: getEvent
                 setter: setEvent
-            type: IofXmlPhp\Model\EventType
+            type: Petrocki\IofXmlPhp\Model\EventType
         organisationServiceRequest:
             expose: true
             access_type: public_method
@@ -25,7 +25,7 @@ IofXmlPhp\Model\ServiceRequestList\ServiceRequestListAType:
                 inline: true
                 entry_name: OrganisationServiceRequest
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\OrganisationServiceRequestType>
+            type: array<Petrocki\IofXmlPhp\Model\OrganisationServiceRequestType>
         personServiceRequest:
             expose: true
             access_type: public_method
@@ -40,7 +40,7 @@ IofXmlPhp\Model\ServiceRequestList\ServiceRequestListAType:
                 inline: true
                 entry_name: PersonServiceRequest
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\PersonServiceRequestType>
+            type: array<Petrocki\IofXmlPhp\Model\PersonServiceRequestType>
         extensions:
             expose: true
             access_type: public_method
@@ -51,4 +51,4 @@ IofXmlPhp\Model\ServiceRequestList\ServiceRequestListAType:
             accessor:
                 getter: getExtensions
                 setter: setExtensions
-            type: IofXmlPhp\Model\ExtensionsType
+            type: Petrocki\IofXmlPhp\Model\ExtensionsType

@@ -1,8 +1,8 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
-use IofXmlPhp\Model\ClassList\ClassListAType;
+use Petrocki\IofXmlPhp\Model\ClassList\ClassListAType;
 
 /**
  * Class representing ClassList

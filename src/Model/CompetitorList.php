@@ -1,8 +1,8 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
-use IofXmlPhp\Model\CompetitorList\CompetitorListAType;
+use Petrocki\IofXmlPhp\Model\CompetitorList\CompetitorListAType;
 
 /**
  * Class representing CompetitorList

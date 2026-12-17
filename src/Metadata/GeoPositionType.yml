@@ -1,4 +1,4 @@
-IofXmlPhp\Model\GeoPositionType:
+Petrocki\IofXmlPhp\Model\GeoPositionType:
     properties:
         lng:
             expose: true

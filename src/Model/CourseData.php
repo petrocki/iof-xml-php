@@ -1,8 +1,8 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
-use IofXmlPhp\Model\CourseData\CourseDataAType;
+use Petrocki\IofXmlPhp\Model\CourseData\CourseDataAType;
 
 /**
  * Class representing CourseData

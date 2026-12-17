@@ -1,4 +1,4 @@
-IofXmlPhp\Model\PersonServiceRequestType:
+Petrocki\IofXmlPhp\Model\PersonServiceRequestType:
     properties:
         person:
             expose: true
@@ -10,7 +10,7 @@ IofXmlPhp\Model\PersonServiceRequestType:
             accessor:
                 getter: getPerson
                 setter: setPerson
-            type: IofXmlPhp\Model\PersonType
+            type: Petrocki\IofXmlPhp\Model\PersonType
         serviceRequest:
             expose: true
             access_type: public_method
@@ -25,4 +25,4 @@ IofXmlPhp\Model\PersonServiceRequestType:
                 inline: true
                 entry_name: ServiceRequest
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\ServiceRequestType>
+            type: array<Petrocki\IofXmlPhp\Model\ServiceRequestType>

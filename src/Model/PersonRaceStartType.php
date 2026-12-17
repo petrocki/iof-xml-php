@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing PersonRaceStartType
@@ -12,389 +12,199 @@ class PersonRaceStartType
 {
     /**
      * The ordinal number of the race that the information belongs to for a multi-race event, starting at 1.
-     *
-     * @var int $raceNumber
      */
-    private $raceNumber = null;
+    private ?int $raceNumber = null;
 
     /**
      * The bib number that the person is wearing.
-     *
-     * @var string $bibNumber
      */
-    private $bibNumber = null;
+    private ?string $bibNumber = null;
 
     /**
      * The time when the person starts.
-     *
-     * @var \DateTime $startTime
      */
-    private $startTime = null;
+    private ?\DateTime $startTime = null;
 
     /**
      * Defines the course assigned to the person.
-     *
-     * @var \IofXmlPhp\Model\SimpleCourseType $course
      */
-    private $course = null;
+    private ?\Petrocki\IofXmlPhp\Model\SimpleCourseType $course = null;
 
     /**
      * Defines the control cards assigned to the person. Multiple control cards can be specified, e.g. one for punch checking and another for timing.
      *
-     * @var \IofXmlPhp\Model\ControlCardType[] $controlCard
+     * @var \Petrocki\IofXmlPhp\Model\ControlCardType[]
      */
-    private $controlCard = [
-        
-    ];
+    private array $controlCard = [];
 
     /**
      * Defines the fees that the person has been assigned.
      *
-     * @var \IofXmlPhp\Model\AssignedFeeType[] $assignedFee
+     * @var \Petrocki\IofXmlPhp\Model\AssignedFeeType[]
      */
-    private $assignedFee = [
-        
-    ];
+    private array $assignedFee = [];
 
     /**
      * Defines the services requested by the person.
      *
-     * @var \IofXmlPhp\Model\ServiceRequestType[] $serviceRequest
+     * @var \Petrocki\IofXmlPhp\Model\ServiceRequestType[]
      */
-    private $serviceRequest = [
-        
-    ];
+    private array $serviceRequest = [];
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Gets as raceNumber
-     *
-     * The ordinal number of the race that the information belongs to for a multi-race event, starting at 1.
-     *
-     * @return int
-     */
-    public function getRaceNumber()
+    public function getRaceNumber(): ?int
     {
         return $this->raceNumber;
     }
 
-    /**
-     * Sets a new raceNumber
-     *
-     * The ordinal number of the race that the information belongs to for a multi-race event, starting at 1.
-     *
-     * @param int $raceNumber
-     * @return self
-     */
-    public function setRaceNumber($raceNumber)
+    public function setRaceNumber(?int $raceNumber): self
     {
         $this->raceNumber = $raceNumber;
         return $this;
     }
 
-    /**
-     * Gets as bibNumber
-     *
-     * The bib number that the person is wearing.
-     *
-     * @return string
-     */
-    public function getBibNumber()
+    public function getBibNumber(): ?string
     {
         return $this->bibNumber;
     }
 
-    /**
-     * Sets a new bibNumber
-     *
-     * The bib number that the person is wearing.
-     *
-     * @param string $bibNumber
-     * @return self
-     */
-    public function setBibNumber($bibNumber)
+    public function setBibNumber(?string $bibNumber): self
     {
         $this->bibNumber = $bibNumber;
         return $this;
     }
 
-    /**
-     * Gets as startTime
-     *
-     * The time when the person starts.
-     *
-     * @return \DateTime
-     */
-    public function getStartTime()
+    public function getStartTime(): ?\DateTime
     {
         return $this->startTime;
     }
 
-    /**
-     * Sets a new startTime
-     *
-     * The time when the person starts.
-     *
-     * @param \DateTime $startTime
-     * @return self
-     */
-    public function setStartTime(?\DateTime $startTime = null)
+    public function setStartTime(?\DateTime $startTime = null): self
     {
         $this->startTime = $startTime;
         return $this;
     }
 
-    /**
-     * Gets as course
-     *
-     * Defines the course assigned to the person.
-     *
-     * @return \IofXmlPhp\Model\SimpleCourseType
-     */
-    public function getCourse()
+    public function getCourse(): ?\Petrocki\IofXmlPhp\Model\SimpleCourseType
     {
         return $this->course;
     }
 
-    /**
-     * Sets a new course
-     *
-     * Defines the course assigned to the person.
-     *
-     * @param \IofXmlPhp\Model\SimpleCourseType $course
-     * @return self
-     */
-    public function setCourse(?\IofXmlPhp\Model\SimpleCourseType $course = null)
+    public function setCourse(?\Petrocki\IofXmlPhp\Model\SimpleCourseType $course = null): self
     {
         $this->course = $course;
         return $this;
     }
 
-    /**
-     * Adds as controlCard
-     *
-     * Defines the control cards assigned to the person. Multiple control cards can be specified, e.g. one for punch checking and another for timing.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\ControlCardType $controlCard
-     */
-    public function addToControlCard(\IofXmlPhp\Model\ControlCardType $controlCard)
+    public function addToControlCard(\Petrocki\IofXmlPhp\Model\ControlCardType $controlCard): self
     {
         $this->controlCard[] = $controlCard;
         return $this;
     }
 
-    /**
-     * isset controlCard
-     *
-     * Defines the control cards assigned to the person. Multiple control cards can be specified, e.g. one for punch checking and another for timing.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetControlCard($index)
+    public function issetControlCard(int|string $index): bool
     {
         return isset($this->controlCard[$index]);
     }
 
-    /**
-     * unset controlCard
-     *
-     * Defines the control cards assigned to the person. Multiple control cards can be specified, e.g. one for punch checking and another for timing.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetControlCard($index)
+    public function unsetControlCard(int|string $index): void
     {
         unset($this->controlCard[$index]);
     }
 
     /**
-     * Gets as controlCard
-     *
-     * Defines the control cards assigned to the person. Multiple control cards can be specified, e.g. one for punch checking and another for timing.
-     *
-     * @return \IofXmlPhp\Model\ControlCardType[]
+     * @return \Petrocki\IofXmlPhp\Model\ControlCardType[]
      */
-    public function getControlCard()
+    public function getControlCard(): array
     {
         return $this->controlCard;
     }
 
     /**
-     * Sets a new controlCard
-     *
-     * Defines the control cards assigned to the person. Multiple control cards can be specified, e.g. one for punch checking and another for timing.
-     *
-     * @param \IofXmlPhp\Model\ControlCardType[] $controlCard
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\ControlCardType[]|null $controlCard
      */
-    public function setControlCard(?array $controlCard = null)
+    public function setControlCard(?array $controlCard = null): self
     {
-        $this->controlCard = $controlCard;
+        $this->controlCard = $controlCard ?? [];
         return $this;
     }
 
-    /**
-     * Adds as assignedFee
-     *
-     * Defines the fees that the person has been assigned.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\AssignedFeeType $assignedFee
-     */
-    public function addToAssignedFee(\IofXmlPhp\Model\AssignedFeeType $assignedFee)
+    public function addToAssignedFee(\Petrocki\IofXmlPhp\Model\AssignedFeeType $assignedFee): self
     {
         $this->assignedFee[] = $assignedFee;
         return $this;
     }
 
-    /**
-     * isset assignedFee
-     *
-     * Defines the fees that the person has been assigned.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetAssignedFee($index)
+    public function issetAssignedFee(int|string $index): bool
     {
         return isset($this->assignedFee[$index]);
     }
 
-    /**
-     * unset assignedFee
-     *
-     * Defines the fees that the person has been assigned.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetAssignedFee($index)
+    public function unsetAssignedFee(int|string $index): void
     {
         unset($this->assignedFee[$index]);
     }
 
     /**
-     * Gets as assignedFee
-     *
-     * Defines the fees that the person has been assigned.
-     *
-     * @return \IofXmlPhp\Model\AssignedFeeType[]
+     * @return \Petrocki\IofXmlPhp\Model\AssignedFeeType[]
      */
-    public function getAssignedFee()
+    public function getAssignedFee(): array
     {
         return $this->assignedFee;
     }
 
     /**
-     * Sets a new assignedFee
-     *
-     * Defines the fees that the person has been assigned.
-     *
-     * @param \IofXmlPhp\Model\AssignedFeeType[] $assignedFee
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\AssignedFeeType[]|null $assignedFee
      */
-    public function setAssignedFee(?array $assignedFee = null)
+    public function setAssignedFee(?array $assignedFee = null): self
     {
-        $this->assignedFee = $assignedFee;
+        $this->assignedFee = $assignedFee ?? [];
         return $this;
     }
 
-    /**
-     * Adds as serviceRequest
-     *
-     * Defines the services requested by the person.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\ServiceRequestType $serviceRequest
-     */
-    public function addToServiceRequest(\IofXmlPhp\Model\ServiceRequestType $serviceRequest)
+    public function addToServiceRequest(\Petrocki\IofXmlPhp\Model\ServiceRequestType $serviceRequest): self
     {
         $this->serviceRequest[] = $serviceRequest;
         return $this;
     }
 
-    /**
-     * isset serviceRequest
-     *
-     * Defines the services requested by the person.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetServiceRequest($index)
+    public function issetServiceRequest(int|string $index): bool
     {
         return isset($this->serviceRequest[$index]);
     }
 
-    /**
-     * unset serviceRequest
-     *
-     * Defines the services requested by the person.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetServiceRequest($index)
+    public function unsetServiceRequest(int|string $index): void
     {
         unset($this->serviceRequest[$index]);
     }
 
     /**
-     * Gets as serviceRequest
-     *
-     * Defines the services requested by the person.
-     *
-     * @return \IofXmlPhp\Model\ServiceRequestType[]
+     * @return \Petrocki\IofXmlPhp\Model\ServiceRequestType[]
      */
-    public function getServiceRequest()
+    public function getServiceRequest(): array
     {
         return $this->serviceRequest;
     }
 
     /**
-     * Sets a new serviceRequest
-     *
-     * Defines the services requested by the person.
-     *
-     * @param \IofXmlPhp\Model\ServiceRequestType[] $serviceRequest
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\ServiceRequestType[]|null $serviceRequest
      */
-    public function setServiceRequest(?array $serviceRequest = null)
+    public function setServiceRequest(?array $serviceRequest = null): self
     {
-        $this->serviceRequest = $serviceRequest;
+        $this->serviceRequest = $serviceRequest ?? [];
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

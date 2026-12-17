@@ -1,4 +1,4 @@
-IofXmlPhp\Model\StartTimeAllocationRequestType:
+Petrocki\IofXmlPhp\Model\StartTimeAllocationRequestType:
     properties:
         type:
             expose: true
@@ -19,7 +19,7 @@ IofXmlPhp\Model\StartTimeAllocationRequestType:
             accessor:
                 getter: getOrganisation
                 setter: setOrganisation
-            type: IofXmlPhp\Model\OrganisationType
+            type: Petrocki\IofXmlPhp\Model\OrganisationType
         person:
             expose: true
             access_type: public_method
@@ -30,4 +30,4 @@ IofXmlPhp\Model\StartTimeAllocationRequestType:
             accessor:
                 getter: getPerson
                 setter: setPerson
-            type: IofXmlPhp\Model\PersonType
+            type: Petrocki\IofXmlPhp\Model\PersonType

@@ -1,8 +1,8 @@
 <?php
 
-namespace IofXmlPhp\Model\ClassList;
+namespace Petrocki\IofXmlPhp\Model\ClassList;
 
-use IofXmlPhp\Model\BaseMessageElementType;
+use Petrocki\IofXmlPhp\Model\BaseMessageElementType;
 
 /**
  * Class representing ClassListAType
@@ -10,96 +10,54 @@ use IofXmlPhp\Model\BaseMessageElementType;
 class ClassListAType extends BaseMessageElementType
 {
     /**
-     * @var \IofXmlPhp\Model\ClassType[] $class
+     * @var \Petrocki\IofXmlPhp\Model\ClassType[]
      */
-    private $class = [
-        
-    ];
+    private array $class = [];
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Adds as class
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\ClassType $class
-     */
-    public function addToClass(\IofXmlPhp\Model\ClassType $class)
+    public function addToClass(\Petrocki\IofXmlPhp\Model\ClassType $class): self
     {
         $this->class[] = $class;
         return $this;
     }
 
-    /**
-     * isset class
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetClass($index)
+    public function issetClass(int|string $index): bool
     {
         return isset($this->class[$index]);
     }
 
-    /**
-     * unset class
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetClass($index)
+    public function unsetClass(int|string $index): void
     {
         unset($this->class[$index]);
     }
 
     /**
-     * Gets as class
-     *
-     * @return \IofXmlPhp\Model\ClassType[]
+     * @return \Petrocki\IofXmlPhp\Model\ClassType[]
      */
-    public function getClass()
+    public function getClass(): array
     {
         return $this->class;
     }
 
     /**
-     * Sets a new class
-     *
-     * @param \IofXmlPhp\Model\ClassType[] $class
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\ClassType[]|null $class
      */
-    public function setClass(?array $class = null)
+    public function setClass(?array $class = null): self
     {
-        $this->class = $class;
+        $this->class = $class ?? [];
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

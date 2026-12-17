@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Tests;
+namespace Petrocki\IofXmlPhp\Tests;
 
 /**
  * @internal
@@ -15,8 +15,8 @@ class CompetitorListParsingTest extends AbstractIofXmlTestCase
 
         $competitorList = $this->deserializer->deserializeCompetitorList($xml);
 
-        $this->assertCount(4, $competitorList->getCompetitor());
-        $this->assertSame('West', $competitorList->getCompetitor()[0]->getPerson()->getName()->getFamily());
-        $this->assertSame('Unintentional Navigators', $competitorList->getCompetitor()[0]->getOrganisation()[0]->getName());
+        self::assertCount(4, $competitorList->getCompetitor());
+        self::assertSame('West', $competitorList->getCompetitor()[0]->getPerson()->getName()->getFamily());
+        self::assertSame('Unintentional Navigators', $competitorList->getCompetitor()[0]->getOrganisation()[0]->getName());
     }
 }

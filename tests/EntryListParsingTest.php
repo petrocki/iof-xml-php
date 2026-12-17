@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Tests;
+namespace Petrocki\IofXmlPhp\Tests;
 
 /**
  * @internal
@@ -15,10 +15,10 @@ class EntryListParsingTest extends AbstractIofXmlTestCase
 
         $entryList = $this->deserializer->deserializeEntryList($xml);
 
-        $this->assertSame('Example event', $entryList->getEvent()->getName());
-        $this->assertCount(3, $entryList->getPersonEntry());
-        $this->assertSame('Wood', $entryList->getPersonEntry()[0]->getPerson()->getName()->getFamily());
-        $this->assertSame('794021', (string) $entryList->getPersonEntry()[0]->getControlCard()[0]);
+        self::assertSame('Example event', $entryList->getEvent()->getName());
+        self::assertCount(3, $entryList->getPersonEntry());
+        self::assertSame('Wood', $entryList->getPersonEntry()[0]->getPerson()->getName()->getFamily());
+        self::assertSame('794021', (string) $entryList->getPersonEntry()[0]->getControlCard()[0]);
     }
 
     public function testParsesEntryList2Relay(): void
@@ -27,8 +27,8 @@ class EntryListParsingTest extends AbstractIofXmlTestCase
 
         $entryList = $this->deserializer->deserializeEntryList($xml);
 
-        $this->assertSame('Example event', $entryList->getEvent()->getName());
-        $this->assertCount(2, $entryList->getTeamEntry());
-        $this->assertSame('Forest Vagabonds 1', $entryList->getTeamEntry()[0]->getName());
+        self::assertSame('Example event', $entryList->getEvent()->getName());
+        self::assertCount(2, $entryList->getTeamEntry());
+        self::assertSame('Forest Vagabonds 1', $entryList->getTeamEntry()[0]->getName());
     }
 }

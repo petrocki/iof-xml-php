@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing SplitTimeType
@@ -12,131 +12,63 @@ class SplitTimeType
 {
     /**
      * The status of the split time.
-     *
-     * @var string $status
      */
-    private $status = null;
+    private ?string $status = null;
 
     /**
      * The code of the control.
-     *
-     * @var string $controlCode
      */
-    private $controlCode = null;
+    private ?string $controlCode = null;
 
     /**
      * The time, in seconds, elapsed from start to punching the control. Fractions of seconds (e.g. 258.7) may be used if the time resolution is higher than one second.
-     *
-     * @var float $time
      */
-    private $time = null;
+    private ?float $time = null;
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Gets as status
-     *
-     * The status of the split time.
-     *
-     * @return string
-     */
-    public function getStatus()
+    public function getStatus(): ?string
     {
         return $this->status;
     }
 
-    /**
-     * Sets a new status
-     *
-     * The status of the split time.
-     *
-     * @param string $status
-     * @return self
-     */
-    public function setStatus($status)
+    public function setStatus(?string $status): self
     {
         $this->status = $status;
         return $this;
     }
 
-    /**
-     * Gets as controlCode
-     *
-     * The code of the control.
-     *
-     * @return string
-     */
-    public function getControlCode()
+    public function getControlCode(): ?string
     {
         return $this->controlCode;
     }
 
-    /**
-     * Sets a new controlCode
-     *
-     * The code of the control.
-     *
-     * @param string $controlCode
-     * @return self
-     */
-    public function setControlCode($controlCode)
+    public function setControlCode(?string $controlCode): self
     {
         $this->controlCode = $controlCode;
         return $this;
     }
 
-    /**
-     * Gets as time
-     *
-     * The time, in seconds, elapsed from start to punching the control. Fractions of seconds (e.g. 258.7) may be used if the time resolution is higher than one second.
-     *
-     * @return float
-     */
-    public function getTime()
+    public function getTime(): ?float
     {
         return $this->time;
     }
 
-    /**
-     * Sets a new time
-     *
-     * The time, in seconds, elapsed from start to punching the control. Fractions of seconds (e.g. 258.7) may be used if the time resolution is higher than one second.
-     *
-     * @param float $time
-     * @return self
-     */
-    public function setTime($time)
+    public function setTime(?float $time): self
     {
         $this->time = $time;
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

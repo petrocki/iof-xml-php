@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing LegType
@@ -12,131 +12,63 @@ class LegType
 {
     /**
      * The minimum number of competitors in case of a parallel leg.
-     *
-     * @var int $minNumberOfCompetitors
      */
-    private $minNumberOfCompetitors = null;
+    private ?int $minNumberOfCompetitors = null;
 
     /**
      * The maximum number of competitors in case of a parallel leg.
-     *
-     * @var int $maxNumberOfCompetitors
      */
-    private $maxNumberOfCompetitors = null;
+    private ?int $maxNumberOfCompetitors = null;
 
     /**
      * The name of the leg, if not sequentially named.
-     *
-     * @var string $name
      */
-    private $name = null;
+    private ?string $name = null;
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Gets as minNumberOfCompetitors
-     *
-     * The minimum number of competitors in case of a parallel leg.
-     *
-     * @return int
-     */
-    public function getMinNumberOfCompetitors()
+    public function getMinNumberOfCompetitors(): ?int
     {
         return $this->minNumberOfCompetitors;
     }
 
-    /**
-     * Sets a new minNumberOfCompetitors
-     *
-     * The minimum number of competitors in case of a parallel leg.
-     *
-     * @param int $minNumberOfCompetitors
-     * @return self
-     */
-    public function setMinNumberOfCompetitors($minNumberOfCompetitors)
+    public function setMinNumberOfCompetitors(?int $minNumberOfCompetitors): self
     {
         $this->minNumberOfCompetitors = $minNumberOfCompetitors;
         return $this;
     }
 
-    /**
-     * Gets as maxNumberOfCompetitors
-     *
-     * The maximum number of competitors in case of a parallel leg.
-     *
-     * @return int
-     */
-    public function getMaxNumberOfCompetitors()
+    public function getMaxNumberOfCompetitors(): ?int
     {
         return $this->maxNumberOfCompetitors;
     }
 
-    /**
-     * Sets a new maxNumberOfCompetitors
-     *
-     * The maximum number of competitors in case of a parallel leg.
-     *
-     * @param int $maxNumberOfCompetitors
-     * @return self
-     */
-    public function setMaxNumberOfCompetitors($maxNumberOfCompetitors)
+    public function setMaxNumberOfCompetitors(?int $maxNumberOfCompetitors): self
     {
         $this->maxNumberOfCompetitors = $maxNumberOfCompetitors;
         return $this;
     }
 
-    /**
-     * Gets as name
-     *
-     * The name of the leg, if not sequentially named.
-     *
-     * @return string
-     */
-    public function getName()
+    public function getName(): ?string
     {
         return $this->name;
     }
 
-    /**
-     * Sets a new name
-     *
-     * The name of the leg, if not sequentially named.
-     *
-     * @param string $name
-     * @return self
-     */
-    public function setName($name)
+    public function setName(?string $name): self
     {
         $this->name = $name;
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

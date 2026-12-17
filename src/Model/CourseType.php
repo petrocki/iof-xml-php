@@ -1,6 +1,6 @@
 <?php
 
-namespace IofXmlPhp\Model;
+namespace Petrocki\IofXmlPhp\Model;
 
 /**
  * Class representing CourseType
@@ -12,359 +12,177 @@ class CourseType
 {
     /**
      * The number of competitors that this course has been assigned to.
-     *
-     * @var int $numberOfCompetitors
      */
-    private $numberOfCompetitors = null;
+    private ?int $numberOfCompetitors = null;
 
-    /**
-     * @var \DateTime $modifyTime
-     */
-    private $modifyTime = null;
+    private ?\DateTime $modifyTime = null;
 
-    /**
-     * @var \IofXmlPhp\Model\IdType $id
-     */
-    private $id = null;
+    private ?\Petrocki\IofXmlPhp\Model\IdType $id = null;
 
     /**
      * The name of the course.
-     *
-     * @var string $name
      */
-    private $name = null;
+    private ?string $name = null;
 
     /**
      * The family or group of forked courses that the course is part of.
-     *
-     * @var string $courseFamily
      */
-    private $courseFamily = null;
+    private ?string $courseFamily = null;
 
     /**
      * The length of the course, in meters.
-     *
-     * @var float $length
      */
-    private $length = null;
+    private ?float $length = null;
 
     /**
      * The climb of the course, in meters, along the expected best route choice.
-     *
-     * @var float $climb
      */
-    private $climb = null;
+    private ?float $climb = null;
 
     /**
      * The controls, including start and finish, that the course is made up of.
      *
-     * @var \IofXmlPhp\Model\CourseControlType[] $courseControl
+     * @var \Petrocki\IofXmlPhp\Model\CourseControlType[]
      */
-    private $courseControl = [
-        
-    ];
+    private array $courseControl = [];
 
     /**
      * The id of the map used for this course.
-     *
-     * @var int $mapId
      */
-    private $mapId = null;
+    private ?int $mapId = null;
 
     /**
      * Container element for custom elements from other schemas.
-     *
-     * @var \IofXmlPhp\Model\ExtensionsType $extensions
      */
-    private $extensions = null;
+    private ?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null;
 
-    /**
-     * Gets as numberOfCompetitors
-     *
-     * The number of competitors that this course has been assigned to.
-     *
-     * @return int
-     */
-    public function getNumberOfCompetitors()
+    public function getNumberOfCompetitors(): ?int
     {
         return $this->numberOfCompetitors;
     }
 
-    /**
-     * Sets a new numberOfCompetitors
-     *
-     * The number of competitors that this course has been assigned to.
-     *
-     * @param int $numberOfCompetitors
-     * @return self
-     */
-    public function setNumberOfCompetitors($numberOfCompetitors)
+    public function setNumberOfCompetitors(?int $numberOfCompetitors): self
     {
         $this->numberOfCompetitors = $numberOfCompetitors;
         return $this;
     }
 
-    /**
-     * Gets as modifyTime
-     *
-     * @return \DateTime
-     */
-    public function getModifyTime()
+    public function getModifyTime(): ?\DateTime
     {
         return $this->modifyTime;
     }
 
-    /**
-     * Sets a new modifyTime
-     *
-     * @param \DateTime $modifyTime
-     * @return self
-     */
-    public function setModifyTime(\DateTime $modifyTime)
+    public function setModifyTime(\DateTime $modifyTime): self
     {
         $this->modifyTime = $modifyTime;
         return $this;
     }
 
-    /**
-     * Gets as id
-     *
-     * @return \IofXmlPhp\Model\IdType
-     */
-    public function getId()
+    public function getId(): ?\Petrocki\IofXmlPhp\Model\IdType
     {
         return $this->id;
     }
 
-    /**
-     * Sets a new id
-     *
-     * @param \IofXmlPhp\Model\IdType $id
-     * @return self
-     */
-    public function setId(?\IofXmlPhp\Model\IdType $id = null)
+    public function setId(?\Petrocki\IofXmlPhp\Model\IdType $id = null): self
     {
         $this->id = $id;
         return $this;
     }
 
-    /**
-     * Gets as name
-     *
-     * The name of the course.
-     *
-     * @return string
-     */
-    public function getName()
+    public function getName(): ?string
     {
         return $this->name;
     }
 
-    /**
-     * Sets a new name
-     *
-     * The name of the course.
-     *
-     * @param string $name
-     * @return self
-     */
-    public function setName($name)
+    public function setName(?string $name): self
     {
         $this->name = $name;
         return $this;
     }
 
-    /**
-     * Gets as courseFamily
-     *
-     * The family or group of forked courses that the course is part of.
-     *
-     * @return string
-     */
-    public function getCourseFamily()
+    public function getCourseFamily(): ?string
     {
         return $this->courseFamily;
     }
 
-    /**
-     * Sets a new courseFamily
-     *
-     * The family or group of forked courses that the course is part of.
-     *
-     * @param string $courseFamily
-     * @return self
-     */
-    public function setCourseFamily($courseFamily)
+    public function setCourseFamily(?string $courseFamily): self
     {
         $this->courseFamily = $courseFamily;
         return $this;
     }
 
-    /**
-     * Gets as length
-     *
-     * The length of the course, in meters.
-     *
-     * @return float
-     */
-    public function getLength()
+    public function getLength(): ?float
     {
         return $this->length;
     }
 
-    /**
-     * Sets a new length
-     *
-     * The length of the course, in meters.
-     *
-     * @param float $length
-     * @return self
-     */
-    public function setLength($length)
+    public function setLength(?float $length): self
     {
         $this->length = $length;
         return $this;
     }
 
-    /**
-     * Gets as climb
-     *
-     * The climb of the course, in meters, along the expected best route choice.
-     *
-     * @return float
-     */
-    public function getClimb()
+    public function getClimb(): ?float
     {
         return $this->climb;
     }
 
-    /**
-     * Sets a new climb
-     *
-     * The climb of the course, in meters, along the expected best route choice.
-     *
-     * @param float $climb
-     * @return self
-     */
-    public function setClimb($climb)
+    public function setClimb(?float $climb): self
     {
         $this->climb = $climb;
         return $this;
     }
 
-    /**
-     * Adds as courseControl
-     *
-     * The controls, including start and finish, that the course is made up of.
-     *
-     * @return self
-     * @param \IofXmlPhp\Model\CourseControlType $courseControl
-     */
-    public function addToCourseControl(\IofXmlPhp\Model\CourseControlType $courseControl)
+    public function addToCourseControl(\Petrocki\IofXmlPhp\Model\CourseControlType $courseControl): self
     {
         $this->courseControl[] = $courseControl;
         return $this;
     }
 
-    /**
-     * isset courseControl
-     *
-     * The controls, including start and finish, that the course is made up of.
-     *
-     * @param int|string $index
-     * @return bool
-     */
-    public function issetCourseControl($index)
+    public function issetCourseControl(int|string $index): bool
     {
         return isset($this->courseControl[$index]);
     }
 
-    /**
-     * unset courseControl
-     *
-     * The controls, including start and finish, that the course is made up of.
-     *
-     * @param int|string $index
-     * @return void
-     */
-    public function unsetCourseControl($index)
+    public function unsetCourseControl(int|string $index): void
     {
         unset($this->courseControl[$index]);
     }
 
     /**
-     * Gets as courseControl
-     *
-     * The controls, including start and finish, that the course is made up of.
-     *
-     * @return \IofXmlPhp\Model\CourseControlType[]
+     * @return \Petrocki\IofXmlPhp\Model\CourseControlType[]
      */
-    public function getCourseControl()
+    public function getCourseControl(): array
     {
         return $this->courseControl;
     }
 
     /**
-     * Sets a new courseControl
-     *
-     * The controls, including start and finish, that the course is made up of.
-     *
-     * @param \IofXmlPhp\Model\CourseControlType[] $courseControl
-     * @return self
+     * @param \Petrocki\IofXmlPhp\Model\CourseControlType[] $courseControl
      */
-    public function setCourseControl(array $courseControl)
+    public function setCourseControl(array $courseControl): self
     {
         $this->courseControl = $courseControl;
         return $this;
     }
 
-    /**
-     * Gets as mapId
-     *
-     * The id of the map used for this course.
-     *
-     * @return int
-     */
-    public function getMapId()
+    public function getMapId(): ?int
     {
         return $this->mapId;
     }
 
-    /**
-     * Sets a new mapId
-     *
-     * The id of the map used for this course.
-     *
-     * @param int $mapId
-     * @return self
-     */
-    public function setMapId($mapId)
+    public function setMapId(?int $mapId): self
     {
         $this->mapId = $mapId;
         return $this;
     }
 
-    /**
-     * Gets as extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @return \IofXmlPhp\Model\ExtensionsType
-     */
-    public function getExtensions()
+    public function getExtensions(): ?\Petrocki\IofXmlPhp\Model\ExtensionsType
     {
         return $this->extensions;
     }
 
-    /**
-     * Sets a new extensions
-     *
-     * Container element for custom elements from other schemas.
-     *
-     * @param \IofXmlPhp\Model\ExtensionsType $extensions
-     * @return self
-     */
-    public function setExtensions(?\IofXmlPhp\Model\ExtensionsType $extensions = null)
+    public function setExtensions(?\Petrocki\IofXmlPhp\Model\ExtensionsType $extensions = null): self
     {
         $this->extensions = $extensions;
         return $this;

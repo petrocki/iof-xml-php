@@ -1,4 +1,4 @@
-IofXmlPhp\Model\ControlCardList\ControlCardListAType:
+Petrocki\IofXmlPhp\Model\ControlCardList\ControlCardListAType:
     properties:
         owner:
             expose: true
@@ -25,7 +25,7 @@ IofXmlPhp\Model\ControlCardList\ControlCardListAType:
                 inline: true
                 entry_name: ControlCard
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\ControlCardType>
+            type: array<Petrocki\IofXmlPhp\Model\ControlCardType>
         extensions:
             expose: true
             access_type: public_method
@@ -36,4 +36,4 @@ IofXmlPhp\Model\ControlCardList\ControlCardListAType:
             accessor:
                 getter: getExtensions
                 setter: setExtensions
-            type: IofXmlPhp\Model\ExtensionsType
+            type: Petrocki\IofXmlPhp\Model\ExtensionsType

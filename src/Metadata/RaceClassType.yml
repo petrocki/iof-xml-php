@@ -1,4 +1,4 @@
-IofXmlPhp\Model\RaceClassType:
+Petrocki\IofXmlPhp\Model\RaceClassType:
     properties:
         raceNumber:
             expose: true
@@ -56,7 +56,7 @@ IofXmlPhp\Model\RaceClassType:
                 inline: true
                 entry_name: TeamFee
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\FeeType>
+            type: array<Petrocki\IofXmlPhp\Model\FeeType>
         fee:
             expose: true
             access_type: public_method
@@ -71,7 +71,7 @@ IofXmlPhp\Model\RaceClassType:
                 inline: true
                 entry_name: Fee
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\FeeType>
+            type: array<Petrocki\IofXmlPhp\Model\FeeType>
         firstStart:
             expose: true
             access_type: public_method
@@ -108,7 +108,7 @@ IofXmlPhp\Model\RaceClassType:
                 inline: true
                 entry_name: Course
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\SimpleCourseType>
+            type: array<Petrocki\IofXmlPhp\Model\SimpleCourseType>
         onlineControl:
             expose: true
             access_type: public_method
@@ -123,7 +123,7 @@ IofXmlPhp\Model\RaceClassType:
                 inline: true
                 entry_name: OnlineControl
                 namespace: 'http://www.orienteering.org/datastandard/3.0'
-            type: array<IofXmlPhp\Model\ControlType>
+            type: array<Petrocki\IofXmlPhp\Model\ControlType>
         extensions:
             expose: true
             access_type: public_method
@@ -134,4 +134,4 @@ IofXmlPhp\Model\RaceClassType:
             accessor:
                 getter: getExtensions
                 setter: setExtensions
-            type: IofXmlPhp\Model\ExtensionsType
+            type: Petrocki\IofXmlPhp\Model\ExtensionsType

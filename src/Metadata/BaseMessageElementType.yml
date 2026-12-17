@@ -1,4 +1,4 @@
-IofXmlPhp\Model\BaseMessageElementType:
+Petrocki\IofXmlPhp\Model\BaseMessageElementType:
     properties:
         iofVersion:
             expose: true
